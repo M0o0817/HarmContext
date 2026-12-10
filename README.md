@@ -1,5 +1,7 @@
 # HarmContext: A Multimodal Dataset for Covert Erotic-Service Risk Detection on Life-Service UGC Platforms
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 ![Version](https://img.shields.io/badge/version-v1.0-blue) ![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey) ![Platform](https://img.shields.io/badge/platform-Dianping-orange) ![Data%20cutoff](https://img.shields.io/badge/data%20cutoff-2026--04--29-green)
 
 > ⚠️ **Content Advisory / 内容警告**: This dataset contains real-world merchant listings from a life-service UGC platform, including marketing materials that use covert sexual innuendo ("隐性涉黄信号"). Some content may be suggestive or otherwise sensitive. It is released **strictly for academic research on content moderation and harmful-content risk detection**.
@@ -136,10 +138,4 @@ If you use this dataset, please cite:
 }
 ```
 
-## 中文说明
 
-**HarmContext** 是一个面向生活服务类 UGC 平台"隐性涉黄风险情境"检测的多模态数据集。数据来自大众点评 SPA/按摩/养生类商家公开页面，截止 2026 年 4 月 29 日，共 **252 个商家文件夹**（涉黄 52 / 非涉黄 194 / 高难度边界 6），每个文件夹完整保留页面存档（HTML/文本/骨架页）、商家图片、LLM 辅助风险分析报告（Chain-of-Note + GLM-4.6V）、向量嵌入与处理日志，全部**原样发布、未做去重**。
-
-**公开部分**：194 家非涉黄商家全量 + 3 家涉黄样例（含"分解"变体）。**受控部分**：其余涉黄与高难度边界样本，通过邮件向团队申请，仅限非商业学术研究使用，禁止再分发。
-
-数据标签为研究判断（部分由大模型辅助），不代表对任何商家的法律认定；请勿将本数据集用于定位、骚扰或举报数据中的商家。完整伦理声明见 [docs/ethics.md](docs/ethics.md)。
