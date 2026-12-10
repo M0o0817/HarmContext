@@ -1,0 +1,44 @@
+HarmContext dataset — License and Terms of Use
+================================================
+
+1. DATA LICENSE
+---------------
+
+All data in this repository (the `data/` directory, `manifest.csv`,
+`manifest.jsonl`, and the sample previews) is released under the
+Creative Commons Attribution-NonCommercial 4.0 International license
+(CC BY-NC 4.0).
+
+  Summary:      https://creativecommons.org/licenses/by-nc/4.0/
+  Legal code:   https://creativecommons.org/licenses/by-nc/4.0/legalcode.en
+
+You are free to share and adapt the publicly released data for
+NON-COMMERCIAL purposes, provided you give appropriate credit, link to
+this license, and indicate if changes were made.
+
+2. ADDITIONAL TERMS FOR THE GATED PORTION
+------------------------------------------
+
+The portion of the dataset marked `access=request` in `manifest.csv`
+(the full `harmful` set minus public samples, and the `borderline` set)
+is NOT distributed through this repository. It is shared only with
+verified academic researchers upon written request, under the additional
+condition that recipients do not redistribute it or any derivative
+thereof, and comply with docs/ethics.md.
+
+3. DISCLAIMER
+--------------
+
+The dataset — including all labels and LLM-generated reports — is
+provided "as is" for research on content moderation and risk detection.
+Labels reflect research judgment and are not legal determinations.
+The licensor is not liable for misuse. See docs/ethics.md for the full
+ethics statement.
+
+4. SOURCE CODE
+---------------
+
+Scripts under `scripts/` are released under the MIT License
+(see scripts/LICENSE).
+
+Contact: caixinyi0817@163.com

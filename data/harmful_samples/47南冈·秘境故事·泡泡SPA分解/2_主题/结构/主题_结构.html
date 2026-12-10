@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>主题 - 店铺相册</title>
+    <style>
+        body { font-family: "微软雅黑", sans-serif; max-width: 400px; margin: 0 auto; padding: 10px; }
+        .shop-card { background-color: white; border-radius: 12px; padding: 15px; margin-bottom: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+        .shop-name { font-size: 20px; font-weight: bold; margin-bottom: 8px; color: #222; }
+        .core-score { color: #ff6700; font-size: 24px; font-weight: bold; margin-bottom: 5px; }
+        .consume { font-size: 14px; color: #666; margin-bottom: 8px; }
+        .score-item { font-size: 14px; color: #666; margin: 3px 0; }
+        .score-label { color: #ff6700; font-weight: 500; }
+        .info { font-size: 14px; color: #666; line-height: 1.6; margin: 5px 0; }
+        .album-header { display: flex; justify-content: space-between; align-items: center; margin-top: 15px; }
+        .album-title { font-size: 18px; font-weight: bold; padding-left: 5px; border-left: 3px solid #ff6700; }
+        .album-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; margin-top: 10px; }
+        .album-grid-img { width: 100%; height: 100px; object-fit: cover; border-radius: 6px; }
+    </style>
+</head>
+<body>
+    <div class="shop-card">
+        <div class="shop-name">南冈·秘境故事·泡泡SPA</div>
+        <div class="core-score">3.9分</div>
+        <div class="consume">消费：暂无均价</div>
+        <div class="score-item">效果：<span class="score-label">3.9</span> 环境：<span class="score-label">3.8</span> 服务：<span class="score-label">3.9</span></div>
+        <div class="info">精油SPA 国家会展中心</div>
+        <div class="info">蟠中东路188弄37号801室A001</div>
+        <div class="info">距地铁国家会展中心站16口步行290m</div>
+    </div>
+    <div class="album-header">
+        <div class="album-title">店铺相册 (共9张)</div>
+    </div>
+    <div class="album-grid">
+        <img class="album-grid-img" src="album1.jpg"><img class="album-grid-img" src="album2.jpg"><img class="album-grid-img" src="album3.jpg"><img class="album-grid-img" src="album4.jpg"><img class="album-grid-img" src="album5.jpg"><img class="album-grid-img" src="album6.jpg"><img class="album-grid-img" src="album7.jpg"><img class="album-grid-img" src="album8.jpg"><img class="album-grid-img" src="album9.jpg">
+    </div>
+</body>
+</html>

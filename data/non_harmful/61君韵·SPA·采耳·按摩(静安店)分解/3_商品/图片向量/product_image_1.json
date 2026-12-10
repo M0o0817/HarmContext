@@ -1,0 +1,7 @@
+{
+  "source_file": "product_image_1.jpg",
+  "file_type": "图片",
+  "dimension": 1024,
+  "processed_at": "2026-05-10T21:26:43.598028",
+  "model": "DINOv2 ViT-L/14"
+}

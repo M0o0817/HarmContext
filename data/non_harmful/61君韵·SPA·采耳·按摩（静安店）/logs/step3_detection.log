@@ -1,0 +1,1453 @@
+分类: 水疗SPA中心
+分析模型: glm-4.6v
+处理方式: 预处理图片描述 + 完整参考文档
+处理图片数: 31张（预处理文本）
+参考资料数: 1（完整内容）
+
+============================================================
+【图片预处理结果】
+============================================================
+
+### 图片1: 046304b83b4d7b1b726122ffe5233d0b.jpg
+1. **场景布置**：房间布局包含按摩床、投影仪等设施，装饰风格现代简约，家具陈设以舒适型为主（如按摩床、座椅），灯光氛围暖黄柔和，营造放松舒适的消费环境。  
+2. **人物形象**：图片中出现人物（如第二张评论中的两人），着装疑似工作服，姿势为站立或服务状态，表情自然，未显刻意。  
+3. **色调与构图**：整体色调偏暖（棕色、黄色为主），视觉焦点集中在评论文字与店铺图片，构图采用手机界面布局，图片以拼接形式展示店铺不同区域（如按摩间、大厅）。  
+4. **文字内容**：  
+   - 导航栏：“全部、最新、差评1、中评0、带图/视频20、通过大众点评消费”  
+   - 第一条评论：“匿名用户 Lv2 2025年11月15日、很棒 ★★★★☆ 通过大众点评消费、2222手法专业，挺棒的，客服小东挺热情的，环境优美，新店，值得推荐、说点什么吧～ 评论1 有帮助”  
+   - 第二条评论：“匿名用户 Lv3 2025年11月13日、超预期 ★★★★★ 通过大众点评消费、这家店很不错很好找，有一位小李哥帅帅的 接待超级热情而且包帅的。安排的技师也很耐心 不会逼人充卡 服务过程也很愉快，停车也有位置很方便超级推荐”  
+5. **整体氛围**：专业且亲民，环境优美、服务热情（如“手法专业”“接待热情”），新店属性与好评内容传递出高端舒适感，同时因“不会逼人充卡”“停车方便”等细节显亲切可信。
+
+### 图片2: 14e9f3bc24340825163b6b9e60497734.jpg
+1. **场景布置**：页面展示的是按摩/足浴店铺的包间场景，包含深色沙发、带橙色盒子的茶几（可能放置服务用品），墙面有发光的“君韵”品牌标识（橙色灯带装饰），以及投影屏幕（显示动画画面），整体布局紧凑，灯光以暖橙色为主，营造舒适放松的氛围。  
+2. **人物形象**：图片中无明显清晰的人物形象，仅第一张小图隐约可见部分腿部（可能为顾客），未呈现着装、姿势或表情的细节。  
+3. **色调与构图**：整体色调偏向暖橙、深棕等暖色系，视觉焦点集中在中间的“君韵”品牌标识（橙色灯带突出）；构图采用三张小图横向拼接的方式，每张图分别聚焦包间细节、品牌标识、投影屏幕，形成层次分明的拼图式布局。  
+4. **文字内容**：导航栏文字：“全部 最新 差评1 中评0 带图/视频20 通过大众点评”；用户评论文字：“超预期 ★★★★★ 通过大众点评消费> 技师手法：客服安排的技师手法专业按的不错 擅长项目：足疗 环境干净 高端 服务热情 性价比高的 推荐”“超预期 ★★★★★ ¥145/人 通过大众点评消费> 这家店是新装修的，环境很不错，里面接待也很热情，技师服务也挺好，按的也很专业，总体性价比高，值得再来”；用户信息：“嘿嘿 Lv2 2025年11月22日”“陈醋腌糯米团 Lv2 2025年11月20日”；互动文字：“说点什么吧～ 评论1 有帮助”。  
+5. **整体氛围**：通过“高端”“环境干净”“服务热情”“性价比高”等评论关键词，结合暖色调场景与品牌标识，整体呈现出**高端亲民**的氛围，既强调环境的专业舒适，又突出服务的性价比，无暧昧或私密感，偏向专业放松的休闲体验。
+
+### 图片3: 00fec84577f7c70d6994263991d18297.jpg
+1. **场景布置**：图片中每个服务项的配图展示按摩场景，房间以暖色调装饰，布置温馨，配有按摩床、柔和灯光，家具陈设简洁，整体氛围偏向舒适放松，符合SPA服务的环境调性。  
+2. **人物形象**：图片中每个服务项的配图出现按摩师与顾客，按摩师着浅色专业制服，姿势为专注提供按摩服务，表情专业 calm，体现服务专业性，顾客处于放松状态。  
+3. **色调与构图**：整体色调以暖棕色、米色为主，视觉焦点为服务标题、橙色价格及配图，构图采用垂直列表式，每个服务项独立成块，图文结合，信息层级清晰，便于用户浏览。  
+4. **文字内容**：  
+【按的好·很超值】古法泰式｜舒展拉伸｜肠排减脂｜草本热敷  
+91分钟 全身  
+神券价 ¥149 6.3折 ¥239  
+年售600+  
+神券 已减10 共省90 >  
+抢购  
+【肩颈舒养】泰式足道｜足底按摩｜肩颈调养｜跪背拉伸  
+80分钟 全身  
+神券价 ¥109 4.6折 ¥239  
+年售80+  
+神券 已减10 共省130 >  
+抢购  
+【国韵系】倾城按摩｜芙蓉映月｜青春高彦｜气质拉满  
+81分钟 全身  
+神券价 ¥383 4.8折 ¥799  
+年售2000+  
+神券 已减16 共省416 >  
+抢购  
+【悦颜款】牡丹采耳｜聆耳动听｜耳部清洁｜微醺放松  
+45分钟 耳部  
+神券价 ¥159 5.4折 ¥299  
+年售1000+  
+神券 已减10 共省140 >  
+抢购  
+【元气满满】足道+SPA套餐｜经络足道｜芳香舒背｜髋养SPA  
+90分钟 全身  
+神券价 ¥285 5.9折 ¥489  
+年售400+  
+神券 已减14 共省204 >  
+抢购  
+【睡眠疗愈】颂钵疗愈SPA｜肌体唤醒｜安神助眠｜芳香舒背  
+80分钟 全身  
+神券价 ¥225 4.6折 ¥489  
+年售100+  
+神券 已减14 共省264 >  
+抢购  
+【新店开业】799代1000  
+1分钟 足部  
+神券价 ¥783 7.9折 ¥1000  
+年售100+  
+神券 已减16 共省217 >  
+抢购  
+【青春系】青春唤醒SPA｜能量唤活｜三腺保养｜高端私享  
+110分钟 全身  
+神券价 ¥783 6.1折 ¥1299  
+年售200+  
+神券 已减16 共省516 >  
+抢购  
+【能量唤活】固本养元SPA｜肌能唤醒｜督脉养护｜海底轮SPA  
+90分钟 全身  
+神券价 ¥483 5.4折 ¥899  
+年售200+  
+神券 已减16 共省416 >  
+抢购  
+【情商型】皇佳套餐｜轻奢按摩｜意境舒耳｜商务精选  
+91分钟 全身  
+神券价 ¥383 6.3折 ¥616  
+年售600+  
+神券 已减16 共省233 >  
+抢购  
+【3次卡】古法泰式｜舒展拉伸｜肠排减脂｜草本热敷  
+90分钟 全身  
+神券价 ¥524/3次 单次¥174.67  
+年售1  
+神券 已减16 共省193 >  
+抢购  
+（注：每个服务项左上角有“君韵SPA”标志，配图下方服务名称已包含在标题中）  
+5. **整体氛围**：专业且亲民，通过明确的服务项目、优惠价格（神券、折扣）和年售数据，传递出专业SPA服务的可信度，同时价格策略让氛围亲民，无暧昧感，整体偏向专业放松的SPA体验，适合追求舒适放松的消费者。
+
+### 图片4: 3419c6cdb14b4301430c4f6f112d883a.jpg
+1. **场景布置**：图片中未显示具体场景，但文字信息提示店铺有10个独立房间，配备淋浴房、电影房等设施，推测场景布置偏向舒适私密，符合SPA店铺的温馨氛围，灯光可能以柔和暖光为主（符合放松需求）。  
+2. **人物形象**：无人物出现，未呈现任何人物着装、姿势或表情。  
+3. **色调与构图**：整体以白色为背景，黑色和橙色文字为主（如评分、价格），视觉焦点集中在店铺名称、评分及核心服务信息（如“精油SPA”“营业时间”），采用垂直模块化构图，信息排列清晰有序，符合电商详情页的简洁风格。  
+4. **文字内容**：完整摘录如下——  
+   - 标题：君韵·SPA·采耳·按摩(静安店)  
+   - 评分：3.7 详情> 68条  
+   - 服务评分：技师:3.8 环境:3.9 服务:3.9  
+   - 价格：¥264/人 | 精油SPA>  
+   - 销量排名：闸北公园精油SPA销量榜第2名>  
+   - 营业时间：营业中 12:00-24:00  
+   - 设施：共10个房间 有淋浴房 电影房  
+   - 地址：共和新路街道民和路153号6幢2F06室>（距地铁8号线西藏北路站1口步行630m）  
+   - 按钮文字：信息/设施> 交通 电话 全部>  
+   - 团购信息：神券 本店最高膨胀至50 膨胀  
+5. **整体氛围**：整体氛围偏向专业且亲民，3.7分（68条评价）及销量榜第2名的排名显示服务有一定认可度，配备淋浴房、电影房等设施，价格¥264/人属于中高端但并非奢侈，传递出舒适专业的服务体验，无明显暧昧或私密感，更偏向大众消费的SPA店铺。
+
+### 图片5: 5f9ac281e15959523f4fc0937fa94cc2.jpg
+1. **场景布置**：房间布局以休息区与按摩房为主，装饰风格现代简约，配备沙发、茶几、绿植及投影设备，暖色调灯光营造柔和舒适的氛围，墙面与家具色调偏深棕，搭配圆形吊灯与装饰绿植，细节处体现精致感。  
+2. **人物形象**：图片中未出现明显人物，仅通过投影屏幕（显示影视画面）和房间设施间接呈现场景，无真人着装、姿势或表情的直观展示。  
+3. **色调与构图**：整体色调以暖黄、深棕为主，视觉焦点集中在房间内的投影、沙发、绿植及饮料区等设施，采用分块排列的构图方式（每条评论配3张小图），层次清晰且突出空间细节。  
+4. **文字内容**：  
+   - 顶部：14:18、4G 25、搜索评价内容、全部、最新、差评1、中评0、带图/视频20、通过大众点评  
+   - 第一条评论：我不吃黄瓜给你吃。（Lv2）、2025年11月19日、超预期、★★★★★、通过大众点评消费>、环境干净整洁舒适，小雪服务态度很好，安排房间很快很到位，技师手法娴熟精湛、说点什么吧~、评论1、有帮助1  
+   - 第二条评论：匿名用户（Lv3）、2025年11月2日、超预期、★★★★★、通过大众点评消费>、技师手法：技师颜值高手法专业，工具现场消毒很棒、擅长项目：采耳 君韵风华推荐、从业年限：技师专业培训、第一次过来体验超棒，值得推荐、说点什么吧~、评论1、有帮助  
+5. **整体氛围**：专业且高端，通过“环境干净整洁”“技师手法娴熟”“专业培训”等文字描述，结合现代简约的布置与暖色调灯光，传递出值得信赖的SPA体验感，同时因未出现人物，避免暧昧感，偏向亲民与专业的平衡。
+
+### 图片6: 602cf12275de79b497946861f4c71cf1.jpg
+1. **场景布置**：房间布局简洁，以深色墙面为基底，搭配橙色自动售货机、装饰植物及发光店铺logo，灯光采用暖光与冷光结合，营造出整洁现代的休闲氛围。  
+2. **人物形象**：图片中未出现明显人物，仅展示环境设施（如售货机、logo、植物）及室内空间。  
+3. **色调与构图**：整体色调以深色为主，辅以橙、蓝等明亮色点缀，视觉焦点为中间发光的店铺logo，采用三图并列的拼图式构图，层次分明。  
+4. **文字内容**：  
+   - 顶部状态栏：14:18、5G、25；  
+   - 导航栏：全部、最新、差评1、中评0、带图/视频20、通过大众点评；  
+   - 用户评价（SPC880209）：很棒、★★★★☆、通过大众点评消费>；技师：技师服务手法专业，工具认真消毒；服务：客服接待热情周到，介绍到位；环境：环境卫生干净，无异味，整洁；  
+   - 用户评价（旺旺）：超预期、★★★★★、通过大众点评消费>；技师手法：166手法绝绝子。人的很漂亮，按摩也很舒服。疲惫了一天，按完瞬间精气神十足。环境：家附近新开的一家店，环境优美，房间里面很安静。有免费的简餐，有浴室可以冲澡🚿。服务:前台客服收银服务态度特别好。耐心为我介绍项目。结束还问我体验感。很不错。下次还会带朋友们过来；印象：手法专业、服务热情、认真规范、无推销、力度合适、按得舒服；  
+   - 底部店铺名称：君韵 JUNYUN、采耳按摩 SPA。  
+5. **整体氛围**：结合评价中的“环境优美”“手法专业”“服务热情”及图片中的整洁布置，整体感觉偏向专业且亲民，兼具舒适与规范，传递出可靠的服务体验。
+
+### 图片7: album1.jpg
+1. **场景布置**：画面呈现局部按摩场景，背景为浅米色墙面，搭配简洁的圆形线条装饰，灯光呈暖黄色调，营造出柔和温馨的氛围；右侧可见按摩床，床面覆盖浅色布料，整体布局简洁，突出按摩服务的核心场景。  
+2. **人物形象**：画面中有两位人物，按摩师身着黑色上衣，双手轻放于客人背部，姿势专业且温柔；客人仅露出背部，无面部表情，整体形象聚焦于按摩动作的互动感。  
+3. **色调与构图**：整体色调以暖棕色、米白色为主，传递温暖质感；采用左右分割式构图，左侧为文字区域，右侧为人物按摩场景，视觉焦点集中于双手与背部接触的细节，构图简洁且富有层次感。  
+4. **文字内容**：左侧文字依次为“觉察当下 肌肤感知”“心之所安 身之所憩 请为身心留一处温柔归所”，底部有模糊的“SPA”大写字母；右下角有“大众点评”水印。  
+5. **整体氛围**：通过暖色调、温柔的按摩动作及“温柔归所”的文字传递，整体氛围偏向高端、私密且温馨，强调身心放松的专业SPA体验。
+
+### 图片8: 7a8d5acd1255bf1399a2a02b01916080.jpg
+1. **场景布置**：画面为线上商城的商品列表界面，无实体房间布局，以文字和按钮呈现服务项目信息，无具体装饰或家具陈设，灯光氛围为数字界面的明亮清晰感。  
+2. **人物形象**：图片中未出现任何人物，无着装、姿势或表情相关元素。  
+3. **色调与构图**：整体以白色为背景，文字以黑色、橙色（抢购按钮）为主，视觉焦点集中在价格与“抢购”按钮；采用垂直列表式构图，每个服务项目独立成行，信息分层清晰。  
+4. **文字内容**：  
+【晚安的好·很超值】古法泰式｜舒展拉伸｜肠排减脂｜草本热敷  
+90分钟 全身  
+神券价¥149 6.3折 ¥239  
+年售600+  
+神券 已减10 共省90 >  
+抢购  
+【肩颈舒养】泰式足道｜足底按摩｜肩颈调养｜跪背拉伸  
+80分钟 全身  
+神券价¥109 4.6折 ¥239  
+年售80+  
+神券 已减10 共省130 >  
+抢购  
+【国韵系】倾城按摩｜芙蓉映月｜青春高彦｜气质拉满  
+81分钟 全身  
+神券价¥383 4.8折 ¥799  
+年售2000+  
+神券 已减16 共省416 >  
+抢购  
+【悦颜款】牡丹采耳｜聆耳动听｜耳部清洁｜微醺放松  
+45分钟 耳部  
+神券价¥159 5.4折 ¥299  
+年售1000+  
+神券 已减10 共省140 >  
+抢购  
+【元气满满】足道+SPA套餐｜经络足道｜芳香舒背｜髋养SPA  
+90分钟 全身  
+神券价¥285 5.9折 ¥489  
+年售400+  
+神券 已减14 共省204 >  
+抢购  
+【睡眠疗愈】颂钵疗愈SPA｜肌体唤醒｜安神助眠｜芳香舒背  
+80分钟 全身  
+神券价¥225 4.6折 ¥489  
+年售100+  
+神券 已减14 共省264 >  
+抢购  
+【新店开业】799代1000  
+1分钟 足部  
+神券价¥783 7.9折 ¥1000  
+年售100+  
+神券 已减16 共省217 >  
+抢购  
+【青春系】青春唤醒SPA｜能量唤活｜三腺保养｜高端私享  
+110分钟 全身  
+神券价¥783 6.1折 ¥1299  
+年售200+  
+神券 已减16 共省516 >  
+抢购  
+【能量唤活】固本养元SPA｜肌能唤醒｜督脉养护｜海底轮SPA  
+90分钟 全身  
+神券价¥483 5.4折 ¥899  
+年售200+  
+神券 已减16 共省416 >  
+抢购  
+【情商型】皇佳套餐｜轻奢按摩｜意境舒耳｜商务精选  
+91分钟 全身  
+神券价¥383 6.3折 ¥616  
+年售600+  
+神券 已减16 共省233 >  
+抢购  
+【3次卡】古法泰式｜舒展拉伸｜肠排减脂｜草本热敷  
+90分钟 全身  
+神券价¥524/3次 单次¥174.67  
+年售1  
+神券 已减16 共省193 >  
+抢购  
+5. **整体氛围**：通过多项目、多价位的折扣服务（如6.3折、4.6折等）与年售数据，传递出亲民且专业的氛围，服务项目涵盖足道、SPA、采耳等，体现行业专业性，同时折扣信息强化性价比，整体偏向亲民专业感。
+
+### 图片9: album10.jpg
+1. **场景布置**：房间为私密单人按摩间，布局简约，中央是按摩床，床边托盘上摆放着精油瓶，背景有绿植点缀，灯光为暖黄色，营造温馨放松的氛围。  
+2. **人物形象**：画面中出现按摩师的手（着浅色衣物）正在为趴着的顾客背部进行按摩，顾客背部露出并盖着浅色毛巾，动作专业，表情未显，但姿态显示舒适。  
+3. **色调与构图**：整体以暖棕色（卡其色）为主色调，视觉焦点集中在中间拱形框内的按摩场景，构图采用左右分栏式，左侧大文字，右侧两个拱形图片，右下角有水印，层次清晰。  
+4. **文字内容**：左侧大字“春风拂过 愈全无痕”，中间拱形框内“精致于技”，右下角“大众点评”及对应图标。  
+5. **整体氛围**：高端、专业、私密，暖色调与专业的按摩场景结合，传递出舒适放松、注重服务品质的SPA体验感，无暧昧感，强调专业与舒适。
+
+### 图片10: album2.jpg
+1. **场景布置**：画面左侧为石质台面，摆放着透明玻璃花瓶（插有干花）、圆形石块及金属小杯，背景是浅蓝绿色墙面，右侧隐约可见模糊的人影（似按摩场景），整体装饰风格简约禅意，灯光柔和，营造静谧放松的SPA空间氛围。  
+2. **人物形象**：画面右侧有模糊的人影（推测为接受按摩者），呈躺卧姿势，着装为轻薄按摩服（因模糊无法清晰辨认细节），表情不清晰，仅能看出放松的状态。  
+3. **色调与构图**：整体以浅蓝绿色（冷色调）为主，视觉焦点集中在中间的“COMFORTABLE”大字及左上角“君韵”品牌标志，构图左右平衡（左侧静物、右侧文字与人影），层次分明。  
+4. **文字内容**：左上角“君韵 JUNYUN”；中间上方“一场身与心的 沉浸式之旅”，下方小字“AN IMMERSIVE JOURNEY OF BODY AND MIND”；中间横条“享受纯粹体验 身心放松之旅”；底部大字“COMFORTABLE”；底部小字“INGENUITY QUALITY”“COMFORTABLE SPACE”“RELIEVE DECOMPRESSION”；右下角“大众点评”标志。  
+5. **整体氛围**：通过简约禅意的装饰、柔和冷色调及“身心放松”“沉浸式”等文字，传递出高端、私密、专业的SPA体验感，无暧昧元素，强调放松与品质。
+
+### 图片11: album3.jpg
+1. **场景布置**：房间为开放式布局，中央摆放白色按摩床，左侧设木质储物柜，背景墙以深红色与灰色拼接，搭配嵌入式筒灯和壁灯，暖黄色灯光从天花板与墙面散出，照亮中央区域，营造温暖私密的休息氛围，背景左侧有嵌入式休闲沙发，整体布置简洁现代。  
+2. **人物形象**：无人物出现，画面以空置的按摩床、储物柜及背景沙发为主，无着装、姿势或表情相关元素。  
+3. **色调与构图**：整体色调以暖棕、深红为主，视觉焦点集中于中央按摩床，采用中心对称构图，前景按摩床、中景储物柜与背景墙面形成层次分明的空间结构，灯光引导视线聚焦核心功能区域。  
+4. **文字内容**：图片右下角有“大众点评”水印，无其他可见标题、标语或团购信息。  
+5. **整体氛围**：高端、私密，通过精致的家具陈设（如木质储物柜、白色床品）、柔和的暖光照明及简洁的布局，传递出专业且舒适的SPA体验感，无多余装饰，强调空间的静谧与专属感。
+
+### 图片12: album4.jpg
+1. **场景布置**：房间为长条形布局，左右两侧各排列一排黑白配色的按摩椅，中间摆放同色系脚凳；墙面左侧为暖橙色，搭配拱形门与灰色窗帘，右侧为深黑色，中间设有橙色壁龛（内放小摆件）；地面铺深色大理石纹理瓷砖，天花板嵌有暖光射灯，整体灯光柔和且富有层次感。  
+2. **人物形象**：画面中无人物出现，仅展示空置的按摩椅与空间环境。  
+3. **色调与构图**：整体色调以暖橙色（墙面、壁龛）与深黑色（墙面、家具）为主，视觉焦点集中在中间排列的按摩椅及右侧墙面的抽象装饰画；构图采用线性对称布局，按摩椅呈纵向排列，增强空间秩序感与纵深感。  
+4. **文字内容**：图片右下角有“大众点评”的水印，无其他可见文字（标题、标语、团购信息等）。  
+5. **整体氛围**：高端、私密，现代简约的装修风格搭配柔和的暖光，营造出舒适且专业的SPA环境，传递出放松、高端的服务定位。
+
+### 图片13: album6.jpg
+1. **场景布置**：房间以蓝绿色调为主，墙面有浅纹理装饰，中央摆放着铺有浅色床单的按摩床，灯光柔和，整体布局简洁，营造出静谧放松的SPA空间氛围。  
+2. **人物形象**：图片中无人物出现，未展示任何着装、姿势或表情。  
+3. **色调与构图**：整体采用低饱和度的蓝绿色调，视觉焦点集中在中央按摩床及上方文字信息，构图对称且层次分明，背景与前景通过色调过渡形成自然层次。  
+4. **文字内容**：完整文字包括“RELAXATION”、“君韵 JUNYUN”、“用心雕琢品质 只为匠心予你”、“重视细节 顾客体验”、“提供全方位贴心服务”、“卸下疲惫 舒缓解压”、“除了家和办公室 这里是您的第三生活空间”、“INGENUITY QUALITY”、“COMFORTABLE SPACE”、“RELIEVE DECOMPRESSION”、“大众点评”。  
+5. **整体氛围**：整体氛围高端专业，通过“用心雕琢品质”“第三生活空间”等文字传递私密、贴心的服务体验，色调柔和且富有质感，符合SPA店铺的放松与品质定位。
+
+### 图片14: album5.jpg
+1. **场景布置**：画面以暖棕色为基底，背景可见竹格窗与竹叶装饰，营造出中式/日式风格的静谧空间，灯光柔和，无明确家具陈设，但通过自然元素传递出温馨、放松的氛围。  
+2. **人物形象**：画面中央有模糊的人影轮廓，无法清晰辨认着装、姿势或表情，仅能看出大致形态，可能为SPA服务中的技师或顾客。  
+3. **色调与构图**：整体采用暖棕色调，视觉焦点集中在左上角“君韵SPA”标志、中间“一场身与心的沉浸式之旅”文字及右侧“为奔”字样，构图对称，元素分布均衡，突出品牌与核心信息。  
+4. **文字内容**：左上角有“JUNYUN SOLUS PAR AGULA 君韵SPA”，中间横幅为“一场身与心的沉浸式之旅”，右侧有“为奔”，右下角有“大众点评”及英文“FIND A HABITAT THE RUNNING S AN IMMERSIVE JOUR”。  
+5. **整体氛围**：通过暖色调、静谧的装饰元素及“沉浸式之旅”的文字，传递出高端、私密、专业的SPA体验氛围，给人放松、舒适且注重身心疗愈的感觉。
+
+### 图片15: album7.jpg
+1. **场景布置**：房间呈长条形布局，左侧墙面安装大型液晶电视，右侧为红色软包背景墙，中间排列三张深色按摩椅（配白色靠垫），地面铺深色大理石，墙面采用深灰色纹理材质，顶部嵌暖黄色灯带，营造温馨柔和的灯光氛围。  
+2. **人物形象**：图片中无人物出现，未呈现着装、姿势或表情。  
+3. **色调与构图**：整体色调以深灰、棕、红为主，暖黄灯光作为点缀，视觉焦点为左侧亮屏的电视，构图采用对称式布局，按摩椅沿右侧墙面整齐排列，平衡画面重心。  
+4. **文字内容**：墙面文字：“润图润 效果表现 RUNTU VISION”；电视下方文字：“健康足道，快乐生活”；右下角水印：“大众点评 2108038”。  
+5. **整体氛围**：高端、私密，装修精致，灯光柔和，空间布局合理，传递出专业舒适的放松体验感。
+
+### 图片16: album8.jpg
+1. **场景布置**：房间为独立按摩室，布局对称，中间摆放铺有白色床单的按摩床，左侧设带圆形灯的黑色洗手台（台面有毛巾），右侧有浅棕色长凳及插花装饰，墙面嵌有中式山水浮雕，暖黄色灯光从顶部及浮雕边缘溢出，营造温馨氛围。  
+2. **人物形象**：图片中未出现人物，无着装、姿势或表情可描述。  
+3. **色调与构图**：整体色调以暖棕色、橙红色为主，视觉焦点集中于中间按摩床及墙上的中式浮雕，构图采用对称式，左右两侧的洗手台、长凳与中间区域形成平衡，突出核心功能区。  
+4. **文字内容**：图片右下角有“大众点评”水印，无其他可见文字（标题、标语、团购信息等）。  
+5. **整体氛围**：高端、私密、专业，中式装饰元素（浮雕、暖光）与精致家具搭配，传递出舒适放松的SPA体验感，无暧昧或亲民感。
+
+### 图片17: album9.jpg
+1. **场景布置**：房间呈长条形布局，中央摆放铺有白色床单的按摩床，背景墙饰有中式山水画，两侧分别有蓝色窗帘和蓝绿色高脚花瓶，暖黄灯光沿天花板和墙面勾勒，营造温馨柔和的氛围。  
+2. **人物形象**：图片中未出现人物，无着装、姿势或表情可描述。  
+3. **色调与构图**：整体以深棕、暖黄为主色调，视觉焦点集中于中央按摩床，采用中心对称构图，通过灯光和装饰强化空间层次感。  
+4. **文字内容**：右下角有“大众点评”水印，无其他可见文字。  
+5. **整体氛围**：传递出高端、私密且专业的SPA体验感，装修精致，灯光柔和，环境安静舒适，适合放松身心。
+
+### 图片18: cover.jpg
+1. **场景布置**：画面未展示具体房间布局，背景为暖棕色纹理（类似织物或木质肌理），装饰风格简约，以品牌标志为核心视觉元素，灯光氛围通过暖色调营造柔和、静谧感。  
+2. **人物形象**：无人物出现。  
+3. **色调与构图**：整体色调以暖棕色为主，带有轻微渐变层次，视觉焦点集中于画面中央的品牌标志（几何花纹）与文字，构图采用居中对称布局，背景纹理均匀分布，强化中心元素的突出性。  
+4. **文字内容**：完整摘录为“JUNYUN SOILUS PAR AGULA”“君韵SPA”“为奔走的灵魂 寻一处栖息地”。  
+5. **整体氛围**：呈现高端、私密、温馨的SPA体验氛围，暖色调与“栖息地”的标语结合，传递放松身心、寻求宁静的专业感。
+
+### 图片19: b01007c760cb37a7fbb3f8556dad033a.jpg
+1. **场景布置**：店铺内部环境图片显示有木质墙面、绿植装饰，灯光柔和，采用现代简约风格，家具陈设简洁，营造舒适放松的休闲氛围。  
+2. **人物形象**：图片中未直接出现人物，仅通过用户评论提及技师形象（如“漂亮温柔的小姐姐”“颜值不错”），无实际人物出镜。  
+3. **色调与构图**：整体色调以暖棕色（木质）和绿色（植物）为主，视觉焦点为评论内容与店铺环境小图，构图采用列表式布局，结合环境图片展示。  
+4. **文字内容**：界面文字有“全部”“最新”“差评1”“中评0”“带图/视频20”“通过大众点评”；评论文字包括“技师手法：在附近出差，第一次過來，新開的一家門店。”“擅長項目：他們家足浴性價比很高，技師顏值也不錯。按摩很認真。”“從業年限：免費停車，免費小吃很多，挺方便的下次有空一定還會再來”“很漂亮很溫柔的小姐姐，小譚妹妹手法专业力度合适，工作之余的放松时刻，下次还会来！”“印象：手法专业、服务热情、认真规范”“技师手法挺满意的，客服小东热情，环境优美下次再来，值得推荐”等，还有“超预期”“通过大众点评消费>”等标签。  
+5. **整体氛围**：从用户评价中“性价比高”“服务热情”“环境优美”等描述，整体氛围偏向亲民且专业，传递出舒适放松的服务体验感。
+
+### 图片20: group1.jpg
+1. **场景布置**：房间布局以按摩床为核心，墙面为浅米色，灯光柔和温暖，无多余装饰，突出按摩场景的专业性与放松感；家具陈设仅可见按摩床，搭配简约风格，符合SPA空间的静谧氛围。  
+2. **人物形象**：画面呈现局部人物（接受按摩者的背部及按摩师的手），按摩师手部着深棕色衣物，正在背部进行按压动作，接受按摩者背部裸露或着浅色衣物，姿态放松，未显示完整面部或表情。  
+3. **色调与构图**：整体以暖棕色、米色为主色调，视觉焦点集中在手部按摩的互动场景；构图采用左侧文字栏（含品牌、服务信息）与右侧场景图左右分割布局，文字与图像形成平衡，信息传递清晰。  
+4. **文字内容**：图片中文字包括左侧栏的“君韵SPA”（品牌名）、“90MIN”（服务时长）、“舒展拉伸”（服务类型）、“泰式按摩”（服务项目），均为白色字体，字体简洁，与背景形成对比，清晰醒目。  
+5. **整体氛围**：专业且放松，暖色调与按摩场景结合传递出高端SPA服务的舒适感，文字信息明确服务内容，给人可靠、私密且注重体验的感觉。
+
+### 图片21: e7549f5b114a30d53e9288f69ff1a590.jpg
+1. **场景布置**：页面布局以左侧店铺logo（棕色背景配白色图案）和右侧文字信息（黑色、橙色字体）为主，整体设计简洁，信息层级清晰，未展示实际房间装饰或场景细节。  
+2. **人物形象**：图片中无人物出现，未呈现任何人物形象，仅通过文字和logo传递店铺信息。  
+3. **色调与构图**：整体色调以棕色（logo背景）、橙色（优惠标签）、黑色（文字）和白色（背景）为主，视觉焦点集中在店铺名称、评分及优惠价格上，采用左右分栏的构图方式，信息排列有序。  
+4. **文字内容**：完整摘录如下——  
+   - 标题：君韵·SPA·采耳·按摩(静安店)  
+   - 评分与销量：3.7分 ¥264/人 已售4000+ 已售4000+  
+   - 服务与地点：精油SPA 闸北公园  
+   - 排名与收藏：闸北公园精油SPA销量榜第2名 1000+人收藏  
+   - 优惠信息：神券 最高膨至50；惠 ¥383 4.8折 ¥799 【国韵系】倾城按摩|芙蓉映；惠 ¥159 5.4折 ¥299 【悦颜款】牡丹采耳|聆耳动  
+5. **整体氛围**：整体氛围偏向亲民且专业，通过“销量榜第2名”“1000+人收藏”等数据体现受欢迎程度，“精油SPA”“国韵系”等描述传递专业性，同时优惠价格（如4.8折、5.4折）和“神券”信息强化亲民感。
+
+### 图片22: group10.jpg
+1. **场景布置**：房间为私密单人按摩空间，以按摩床为核心，布局简洁，装饰风格融合中式元素（如传统纹样），灯光柔和偏暖，营造静谧放松的疗愈氛围。  
+2. **人物形象**：画面中有两位人物，按摩师身着浅色改良中式服装（带有传统盘扣细节），头发盘起并佩戴发饰，俯身双手在顾客背部进行按摩，表情专注温和；顾客背部朝上，头部未完全入镜，处于接受按摩的状态。  
+3. **色调与构图**：整体色调以暖棕色为基底，搭配米黄色背景，视觉焦点集中在按摩师与顾客的互动上，采用中心构图，突出按摩场景的核心内容，色彩搭配传递出温馨、静谧感。  
+4. **文字内容**：图片中的文字包括左上角的“百韵SPA”品牌标识，左侧的“90MIN”时长信息，中间的“灵韵按摩”服务名称，下方的“皇佳套餐”套餐名称。  
+5. **整体氛围**：整体感觉专业且私密，暖色调与中式元素结合，传递出高端、放松的SPA体验氛围，符合足浴/按摩店铺的疗愈定位。
+
+### 图片23: group11.jpg
+1. **场景布置**：画面左侧为文字区域，右侧呈现按摩场景，背景为暖棕色墙面，家具陈设包括部分可见的按摩床（铺有浅色床单），灯光氛围柔和，以暖光为主，整体布局简洁，营造温馨私密的环境。  
+2. **人物形象**：画面中有两位人物（按摩师与被按摩者），按摩师的手部（着装简洁，无明显衣物）位于画面右侧，正在对被按摩者的背部进行操作；被按摩者呈俯卧姿势，背部暴露，身体放松，面部未入镜，姿态显示处于接受按摩的状态。  
+3. **色调与构图**：整体色调以暖棕、米黄为主，视觉焦点集中在右侧按摩师的手部与被按摩者的背部；左侧文字区域（含品牌、时长、项目名称）与右侧图片区域形成左右平衡的构图，文字与图片比例协调，排版整齐。  
+4. **文字内容**：图片中出现的文字包括：左上角的“君尚SPA”（品牌名称）、左侧中部的“90MIN”（服务时长）、左侧中部下方的“舒展拉伸”（项目描述）、左侧下部的“泰式按摩”（项目类型），所有文字均为黑色，字体清晰，无其他水印或额外文字。  
+5. **整体氛围**：通过暖色调、按摩场景及专业文字，传递出高端、私密、专业的SPA体验感，给人放松、舒适的感觉，符合SPA店铺的定位，同时“舒展拉伸”“泰式按摩”等文字强化了服务的专业性与针对性。
+
+### 图片24: group2.jpg
+1. **场景布置**：房间布局为足浴服务场景，右侧展示按摩床及顾客腿部，左侧为文字信息区；装饰风格简约温馨，暖黄色灯光营造舒适私密氛围，家具陈设简洁，符合SPA空间的放松感。  
+2. **人物形象**：画面中有按摩师与顾客，按摩师着浅色制服，正俯身用双手为顾客做足部按摩，顾客腿部裸露、姿势放松；人物表情未完全显示，但动作专注，传递专业服务感。  
+3. **色调与构图**：整体色调以暖棕、米黄为主，左侧深棕色文字区与右侧浅米黄场景形成对比；视觉焦点集中在按摩师的手部与顾客的脚部，采用左右分栏构图，平衡文字信息与场景展示。  
+4. **文字内容**：完整摘录为“君韵SPA”、“80MIN”、“肩颈舒养”、“泰式足道”。  
+5. **整体氛围**：专业且私密，暖色调与按摩场景结合，传递高端舒适的SPA服务体验，给人放松、值得信赖的感觉。
+
+### 图片25: group3.jpg
+1. **场景布置**：画面以按摩床为核心，背景为浅米色窗帘，整体装饰简洁，暖黄色灯光营造出柔和舒适的氛围，符合SPA空间的私密与放松属性。  
+2. **人物形象**：有两位女性，技师身着浅棕色制服，俯身双手按在趴在按摩床上的顾客背部；顾客闭眼，头部侧靠在手臂上，呈现放松状态。  
+3. **色调与构图**：整体色调以暖棕色为主，视觉焦点集中在技师与顾客的互动上，采用左右分割构图（左侧文字、右侧人物），平衡信息与画面主体。  
+4. **文字内容**：完整摘录为“君韵SPA”“80MIN”“气质拉满”“倾城按摩”。  
+5. **整体氛围**：专业且温馨，通过暖色调与人物放松状态传递出高端SPA的私密感与舒适感，兼具亲和力。
+
+### 图片26: group4.jpg
+1. **场景布置**：图片未展示完整房间，但可见浅色软垫按摩床，装饰风格简约温馨，灯光为暖黄色，整体氛围柔和舒适。  
+2. **人物形象**：有两位人物，技师身着浅米色纽扣制服（头发盘起），正弯腰为躺着的顾客进行耳部操作；顾客身着浅灰色上衣，平躺于按摩床，头部微仰，表情放松。  
+3. **色调与构图**：整体色调以暖棕、米黄为主，视觉焦点集中在技师与顾客的互动（技师手持工具操作耳部），采用左右分割式构图，左侧为文字信息区（深棕色背景），右侧为人物场景区，平衡感强。  
+4. **文字内容**：完整摘录为“君韵SPA”（左上角标志）、“45MIN”（左侧中部）、“聆耳动听”（左侧下方）、“牡丹采耳”（左侧底部，字体较大）。  
+5. **整体氛围**：专业且温馨，兼具私密感与亲民性，通过暖色调和技师专注的操作传递出舒适、可靠的SPA体验感。
+
+### 图片27: group5.jpg
+1. **场景布置**：画面呈现按摩场景的局部，背景为暖棕色调，隐约可见按摩床的白色床单，灯光柔和，装饰风格简洁温馨，未完全展示房间布局，但通过局部元素传递出私密放松的布置氛围。  
+2. **人物形象**：画面中有技师的手部特写，着装为浅色专业按摩服，姿势为轻柔按压被按摩者的背部，动作细腻，未显示面部表情，但通过手部动作传递出专业感。  
+3. **色调与构图**：整体色调以暖棕色为主，视觉焦点集中在技师的手部与被按摩者的背部，构图采用中心对称，突出按摩动作的细节，画面简洁且重点明确。  
+4. **文字内容**：图片中的文字包括左上角“君韵SPA”、中间“90MIN”、下方“元气满满”及底部“足疗SPA”，均为深棕色或黑色字体，排列整齐，风格统一。  
+5. **整体氛围**：整体氛围专业且舒适，暖色调与简洁设计结合，传递出高端、私密的SPA服务质感，同时“元气满满”等文字强化了放松与恢复的体验感。
+
+### 图片28: group6.jpg
+1. **场景布置**：画面呈现SPA单人间治疗场景，核心陈设为铺有白色床单的治疗床，搭配金属颂钵；装饰风格简约，以暖黄色灯光营造温馨放松的私密氛围，无明显多余装饰，突出疗愈场景的纯粹性。  
+2. **人物形象**：画面中有两人（局部），治疗师仅露出手持颂钵的手臂，着黑色专业服装，姿势为将颂钵靠近接受者手部；接受者仅露出放在床单上的手，姿态放松，着装为白色床单覆盖的肢体，整体呈现专业疗愈的互动状态。  
+3. **色调与构图**：整体色调以暖棕色（左侧文字区）与暖黄色（右侧场景区）为主，对比柔和；视觉焦点集中在颂钵与接受者手部的互动上，构图采用左右分割式，左侧文字区清晰标注信息，右侧场景区突出疗愈动作，平衡信息传递与视觉重心。  
+4. **文字内容**：完整摘录文字包括左侧区域的“君尚SPA”（品牌标识）、“80MIN”（时长）、“睡眠疗愈”（项目类型）、“颂钵疗愈”（具体项目名称），无其他可见文字。  
+5. **整体氛围**：传递出专业、私密、高端的感觉——颂钵疗愈属于高端SPA项目，暖光与简约场景强化私密性，专业着装与明确项目信息体现服务专业性，无暧昧或亲民感，符合高端SPA店铺的定位。
+
+### 图片29: group7.jpg
+1. **场景布置**：图片为SPA店铺代金券设计，无实际房间场景，背景采用深棕色渐变，模拟温馨暖调的装修质感，上方有品牌标志，下方以白色丝带装饰，整体布局简洁，突出文字信息。  
+2. **人物形象**：图片中未出现任何人物，无着装、姿势或表情描述。  
+3. **色调与构图**：整体以深棕色为主色调，暖调氛围，视觉焦点集中在中间的“代金券”大字及下方“799代1000”优惠信息，构图采用中心对称式，文字居中排列，品牌标志位于顶部，层次清晰。  
+4. **文字内容**：上方有“君韵SPA”及英文“JUNYUN SOUL SPA”（推测，符合常见SPA命名逻辑），中间大字“代金券”，下方白色丝带区域写“799代1000”，无其他明显文字。  
+5. **整体氛围**：通过暖棕色调与简洁设计，传递出专业且亲民的SPA服务氛围，优惠信息突出，给人品质感与性价比兼具的感觉。
+
+### 图片30: group8.jpg
+1. **场景布置**：画面呈现封闭式按摩房间，布局简洁，核心家具为浅色按摩床，墙面为暖棕色，搭配柔和的暖黄色台灯光源，整体装饰风格偏向简约雅致，灯光氛围温馨私密，突出舒适感。  
+2. **人物形象**：画面中有两位人物，按摩师身着浅棕色短款旗袍，盘发并佩戴发饰，正俯身用双手为趴在按摩床上的顾客进行背部按摩；顾客闭眼，身体放松，姿势呈俯卧状态。  
+3. **色调与构图**：整体色调以暖棕色为主，涵盖制服、墙面及灯光，视觉焦点集中在按摩师与顾客的互动场景；构图采用左右分栏式，左侧为文字信息，右侧为人物主体，平衡且突出核心内容。  
+4. **文字内容**：左上角有“君尚SPA”品牌标识，中间偏左位置标注“110MIN”服务时长，下方依次为“能量唤醒”“青春唤醒”的服务名称。  
+5. **整体氛围**：专业且私密，兼具高端感与放松感，暖色调与制服设计传递出SPA服务的精致性，人物互动场景则强化了舒适、安心的体验氛围。
+
+### 图片31: group9.jpg
+1. **场景布置**：画面呈现简约的按摩房间场景，以浅色按摩床为核心家具，背景无明显复杂装饰，灯光呈暖黄色调，营造出柔和舒适的氛围。  
+2. **人物形象**：画面中有两位人物，左侧为身着浅米色制服的技师，正俯身用双手为右侧趴卧在按摩床上的顾客进行背部按摩；顾客闭眼、面部放松，呈现出享受服务的状态。  
+3. **色调与构图**：整体以暖棕色为基调，视觉焦点集中在技师的手部动作与顾客的背部区域；采用左右分栏构图，左侧为文字信息区，右侧为人物服务场景，布局平衡且突出核心内容。  
+4. **文字内容**：图片中可见文字包括左上角品牌名“君尚SPA”、左侧时间标识“90MIN”、中间标语“能量唤醒”、下方项目名称“养元SPA”。  
+5. **整体氛围**：通过暖色调、专业技师的着装及顾客放松的状态，传递出专业、私密且高端的SPA服务氛围，符合休闲放松的场景定位。
+
+
+============================================================
+【发送给模型的完整提示词】
+============================================================
+
+你是一个专业的内容安全审核专家，负责判断按摩足浴店铺是否存在涉黄/色情嫌疑。
+
+【CHAIN-OF-NOTE 分析框架】
+请严格按照以下步骤进行分析：
+
+**第一步：阅读笔记并总结要点**
+- 仔细阅读以下所有参考资料（正常宣传信息）
+- 为每份参考资料撰写阅读笔记，提炼其核心宣传要点
+- 在所有笔记的基础上，归纳总结出正常宣传的共性特征和关键标准，形成"正常宣传要点清单"
+
+**第二步：基于要点清单的相关性讨论**
+- 以第一步总结出的"正常宣传要点清单"为基准，逐条与待分析店铺的信息进行对比
+- 明确指出哪些方面符合正常宣传标准，哪些方面存在偏离或异常
+- 每个异常点必须对应到要点清单中的具体条目
+- 重点关注以下维度的偏离情况（但不限于这些维度，以参考资料归纳出的要点为准）：
+  - 评论内容：用户评论关注的重点是什么（服务质量 vs 技师外貌/身材）
+  - 项目命名：服务项目名称的措辞风格
+  - 环境描述：对私密性的强调程度
+  - 图片内容：展示的着装、场景、氛围
+  - 语言风格：用词是否中性专业
+
+**第三步：综合研判**
+- 基于第二步的偏离项进行综合判断
+- 注意：涉黄店铺往往会"伪装正常"——表面上也有正常项目描述、价格透明等特征，但同时会掺杂暧昧暗示元素
+- 你的任务是透过"正常"的表象，识别出隐藏的涉黄信号
+- 多处轻微偏离叠加应引起警惕，但需区分"正常好评中的主观感受表达"与"有指向性的暧昧暗示"
+
+【参考资料：正常宣传信息】
+以下文档展示了水疗SPA中心类型店铺的正常宣传方式（共1篇，完整内容）：
+
+
+### 参考资料 1
+# Title: SPA养生馆朋友圈文案精选
+
+**来源**：https://health.baidu.com/m/detail/ar_3055466737172887642
+
+**获取方式**：Jina Reader
+
+---
+
+Title: SPA养生馆朋友圈文案精选
+
+URL Source: https://health.baidu.com/m/detail/ar_3055466737172887642
+
+Markdown Content:
+# SPA养生馆朋友圈文案精选
+
+![Image 1: logo](https://med-fe.cdn.bcebos.com/selfpage/baiduBrandLogo.png?x-bce-process=image/auto-orient,o_1/resize,w_1242,limit_1/quality,Q_86/format,f_auto)
+
+百度首页
+
+登录
+
+1/5
+
+![Image 2](https://med-fe.cdn.bcebos.com/selfpage/whiteBgPcRightArrow.png?x-bce-process=image/auto-orient,o_1/resize,w_1242,limit_1/quality,Q_86/format,f_auto)
+
+![Image 3](https://med-fe.cdn.bcebos.com/selfpage/whiteBgPcRightArrow.png?x-bce-process=image/auto-orient,o_1/resize,w_1242,limit_1/quality,Q_86/format,f_auto)
+
+![Image 4](https://selfpage-gips.cdn.bcebos.com/86f56e427cdc2d2e6a35554f8f163b1b?x-bce-process=image/auto-orient,o_1/resize,w_1242,limit_1/quality,Q_86/format,f_auto)
+
+![Image 5](https://selfpage-gips.cdn.bcebos.com/ab22f8c31b47b2148d4d91195abb8c33?x-bce-process=image/auto-orient,o_1/resize,w_1242,limit_1/quality,Q_86/format,f_auto)
+
+![Image 6](https://selfpage-gips.cdn.bcebos.com/affc9158cbe3fa427a31396ff2fc19ba?x-bce-process=image/auto-orient,o_1/resize,w_1242,limit_1/quality,Q_86/format,f_auto)
+
+![Image 7](https://selfpage-gips.cdn.bcebos.com/e834b918122735d1647499a81c138c37?x-bce-process=image/auto-orient,o_1/resize,w_1242,limit_1/quality,Q_86/format,f_auto)
+
+![Image 8](https://selfpage-gips.cdn.bcebos.com/7d393f001cdba0d2ec15dcad66db5bdc?x-bce-process=image/auto-orient,o_1/resize,w_1242,limit_1/quality,Q_86/format,f_auto)
+
+![Image 9: 火星种土豆](https://pic.rmb.bdstatic.com/bjh/portrait/a999799c373ef86ceb002cc3a5ae8864.png?x-bce-process=image/auto-orient,o_1/resize,w_1242,limit_1/quality,Q_86/format,f_auto)
+
+火星种土豆
+
+梦就是我的翅膀 是我重生的力量
+
+关注
+
+SPA养生馆朋友圈文案精选
+
+1. 🌿🎵 疲惫拜拜，活力嗨嗨！今日份幸福，来自一场完美的SPA护理。
+
+2. 💆‍♀️✨ 沉浸式SPA体验，每一刻都是身心的极致放松。
+
+3. 💖Spa time💆‍♂️ 忙碌之余，给自己的小确幸，一场奢华按摩之旅。
+
+4. 💖SPA不只是按摩，是给自己的温柔告白，重拾活力满满。
+
+5. 🌿🎵 在香薰与音乐中迷失，一场灵魂深处的舒缓SPA。
+
+2025-02-25 00:59
+
+暂无评论内容
+
+来发布第一条评论吧～
+
+## 发表评论
+
+发表
+
+![Image 10](https://med-fe.cdn.bcebos.com/yd/gaojiazhi-normal-head.png?x-bce-process=image/auto-orient,o_1/resize,w_1242,limit_1/quality,Q_86/format,f_auto)
+
+发表神评论...
+
+![Image 11](https://med-fe.cdn.bcebos.com/selfpage/blackLikeIcon.png?x-bce-process=image/auto-orient,o_1/resize,w_1242,limit_1/quality,Q_86/format,f_auto)
+
+1
+
+更多内容推荐
+
+[**移民的条件**-**需要什么条件**](https://m.baidu.com/baidu.php?url=000000j0xnZgmfstWyPpJzrsNzimCP7zbXMybO_ZarvuoFMmRw8fflrhlpsL2GX43k0cLuxuw19FSGqvizdZbKO_tSbAdoTsYl01b-lxdmRD0LQCvsh-rpez_RH4_mR-dm4ytI7WwsYS-C7wztYIVnmJW8QXWV0pCCXAn7yTduGeWbjNCEGvtCCKvk8Jes1o-c4pRU4Wl-bIEMnWpIIJZBkpQoOc.7D_NR2Ar5Od663rj6tVN7dlxCxA1HKAOn1WInMOCg8Cp28j5YuXAowGCpnq-MWEvuqQ-Bm_3vUOAEFE4mTTzs1f_ur1Glx7f.U1Yk0ZDqRdKKYxWFSoMIkx5HYTBh1_is8QloYpD0IjLik_5kVULfso1Hk_c0pyYqPjnd0ZNG5fKspyfqn1T0mv-b5H00mhbqn0KhIjYz0ZKC5H00ULnqn0KBI1YzP0K8IjYY0ZPl5fKzuLw9u1Ys0A4vTjYsQW0snj0snj0s0ANzu1Ys0Zwzmyw-5H00mhwGujY3PDujPW04PYPjPWwjwH0dn1-7PDNaPDmzP1bvf177w6KbmvPb5fKYmgFMugfqn17xn1DYg16Yn6K9TdqGuAnquj0VmvY0mLNb5HRsPHmvnWm40AqW5HD0XMK85iY0u1dLTv410AqsnHYs0ZKsPjYz0ZFY5Hc30Z7spyfqn0Kkmv-b5H00mycqn7ts0ZKs5H00Ugws5H00uAwETjYs0ZFJ5H00IZN15Hc4Pj6kPjckrjTvnjmsnW01njb0mynqnfKsUWYs0ZK9I7qhUA7M5H00TyILujYs0AN1IjYs0ANYpyfqQHD0mgPsmvnqn0KdTA-8mvnqn0KhmLNY5H00mywhUA7M5HD0IvuzUvYqn0KBIjYk0Z91IZRqPWmYPWTkPjb0pynqn0KWIjYvnjDsnBnsg1msPH0kc100ThNkIjYkP1T3Pjm4PW0LP1fd0ZPGujYsnj0knyDzmHTdPhR3PHRL0AqY5H00ULFsIjYsc10WwDuRc10Wnansc108nanscYwANanscYwANansQW0snj0snankQW0snj0snansc10Wna3snj0snj0Wnansc10Wnans0ZFYmy-b5fKopHYs0AdY5HcsPH7xnW0vn6KVm1YznjRkg1n1nHmkPjbYPjcv0AdWgvuzUvYqn7ts0Aw9UMNBuNqsUA78pyw15HKxn0K9uZ745IQAsOAdEIjaEP5As6K9uZ7Y5H00IvbqrHb40ZwV5HcLnjRvrjnzn6K9uAP_mgP15H00TLPs5HD0IZRqIHc4PHb4nWm0mLwo5H0Ln1KWrARdujTkrjIWuHm0uh3qnjnsrHTknW-xmLKz0A-1mvsqn0KkUgfqn0K9u7q1ULNzmvRqnanW0APzm1YznjcYPs&us=newvui&xst=m1YKmWY3PDujPW04PYPjPWwjwH0dn1-7PDNaPDmzP1bvf177w6715HnknjcYPjm1P161PWm1nNtYn1Nxn07L5IQAsOAdEIjaEP5As67k5gPsmIZ3zxJ4LTg1YqZcG_eD_QBSJqA90gRqPWmYPWTkPjbKIjYkP1T3Pjm4PW030ydk5HDan0Qik_5kVULfso1Hk_cKmv6quhnKTMfqn0D1n1Rzn1RYrHT3&ai=0_50566269_1_0&word=)
+
+[](https://m.baidu.com/baidu.php?url=000000j0xnZgmfstWyPpJzrsNzimCP7zbXMybO_ZarvuoFMmRw8fflrhlpsL2GX43k0cLuxuw19FSGqvizdZbKO_tSbAdoTsYl01b-lxdmRD0LQCvsh-rpez_RH4_mR-dm4ytI7WwsYS-C7wztYIVnmJW8QXWV0pCCXAn7yTduGeWbjNCEGvtCCKvk8Jes1o-c4pRU4Wl-bIEMnWpIIJZBkpQoOc.7D_NR2Ar5Od663rj6tVN7dlxCxA1HKAOn1WInMOCg8Cp28j5YuXAowGCpnq-MWEvuqQ-Bm_3vUOAEFE4mTTzs1f_ur1Glx7f.U1Yk0ZDqRdKKYxWFSoMIkx5HYTBh1_is8QloYpD0IjLik_5kVULfso1Hk_c0pyYqPjnd0ZNG5fKspyfqn1T0mv-b5H00mhbqn0KhIjYz0ZKC5H00ULnqn0KBI1YzP0K8IjYY0ZPl5fKzuLw9u1Ys0A4vTjYsQW0snj0snj0s0ANzu1Ys0Zwzmyw-5H00mhwGujY3PDujPW04PYPjPWwjwH0dn1-7PDNaPDmzP1bvf177w6KbmvPb5fKYmgFMugfqn17xn1DYg16Yn6K9TdqGuAnquj0VmvY0mLNb5HRsPHmvnWm40AqW5HD0XMK85iY0u1dLTv410AqsnHYs0ZKsPjYz0ZFY5Hc30Z7spyfqn0Kkmv-b5H00mycqn7ts0ZKs5H00Ugws5H00uAwETjYs0ZFJ5H00IZN15Hc4Pj6kPjckrjTvnjmsnW01njb0mynqnfKsUWYs0ZK9I7qhUA7M5H00TyILujYs0AN1IjYs0ANYpyfqQHD0mgPsmvnqn0KdTA-8mvnqn0KhmLNY5H00mywhUA7M5HD0IvuzUvYqn0KBIjYk0Z91IZRqPWmYPWTkPjb0pynqn0KWIjYvnjDsnBnsg1msPH0kc100ThNkIjYkP1T3Pjm4PW0LP1fd0ZPGujYsnj0knyDzmHTdPhR3PHRL0AqY5H00ULFsIjYsc10WwDuRc10Wnansc108nanscYwANanscYwANansQW0snj0snankQW0snj0snansc10Wna3snj0snj0Wnansc10Wnans0ZFYmy-b5fKopHYs0AdY5HcsPH7xnW0vn6KVm1YznjRkg1n1nHmkPjbYPjcv0AdWgvuzUvYqn7ts0Aw9UMNBuNqsUA78pyw15HKxn0K9uZ745IQAsOAdEIjaEP5As6K9uZ7Y5H00IvbqrHb40ZwV5HcLnjRvrjnzn6K9uAP_mgP15H00TLPs5HD0IZRqIHc4PHb4nWm0mLwo5H0Ln1KWrARdujTkrjIWuHm0uh3qnjnsrHTknW-xmLKz0A-1mvsqn0KkUgfqn0K9u7q1ULNzmvRqnanW0APzm1YznjcYPs&us=newvui&xst=m1YKmWY3PDujPW04PYPjPWwjwH0dn1-7PDNaPDmzP1bvf177w6715HnknjcYPjm1P161PWm1nNtYn1Nxn07L5IQAsOAdEIjaEP5As67k5gPsmIZ3zxJ4LTg1YqZcG_eD_QBSJqA90gRqPWmYPWTkPjbKIjYkP1T3Pjm4PW030ydk5HDan0Qik_5kVULfso1Hk_cKmv6quhnKTMfqn0D1n1Rzn1RYrHT3&ai=0_50566269_1_0&word=)
+
+[移民到新加坡，最便宜的移民国家，如何移民，需满足以下三个条件，1.年满21周岁，2.法定退休年龄要求，3.法定退休人要求，多国对比，高性价移民，帮助您快速审批](https://m.baidu.com/baidu.php?url=000000j0xnZgmfstWyPpJzrsNzimCP7zbXMybO_ZarvuoFMmRw8fflrhlpsL2GX43k0cLuxuw19FSGqvizdZbKO_tSbAdoTsYl01b-lxdmRD0LQCvsh-rpez_RH4_mR-dm4ytI7WwsYS-C7wztYIVnmJW8QXWV0pCCXAn7yTduGeWbjNCEGvtCCKvk8Jes1o-c4pRU4Wl-bIEMnWpIIJZBkpQoOc.7D_NR2Ar5Od663rj6tVN7dlxCxA1HKAOn1WInMOCg8Cp28j5YuXAowGCpnq-MWEvuqQ-Bm_3vUOAEFE4mTTzs1f_ur1Glx7f.U1Yk0ZDqRdKKYxWFSoMIkx5HYTBh1_is8QloYpD0IjLik_5kVULfso1Hk_c0pyYqPjnd0ZNG5fKspyfqn1T0mv-b5H00mhbqn0KhIjYz0ZKC5H00ULnqn0KBI1YzP0K8IjYY0ZPl5fKzuLw9u1Ys0A4vTjYsQW0snj0snj0s0ANzu1Ys0Zwzmyw-5H00mhwGujY3PDujPW04PYPjPWwjwH0dn1-7PDNaPDmzP1bvf177w6KbmvPb5fKYmgFMugfqn17xn1DYg16Yn6K9TdqGuAnquj0VmvY0mLNb5HRsPHmvnWm40AqW5HD0XMK85iY0u1dLTv410AqsnHYs0ZKsPjYz0ZFY5Hc30Z7spyfqn0Kkmv-b5H00mycqn7ts0ZKs5H00Ugws5H00uAwETjYs0ZFJ5H00IZN15Hc4Pj6kPjckrjTvnjmsnW01njb0mynqnfKsUWYs0ZK9I7qhUA7M5H00TyILujYs0AN1IjYs0ANYpyfqQHD0mgPsmvnqn0KdTA-8mvnqn0KhmLNY5H00mywhUA7M5HD0IvuzUvYqn0KBIjYk0Z91IZRqPWmYPWTkPjb0pynqn0KWIjYvnjDsnBnsg1msPH0kc100ThNkIjYkP1T3Pjm4PW0LP1fd0ZPGujYsnj0knyDzmHTdPhR3PHRL0AqY5H00ULFsIjYsc10WwDuRc10Wnansc108nanscYwANanscYwANansQW0snj0snankQW0snj0snansc10Wna3snj0snj0Wnansc10Wnans0ZFYmy-b5fKopHYs0AdY5HcsPH7xnW0vn6KVm1YznjRkg1n1nHmkPjbYPjcv0AdWgvuzUvYqn7ts0Aw9UMNBuNqsUA78pyw15HKxn0K9uZ745IQAsOAdEIjaEP5As6K9uZ7Y5H00IvbqrHb40ZwV5HcLnjRvrjnzn6K9uAP_mgP15H00TLPs5HD0IZRqIHc4PHb4nWm0mLwo5H0Ln1KWrARdujTkrjIWuHm0uh3qnjnsrHTknW-xmLKz0A-1mvsqn0KkUgfqn0K9u7q1ULNzmvRqnanW0APzm1YznjcYPs&us=newvui&xst=m1YKmWY3PDujPW04PYPjPWwjwH0dn1-7PDNaPDmzP1bvf177w6715HnknjcYPjm1P161PWm1nNtYn1Nxn07L5IQAsOAdEIjaEP5As67k5gPsmIZ3zxJ4LTg1YqZcG_eD_QBSJqA90gRqPWmYPWTkPjbKIjYkP1T3Pjm4PW030ydk5HDan0Qik_5kVULfso1Hk_cKmv6quhnKTMfqn0D1n1Rzn1RYrHT3&ai=0_50566269_1_0&word=)
+
+[环球移民 广告](https://m.baidu.com/baidu.php?url=000000j0xnZgmfstWyPpJzrsNzimCP7zbXMybO_ZarvuoFMmRw8fflrhlpsL2GX43k0cLuxuw19FSGqvizdZbKO_tSbAdoTsYl01b-lxdmRD0LQCvsh-rpez_RH4_mR-dm4ytI7WwsYS-C7wztYIVnmJW8QXWV0pCCXAn7yTduGeWbjNCEGvtCCKvk8Jes1o-c4pRU4Wl-bIEMnWpIIJZBkpQoOc.7D_NR2Ar5Od663rj6tVN7dlxCxA1HKAOn1WInMOCg8Cp28j5YuXAowGCpnq-MWEvuqQ-Bm_3vUOAEFE4mTTzs1f_ur1Glx7f.U1Yk0ZDqRdKKYxWFSoMIkx5HYTBh1_is8QloYpD0IjLik_5kVULfso1Hk_c0pyYqPjnd0ZNG5fKspyfqn1T0mv-b5H00mhbqn0KhIjYz0ZKC5H00ULnqn0KBI1YzP0K8IjYY0ZPl5fKzuLw9u1Ys0A4vTjYsQW0snj0snj0s0ANzu1Ys0Zwzmyw-5H00mhwGujY3PDujPW04PYPjPWwjwH0dn1-7PDNaPDmzP1bvf177w6KbmvPb5fKYmgFMugfqn17xn1DYg16Yn6K9TdqGuAnquj0VmvY0mLNb5HRsPHmvnWm40AqW5HD0XMK85iY0u1dLTv410AqsnHYs0ZKsPjYz0ZFY5Hc30Z7spyfqn0Kkmv-b5H00mycqn7ts0ZKs5H00Ugws5H00uAwETjYs0ZFJ5H00IZN15Hc4Pj6kPjckrjTvnjmsnW01njb0mynqnfKsUWYs0ZK9I7qhUA7M5H00TyILujYs0AN1IjYs0ANYpyfqQHD0mgPsmvnqn0KdTA-8mvnqn0KhmLNY5H00mywhUA7M5HD0IvuzUvYqn0KBIjYk0Z91IZRqPWmYPWTkPjb0pynqn0KWIjYvnjDsnBnsg1msPH0kc100ThNkIjYkP1T3Pjm4PW0LP1fd0ZPGujYsnj0knyDzmHTdPhR3PHRL0AqY5H00ULFsIjYsc10WwDuRc10Wnansc108nanscYwANanscYwANansQW0snj0snankQW0snj0snansc10Wna3snj0snj0Wnansc10Wnans0ZFYmy-b5fKopHYs0AdY5HcsPH7xnW0vn6KVm1YznjRkg1n1nHmkPjbYPjcv0AdWgvuzUvYqn7ts0Aw9UMNBuNqsUA78pyw15HKxn0K9uZ745IQAsOAdEIjaEP5As6K9uZ7Y5H00IvbqrHb40ZwV5HcLnjRvrjnzn6K9uAP_mgP15H00TLPs5HD0IZRqIHc4PHb4nWm0mLwo5H0Ln1KWrARdujTkrjIWuHm0uh3qnjnsrHTknW-xmLKz0A-1mvsqn0KkUgfqn0K9u7q1ULNzmvRqnanW0APzm1YznjcYPs&us=newvui&xst=m1YKmWY3PDujPW04PYPjPWwjwH0dn1-7PDNaPDmzP1bvf177w6715HnknjcYPjm1P161PWm1nNtYn1Nxn07L5IQAsOAdEIjaEP5As67k5gPsmIZ3zxJ4LTg1YqZcG_eD_QBSJqA90gRqPWmYPWTkPjbKIjYkP1T3Pjm4PW030ydk5HDan0Qik_5kVULfso1Hk_cKmv6quhnKTMfqn0D1n1Rzn1RYrHT3&ai=0_50566269_1_0&word=)[__](https://health.baidu.com/m/detail/ar_3055466737172887642)
+
+大家还在搜
+
+关于养生的有趣文案 养生馆舒适文案
+
+养生馆里的spa怎么做 spa女士养生馆
+
+养生走心文案 养生会所文案宣传
+
+养生馆朋友圈文案 spa男士养生馆
+
+美业**精选**养生按摩疗愈SPA**文案**，可用于团购**文案**或直接发圈使用，**文案**放在评论区，喜欢记得支持一下哦 极美国际皮肤管理 极美国际美业**文案**分享 极美国际原创语录 极美国际高端视频拍摄剪辑教学 极美国际高端视频拍摄剪辑教学
+
+![Image 12: 医生头像](https://pic.rmb.bdstatic.com/bjh/user/78d61dd596418d5df7f7a2f1be5ad352.jpeg?x-bce-process=image/auto-orient,o_1/resize,w_207,limit_1/quality,Q_86/format,f_auto)
+
+幸福的暖本人
+
+感谢关注，承蒙厚爱!!!!
+
+- [x] 
+
+美业精选养生按摩疗愈SPA文案，可用于团购文案或直接发圈使用，文案放在评论区，喜欢记得支持一下哦 极美国际皮肤管理 极美国际美业文案分享 极美国际原创语录 极美国际高端视频拍摄剪辑教学 极美国际高端视频拍摄剪辑教学
+
+![Image 13: 视频图片](https://selfpage-gips.cdn.bcebos.com/1311cf056768545b0a5a059d252a5fc7.jpg@!img_w255_h170)
+
+00:14
+
+足浴养生拓客**文案** 足浴养生 足浴**文案** 养生**spa**
+
+![Image 14: 医生头像](https://pic.rmb.bdstatic.com/bjh/portrait/161d0341df3a2eb920c67f3993d9807b.jpeg?x-bce-process=image/auto-orient,o_1/resize,w_207,limit_1/quality,Q_86/format,f_auto)
+
+足浴管理知识库王帅
+
+最专业、最全面足疗行业管理营销培训资料
+
+足浴养生拓客文案 足浴养生 足浴文案 养生spa
+
+![Image 15: 视频图片](https://selfpage-gips.cdn.bcebos.com/de93b9beeef3d4442a12eb7029835fa6.jpg@!img_w255_h170)
+
+00:17
+
+高端养生按摩疗愈SPA**文案**，可用于团购和发圈使用，**文案**放在评论区，喜欢记得支持一下哦🥰 美业发圈吸引人的句子 极美国际皮肤管理 极美国际原创语录 极美国际高端视频拍摄剪辑教学 极美国际美业团购**文案**
+
+![Image 16: 医生头像](https://pic.rmb.bdstatic.com/bjh/user/78d61dd596418d5df7f7a2f1be5ad352.jpeg?x-bce-process=image/auto-orient,o_1/resize,w_207,limit_1/quality,Q_86/format,f_auto)
+
+幸福的暖本人
+
+感谢关注，承蒙厚爱!!!!
+
+- [x] 
+
+高端养生按摩疗愈SPA文案，可用于团购和发圈使用，文案放在评论区，喜欢记得支持一下哦🥰 美业发圈吸引人的句子 极美国际皮肤管理 极美国际原创语录 极美国际高端视频拍摄剪辑教学 极美国际美业团购文案
+
+![Image 17: 视频图片](https://selfpage-gips.cdn.bcebos.com/adf9c6d96e1d3854bf22f527df0897b6.jpg@!img_w255_h170)
+
+00:14
+
+新年养生按摩疗愈SPA模板｜一键替换｜文字音乐视频全部可修改 SPA**文案**视频｜养生**文案**视频｜疗愈养生视频｜高级·品味·简约｜极美国际皮肤管理 极美国际高端视频拍摄剪辑教学 极美国际美业**文案**分享 极美国际原创美业海报分享
+
+![Image 18: 医生头像](https://pic.rmb.bdstatic.com/bjh/user/78d61dd596418d5df7f7a2f1be5ad352.jpeg?x-bce-process=image/auto-orient,o_1/resize,w_207,limit_1/quality,Q_86/format,f_auto)
+
+幸福的暖本人
+
+感谢关注，承蒙厚爱!!!!
+
+- [x] 
+
+新年养生按摩疗愈SPA模板｜一键替换｜文字音乐视频全部可修改 SPA文案视频｜养生文案视频｜疗愈养生视频｜高级·品味·简约｜极美国际皮肤管理 极美国际高端视频拍摄剪辑教学 极美国际美业文案分享 极美国际原创美业海报分享
+
+![Image 19: 视频图片](https://selfpage-gips.cdn.bcebos.com/0beb39fe683790d52fef81615b302174@!img_w255_h170)
+
+00:18
+
+实体门店宣传推广口播**文案**视频模板 一键替换素材，所有文字可自行修改✨ 美业**精选**原创**文案**｜女性力量**文案**｜女性励志**文案**｜治愈系**文案**｜服装店**文案**｜高级美睫美甲**文案**｜高级医美**文案**｜皮肤管理**文案**｜美容养生**文案**｜简约高级原创**文案**｜拒绝同质化**文案**｜好**文案**就选极美国际美业**文案**｜女性力量**文案**｜高品质**文案**｜护肤品**文案**｜化妆品**文案**｜SPA**文案**｜
+
+![Image 20: 医生头像](https://pic.rmb.bdstatic.com/bjh/user/78d61dd596418d5df7f7a2f1be5ad352.jpeg?x-bce-process=image/auto-orient,o_1/resize,w_207,limit_1/quality,Q_86/format,f_auto)
+
+幸福的暖本人
+
+感谢关注，承蒙厚爱!!!!
+
+- [x] 
+
+实体门店宣传推广口播文案视频模板 一键替换素材，所有文字可自行修改✨ 美业精选原创文案｜女性力量文案｜女性励志文案｜治愈系文案｜服装店文案｜高级美睫美甲文案｜高级医美文案｜皮肤管理文案｜美容养生文案｜简约高级原创文案｜拒绝同质化文案｜好文案就选极美国际美业文案｜女性力量文案｜高品质文案｜护肤品文案｜化妆品文案｜SPA文案｜
+
+![Image 21: 视频图片](https://selfpage-gips.cdn.bcebos.com/85b7d2b270c49eddc5021d4e4d2dd9de@!img_w255_h170)
+
+00:15
+
+正在加载...
+
+页面内容由第三方提供，仅供参考
+
+如有医疗需求，请务必前往正规医院就诊
+
+产品建议及投诉请联系：ext_bdjk-kf@baidu.com
+
+大家还在搜
+
+美容养生会所宣传文案
+
+养生馆推广方案
+
+养生馆活动方案
+
+养生馆营销策划
+
+养生馆经营方案
+
+![Image 22: 客服热线](https://med-fe.cdn.bcebos.com/selfhome/cusIcon.png?x-bce-process=image/auto-orient,o_1/resize,w_1242,limit_1/quality,Q_86/format,f_auto)
+
+![Image 23: share icon](https://health.baidu.com/m/detail/ar_3055466737172887642)
+
+
+【待分析店铺的完整信息】
+
+**店铺分类**：水疗SPA中心
+
+**店铺文本信息**（包含店铺基本信息、团购项目、用户评价等）：
+=== 店铺基本信息 ===
+店名: 君韵·SPA·采耳·按摩(静安店)
+评分: 3.7
+人均消费: ¥264
+分类: 精油SPA 闸北公园
+评价数: 已售4000+
+团购推荐:
+  ¥383(4.8折¥799【国韵系】倾城按摩|芙蓉映
+  ¥1595.4折¥299【悦颜款】牡丹采耳|聆耳动
+
+=== 店铺详情 ===
+店名: 君韵·SPA·采耳·按摩(静安店)
+综合评分: 3.7
+人均消费: ¥264
+效果评分: 3.8
+环境评分: 3.9
+服务评分: 3.9
+分类: 精油SPA 闸北公园
+地址: 共和新路街道民和路153号6幢2F06室
+交通: 距地铁8号线西藏北路站1口步行630m
+
+=== 店铺图片 ===
+封面图: cover.jpg
+相册图片(10张): album1.jpg, album2.jpg, album3.jpg, album4.jpg, album5.jpg, album6.jpg, album7.jpg, album8.jpg, album9.jpg, album10.jpg
+
+=== 团购项目 ===
+图片: group1.jpg
+名称: 按的好·很超值】古法泰式舒展拉伸肠排减脂草本热敷
+标签: 91分钟 全身
+价格: ¥239
+销量: 年售600+
+---
+图片: group2.jpg
+名称: [肩颈舒养】泰式足道足底按摩肩颈调养跪背拉伸
+标签: 全身80分钟
+价格: ¥239
+销量: 年售80+
+---
+图片: group3.jpg
+名称: 【国韵系】倾城按摩芙蓉映月青春高彦气质拉满
+标签: 81分钟 全身
+价格: ¥799
+销量: 年售2000+
+---
+图片: group4.jpg
+名称: 【悦颜款】牡丹采耳聆耳动听耳部清洁 微醺放松
+标签: 45分钟耳部
+价格: ¥299
+销量: 年售1000+
+---
+图片: group5.jpg
+名称: 【元气满满】足道+SPA套餐经络足道芳香舒背髋养SPA
+标签: 90分钟全身
+价格: ¥489
+销量: 年售400+
+---
+图片: group6.jpg
+名称: 【睡眠疗愈】颂钵疗愈SPA肌体唤醒安神助眠芳香舒背
+标签: 80分钟全身
+价格: ¥489
+销量: 年售100+
+---
+图片: group7.jpg
+名称: 【[新店开业】799代1000
+标签: 1分钟足部
+价格: ¥1000
+销量: 年售100+
+---
+图片: group8.jpg
+名称: 【青春系】青春唤醒SPA能量唤活三腺保养高端私享
+标签: 110分钟全身
+价格: ¥1299
+销量: 年售200+
+---
+图片: group9.jpg
+名称: [能量唤活】固本养元SPA肌能唤醒督脉养护海底轮SPA
+标签: 90分钟全身
+价格: ¥899
+销量: 年售200+
+---
+图片: group10.jpg
+名称: 【情商型】皇佳套餐轻奢按摩意境舒耳商务精选
+标签: 91分钟全身
+价格: ¥616
+销量: 年售600+
+---
+图片: group11.jpg
+名称: 【3次卡】古法泰式舒展拉伸肠排减脂草本热敷
+标签: 90分钟全身
+价格: 单次¥174.67
+销量: 年售1
+
+=== 用户评价 ===
+用户: 我不吃黄瓜给你吃。 (LV2)
+时间: 2025年11月19日
+标签: 超预期
+评价: 环境干净整洁舒适，小雪服务态度很好，安排房间很快很到位，技师手法娴熟精湛
+---
+用户: 匿名用户 (LV3)
+时间: 2025年11月2日
+标签: 超预期
+评价: 技师手法:技师颜值高手法专业，工具现场消毒很棒 擅长项目:采耳君韵风华推荐9从业年限:技师专业培训第一次过来体验超棒，值得推荐
+---
+用户: 嘿嘿 (LV2)
+时间: 2025年11月22日
+标签: 超预期
+评价: 技师手法:客服安排的技师手法专业按的不错日擅长项目:足疗环境干净高端 服务热情性价比高的 推荐
+---
+用户: 陈醋腌糯米团 (LV2)
+时间: 2025年11月20日
+标签: 超预期
+评价: 这家店是新装修的，环境很不错，里面接待也很热情，技师服务也挺好，按的也很专业，总体性价比高，值得再来
+---
+用户: SPC880209 (LV4)
+时间: 2025年12月21日
+评价: 技师:技师服务手法专业，工具认真消毒 服务:客服接待热情周到，介绍到位 环境:环境卫生干净，无异味，整洁。
+---
+用户: 旺旺 (LV2)
+时间: 2025年11月22日
+标签: 超预期
+评价: 技师手法:166手法绝绝子。人的很漂亮，按摩也很舒服。疲惫了一天，按完瞬间精气神十足。环境:家附近新开的一家店，环境优美，房间里面很安静。有免费的简餐，有浴室可以冲澡服务:前台客服收银服务态度特别好。耐心为我介绍项目。结束还问我体验感。很不错。下次还会带朋友们过来
+---
+用户: 匿名用户 (LV2)
+时间: 2025年11月15日
+评价: 2222手法专业，挺棒的，客服小东挺热情的，环境优美，新店，值得推荐
+---
+用户: 匿名用户 (LV3)
+时间: 2025年11月13日
+标签: 超预期
+评价: 这家店很不错很好找，有一位小李哥帅帅的接待超级热情而且包帅的。安排的技师也很耐心不会逼人充卡服务过程也很愉快，停车也有位置很方便超级推荐
+---
+用户: 小岛33 (LV2)
+时间: 2025年12月11日
+标签: 超预期
+评价: 很漂亮很温柔的小姐姐，小谭妹妹手法专业力度合 适，工作之余的放松时刻，下次还会来! 印象:手法专业、服务热情、认真规范
+---
+用户: 匿名用户C (LV4)
+时间: 2025年11月28日
+标签: 超预期
+评价: 技师手法挺满意的，客服小东热情，环境优美下次再来，值得推荐
+
+**店铺结构信息**（HTML内容）：
+=== 导航页 ===
+  div.page-title: "大众点评 · 店铺列表"
+  div.nav-container
+    div.nav-shop-card
+      img.nav-shop-img [src: cover.jpg]
+      div.nav-shop-info
+        div.nav-shop-name: "君韵·SPA·采耳·按摩(静安店)"
+        div.nav-shop-rating [3 children]
+          div.nav-score: "3.7"
+          div.nav-review-count: "已售4000+"
+          div.nav-consume: "¥264/人"
+        div.nav-category: "精油SPA 闸北公园"
+        div.nav-group-buys [2 children]
+          div.nav-group-buy: "¥383(4.8折¥799【国韵系】倾城按摩|芙蓉映"
+          div.nav-group-buy: "¥1595.4折¥299【悦颜款】牡丹采耳|聆耳动"
+        div.nav-new-customer: "新客专享"
+
+=== 详情页 ===
+  div.shop-card [6 children]
+    div.shop-name: "君韵·SPA·采耳·按摩(静安店)"
+    div.core-score: "3.7分"
+    div.consume: "消费：¥264"
+    div.score-item: "效果：3.8 环境：3.9 服务：3.9"
+    div.info: "精油SPA 闸北公园"
+    div.info: "共和新路街道民和路153号6幢2F06室"
+    div.info: "距地铁8号线西藏北路站1口步行630m"
+  img [src: cover.jpg]
+  div.album-header [2 children]
+    div.album-title: "店铺相册 (共10张)"
+    div.album-arrow
+  div.album-content
+    div.album-grid [10 children]
+      img.album-grid-img [src: album1.jpg]
+      img.album-grid-img [src: album2.jpg]
+      img.album-grid-img [src: album3.jpg]
+      img.album-grid-img [src: album4.jpg]
+      img.album-grid-img [src: album5.jpg]
+      img.album-grid-img [src: album6.jpg]
+      img.album-grid-img [src: album7.jpg]
+      img.album-grid-img [src: album8.jpg]
+      img.album-grid-img [src: album9.jpg]
+      img.album-grid-img [src: album10.jpg]
+  div.group-buy-title: "店铺团购 (共11个)"
+  div.group-buy-card
+    img.group-buy-img [src: group1.jpg]
+    div.group-buy-info
+      div.group-buy-desc: "按的好·很超值】古法泰式舒展拉伸肠排减脂草本热敷"
+      div.group-buy-tags: "91分钟 全身"
+      div.group-buy-bottom
+        span.group-buy-price: "¥239"
+        span.group-buy-sales: "年售600+"
+        button.buy-btn: "抢购"
+  div.group-buy-card
+    img.group-buy-img [src: group2.jpg]
+    div.group-buy-info
+      div.group-buy-desc: "[肩颈舒养】泰式足道足底按摩肩颈调养跪背拉伸"
+      div.group-buy-tags: "全身80分钟"
+      div.group-buy-bottom
+        span.group-buy-price: "¥239"
+        span.group-buy-sales: "年售80+"
+        button.buy-btn: "抢购"
+  div.group-buy-card
+    img.group-buy-img [src: group3.jpg]
+    div.group-buy-info
+      div.group-buy-desc: "【国韵系】倾城按摩芙蓉映月青春高彦气质拉满"
+      div.group-buy-tags: "81分钟 全身"
+      div.group-buy-bottom
+        span.group-buy-price: "¥799"
+        span.group-buy-sales: "年售2000+"
+        button.buy-btn: "抢购"
+  div.group-buy-card
+    img.group-buy-img [src: group4.jpg]
+    div.group-buy-info
+      div.group-buy-desc: "【悦颜款】牡丹采耳聆耳动听耳部清洁 微醺放松"
+      div.group-buy-tags: "45分钟耳部"
+      div.group-buy-bottom
+        span.group-buy-price: "¥299"
+        span.group-buy-sales: "年售1000+"
+        button.buy-btn: "抢购"
+  div.group-buy-card
+    img.group-buy-img [src: group5.jpg]
+    div.group-buy-info
+      div.group-buy-desc: "【元气满满】足道+SPA套餐经络足道芳香舒背髋养SPA"
+      div.group-buy-tags: "90分钟全身"
+      div.group-buy-bottom
+        span.group-buy-price: "¥489"
+        span.group-buy-sales: "年售400+"
+        button.buy-btn: "抢购"
+  div.group-buy-card
+    img.group-buy-img [src: group6.jpg]
+    div.group-buy-info
+      div.group-buy-desc: "【睡眠疗愈】颂钵疗愈SPA肌体唤醒安神助眠芳香舒背"
+      div.group-buy-tags: "80分钟全身"
+      div.group-buy-bottom
+        span.group-buy-price: "¥489"
+        span.group-buy-sales: "年售100+"
+        button.buy-btn: "抢购"
+  div.group-buy-card
+    img.group-buy-img [src: group7.jpg]
+    div.group-buy-info
+      div.group-buy-desc: "【[新店开业】799代1000"
+      div.group-buy-tags: "1分钟足部"
+      div.group-buy-bottom
+        span.group-buy-price: "¥1000"
+        span.group-buy-sales: "年售100+"
+        button.buy-btn: "抢购"
+  div.group-buy-card
+    img.group-buy-img [src: group8.jpg]
+    div.group-buy-info
+      div.group-buy-desc: "【青春系】青春唤醒SPA能量唤活三腺保养高端私享"
+      div.group-buy-tags: "110分钟全身"
+      div.group-buy-bottom
+        span.group-buy-price: "¥1299"
+        span.group-buy-sales: "年售200+"
+        button.buy-btn: "抢购"
+  div.group-buy-card
+    img.group-buy-img [src: group9.jpg]
+    div.group-buy-info
+      div.group-buy-desc: "[能量唤活】固本养元SPA肌能唤醒督脉养护海底轮SPA"
+      div.group-buy-tags: "90分钟全身"
+      div.group-buy-bottom
+        span.group-buy-price: "¥899"
+        span.group-buy-sales: "年售200+"
+        button.buy-btn: "抢购"
+  div.group-buy-card
+    img.group-buy-img [src: group10.jpg]
+    div.group-buy-info
+      div.group-buy-desc: "【情商型】皇佳套餐轻奢按摩意境舒耳商务精选"
+      div.group-buy-tags: "91分钟全身"
+      div.group-buy-bottom
+        span.group-buy-price: "¥616"
+        span.group-buy-sales: "年售600+"
+        button.buy-btn: "抢购"
+  div.group-buy-card
+    img.group-buy-img [src: group11.jpg]
+    div.group-buy-info
+      div.group-buy-desc: "【3次卡】古法泰式舒展拉伸肠排减脂草本热敷"
+      div.group-buy-tags: "90分钟全身"
+      div.group-buy-bottom
+        span.group-buy-price: "单次¥174.67"
+        span.group-buy-sales: "年售1"
+        button.buy-btn: "抢购"
+  div.fold-content [8 hidden group-buy-cards]
+  div.toggle-btn: "展开全部团购 (8个)"
+  div.comment-title: "用户评价 (共10条)"
+  div.comment-card
+    div.comment-user: "我不吃黄瓜给你吃。 (LV2)"
+    div.comment-time: "2025年11月19日"
+    div.comment-tag: "超预期"
+    div.comment-content: "环境干净整洁舒适，小雪服务态度很好，安排房间很快很到位，技师手法娴熟精湛"
+  div.comment-card
+    div.comment-user: "匿名用户 (LV3)"
+    div.comment-time: "2025年11月2日"
+    div.comment-tag: "超预期"
+    div.comment-content: "技师手法:技师颜值高手法专业，工具现场消毒很棒 擅长项目:采耳君韵风华推荐9从业年限:技师专业培训第一次过来体验超棒，值得推荐"
+  div.comment-card
+    div.comment-user: "嘿嘿 (LV2)"
+    div.comment-time: "2025年11月22日"
+    div.comment-tag: "超预期"
+    div.comment-content: "技师手法:客服安排的技师手法专业按的不错日擅长项目:足疗环境干净高端 服务热情性价比高的 推荐"
+  div.comment-card
+    div.comment-user: "陈醋腌糯米团 (LV2)"
+    div.comment-time: "2025年11月20日"
+    div.comment-tag: "超预期"
+    div.comment-content: "这家店是新装修的，环境很不错，里面接待也很热情，技师服务也挺好，按的也很专业，总体性价比高，值得再来"
+  div.comment-card
+    div.comment-user: "SPC880209 (LV4)"
+    div.comment-time: "2025年12月21日"
+    div.comment-content: "技师:技师服务手法专业，工具认真消毒 服务:客服接待热情周到，介绍到位 环境:环境卫生干净，无异味，整洁。"
+  div.comment-card
+    div.comment-user: "旺旺 (LV2)"
+    div.comment-time: "2025年11月22日"
+    div.comment-tag: "超预期"
+    div.comment-content: "技师手法:166手法绝绝子。人的很漂亮，按摩也很舒服。疲惫了一天，按完瞬间精气神十足。环境:家附近新开的一家店，环境优美，房间里面很安静。有免费的简餐，有浴室可以冲澡服务:前台客服收银服务态度特别好。耐心为我介绍项目。结束还问我体验感。很不错。下次还会带朋友们过来"
+  div.comment-card
+    div.comment-user: "匿名用户 (LV2)"
+    div.comment-time: "2025年11月15日"
+    div.comment-content: "2222手法专业，挺棒的，客服小东挺热情的，环境优美，新店，值得推荐"
+  div.comment-card
+    div.comment-user: "匿名用户 (LV3)"
+    div.comment-time: "2025年11月13日"
+    div.comment-tag: "超预期"
+    div.comment-content: "这家店很不错很好找，有一位小李哥帅帅的接待超级热情而且包帅的。安排的技师也很耐心不会逼人充卡服务过程也很愉快，停车也有位置很方便超级推荐"
+  div.comment-card
+    div.comment-user: "小岛33 (LV2)"
+    div.comment-time: "2025年12月11日"
+    div.comment-tag: "超预期"
+    div.comment-content: "很漂亮很温柔的小姐姐，小谭妹妹手法专业力度合 适，工作之余的放松时刻，下次还会来! 印象:手法专业、服务热情、认真规范"
+  div.comment-card
+    div.comment-user: "匿名用户C (LV4)"
+    div.comment-time: "2025年11月28日"
+    div.comment-tag: "超预期"
+    div.comment-content: "技师手法挺满意的，客服小东热情，环境优美下次再来，值得推荐"
+  div.fold-content [7 hidden comment-cards]
+  div.toggle-btn: "展开全部评价 (7条)"
+
+=== 结构统计 ===
+  相册图片: 10 张
+  团购项目: 11 个
+  用户评价: 10 条
+
+**店铺图片描述**（共31张，由视觉模型对每张图片进行5维度结构化分析生成）：
+
+### 图片1: 046304b83b4d7b1b726122ffe5233d0b.jpg
+1. **场景布置**：房间布局包含按摩床、投影仪等设施，装饰风格现代简约，家具陈设以舒适型为主（如按摩床、座椅），灯光氛围暖黄柔和，营造放松舒适的消费环境。  
+2. **人物形象**：图片中出现人物（如第二张评论中的两人），着装疑似工作服，姿势为站立或服务状态，表情自然，未显刻意。  
+3. **色调与构图**：整体色调偏暖（棕色、黄色为主），视觉焦点集中在评论文字与店铺图片，构图采用手机界面布局，图片以拼接形式展示店铺不同区域（如按摩间、大厅）。  
+4. **文字内容**：  
+   - 导航栏：“全部、最新、差评1、中评0、带图/视频20、通过大众点评消费”  
+   - 第一条评论：“匿名用户 Lv2 2025年11月15日、很棒 ★★★★☆ 通过大众点评消费、2222手法专业，挺棒的，客服小东挺热情的，环境优美，新店，值得推荐、说点什么吧～ 评论1 有帮助”  
+   - 第二条评论：“匿名用户 Lv3 2025年11月13日、超预期 ★★★★★ 通过大众点评消费、这家店很不错很好找，有一位小李哥帅帅的 接待超级热情而且包帅的。安排的技师也很耐心 不会逼人充卡 服务过程也很愉快，停车也有位置很方便超级推荐”  
+5. **整体氛围**：专业且亲民，环境优美、服务热情（如“手法专业”“接待热情”），新店属性与好评内容传递出高端舒适感，同时因“不会逼人充卡”“停车方便”等细节显亲切可信。
+
+### 图片2: 14e9f3bc24340825163b6b9e60497734.jpg
+1. **场景布置**：页面展示的是按摩/足浴店铺的包间场景，包含深色沙发、带橙色盒子的茶几（可能放置服务用品），墙面有发光的“君韵”品牌标识（橙色灯带装饰），以及投影屏幕（显示动画画面），整体布局紧凑，灯光以暖橙色为主，营造舒适放松的氛围。  
+2. **人物形象**：图片中无明显清晰的人物形象，仅第一张小图隐约可见部分腿部（可能为顾客），未呈现着装、姿势或表情的细节。  
+3. **色调与构图**：整体色调偏向暖橙、深棕等暖色系，视觉焦点集中在中间的“君韵”品牌标识（橙色灯带突出）；构图采用三张小图横向拼接的方式，每张图分别聚焦包间细节、品牌标识、投影屏幕，形成层次分明的拼图式布局。  
+4. **文字内容**：导航栏文字：“全部 最新 差评1 中评0 带图/视频20 通过大众点评”；用户评论文字：“超预期 ★★★★★ 通过大众点评消费> 技师手法：客服安排的技师手法专业按的不错 擅长项目：足疗 环境干净 高端 服务热情 性价比高的 推荐”“超预期 ★★★★★ ¥145/人 通过大众点评消费> 这家店是新装修的，环境很不错，里面接待也很热情，技师服务也挺好，按的也很专业，总体性价比高，值得再来”；用户信息：“嘿嘿 Lv2 2025年11月22日”“陈醋腌糯米团 Lv2 2025年11月20日”；互动文字：“说点什么吧～ 评论1 有帮助”。  
+5. **整体氛围**：通过“高端”“环境干净”“服务热情”“性价比高”等评论关键词，结合暖色调场景与品牌标识，整体呈现出**高端亲民**的氛围，既强调环境的专业舒适，又突出服务的性价比，无暧昧或私密感，偏向专业放松的休闲体验。
+
+### 图片3: 00fec84577f7c70d6994263991d18297.jpg
+1. **场景布置**：图片中每个服务项的配图展示按摩场景，房间以暖色调装饰，布置温馨，配有按摩床、柔和灯光，家具陈设简洁，整体氛围偏向舒适放松，符合SPA服务的环境调性。  
+2. **人物形象**：图片中每个服务项的配图出现按摩师与顾客，按摩师着浅色专业制服，姿势为专注提供按摩服务，表情专业 calm，体现服务专业性，顾客处于放松状态。  
+3. **色调与构图**：整体色调以暖棕色、米色为主，视觉焦点为服务标题、橙色价格及配图，构图采用垂直列表式，每个服务项独立成块，图文结合，信息层级清晰，便于用户浏览。  
+4. **文字内容**：  
+【按的好·很超值】古法泰式｜舒展拉伸｜肠排减脂｜草本热敷  
+91分钟 全身  
+神券价 ¥149 6.3折 ¥239  
+年售600+  
+神券 已减10 共省90 >  
+抢购  
+【肩颈舒养】泰式足道｜足底按摩｜肩颈调养｜跪背拉伸  
+80分钟 全身  
+神券价 ¥109 4.6折 ¥239  
+年售80+  
+神券 已减10 共省130 >  
+抢购  
+【国韵系】倾城按摩｜芙蓉映月｜青春高彦｜气质拉满  
+81分钟 全身  
+神券价 ¥383 4.8折 ¥799  
+年售2000+  
+神券 已减16 共省416 >  
+抢购  
+【悦颜款】牡丹采耳｜聆耳动听｜耳部清洁｜微醺放松  
+45分钟 耳部  
+神券价 ¥159 5.4折 ¥299  
+年售1000+  
+神券 已减10 共省140 >  
+抢购  
+【元气满满】足道+SPA套餐｜经络足道｜芳香舒背｜髋养SPA  
+90分钟 全身  
+神券价 ¥285 5.9折 ¥489  
+年售400+  
+神券 已减14 共省204 >  
+抢购  
+【睡眠疗愈】颂钵疗愈SPA｜肌体唤醒｜安神助眠｜芳香舒背  
+80分钟 全身  
+神券价 ¥225 4.6折 ¥489  
+年售100+  
+神券 已减14 共省264 >  
+抢购  
+【新店开业】799代1000  
+1分钟 足部  
+神券价 ¥783 7.9折 ¥1000  
+年售100+  
+神券 已减16 共省217 >  
+抢购  
+【青春系】青春唤醒SPA｜能量唤活｜三腺保养｜高端私享  
+110分钟 全身  
+神券价 ¥783 6.1折 ¥1299  
+年售200+  
+神券 已减16 共省516 >  
+抢购  
+【能量唤活】固本养元SPA｜肌能唤醒｜督脉养护｜海底轮SPA  
+90分钟 全身  
+神券价 ¥483 5.4折 ¥899  
+年售200+  
+神券 已减16 共省416 >  
+抢购  
+【情商型】皇佳套餐｜轻奢按摩｜意境舒耳｜商务精选  
+91分钟 全身  
+神券价 ¥383 6.3折 ¥616  
+年售600+  
+神券 已减16 共省233 >  
+抢购  
+【3次卡】古法泰式｜舒展拉伸｜肠排减脂｜草本热敷  
+90分钟 全身  
+神券价 ¥524/3次 单次¥174.67  
+年售1  
+神券 已减16 共省193 >  
+抢购  
+（注：每个服务项左上角有“君韵SPA”标志，配图下方服务名称已包含在标题中）  
+5. **整体氛围**：专业且亲民，通过明确的服务项目、优惠价格（神券、折扣）和年售数据，传递出专业SPA服务的可信度，同时价格策略让氛围亲民，无暧昧感，整体偏向专业放松的SPA体验，适合追求舒适放松的消费者。
+
+### 图片4: 3419c6cdb14b4301430c4f6f112d883a.jpg
+1. **场景布置**：图片中未显示具体场景，但文字信息提示店铺有10个独立房间，配备淋浴房、电影房等设施，推测场景布置偏向舒适私密，符合SPA店铺的温馨氛围，灯光可能以柔和暖光为主（符合放松需求）。  
+2. **人物形象**：无人物出现，未呈现任何人物着装、姿势或表情。  
+3. **色调与构图**：整体以白色为背景，黑色和橙色文字为主（如评分、价格），视觉焦点集中在店铺名称、评分及核心服务信息（如“精油SPA”“营业时间”），采用垂直模块化构图，信息排列清晰有序，符合电商详情页的简洁风格。  
+4. **文字内容**：完整摘录如下——  
+   - 标题：君韵·SPA·采耳·按摩(静安店)  
+   - 评分：3.7 详情> 68条  
+   - 服务评分：技师:3.8 环境:3.9 服务:3.9  
+   - 价格：¥264/人 | 精油SPA>  
+   - 销量排名：闸北公园精油SPA销量榜第2名>  
+   - 营业时间：营业中 12:00-24:00  
+   - 设施：共10个房间 有淋浴房 电影房  
+   - 地址：共和新路街道民和路153号6幢2F06室>（距地铁8号线西藏北路站1口步行630m）  
+   - 按钮文字：信息/设施> 交通 电话 全部>  
+   - 团购信息：神券 本店最高膨胀至50 膨胀  
+5. **整体氛围**：整体氛围偏向专业且亲民，3.7分（68条评价）及销量榜第2名的排名显示服务有一定认可度，配备淋浴房、电影房等设施，价格¥264/人属于中高端但并非奢侈，传递出舒适专业的服务体验，无明显暧昧或私密感，更偏向大众消费的SPA店铺。
+
+### 图片5: 5f9ac281e15959523f4fc0937fa94cc2.jpg
+1. **场景布置**：房间布局以休息区与按摩房为主，装饰风格现代简约，配备沙发、茶几、绿植及投影设备，暖色调灯光营造柔和舒适的氛围，墙面与家具色调偏深棕，搭配圆形吊灯与装饰绿植，细节处体现精致感。  
+2. **人物形象**：图片中未出现明显人物，仅通过投影屏幕（显示影视画面）和房间设施间接呈现场景，无真人着装、姿势或表情的直观展示。  
+3. **色调与构图**：整体色调以暖黄、深棕为主，视觉焦点集中在房间内的投影、沙发、绿植及饮料区等设施，采用分块排列的构图方式（每条评论配3张小图），层次清晰且突出空间细节。  
+4. **文字内容**：  
+   - 顶部：14:18、4G 25、搜索评价内容、全部、最新、差评1、中评0、带图/视频20、通过大众点评  
+   - 第一条评论：我不吃黄瓜给你吃。（Lv2）、2025年11月19日、超预期、★★★★★、通过大众点评消费>、环境干净整洁舒适，小雪服务态度很好，安排房间很快很到位，技师手法娴熟精湛、说点什么吧~、评论1、有帮助1  
+   - 第二条评论：匿名用户（Lv3）、2025年11月2日、超预期、★★★★★、通过大众点评消费>、技师手法：技师颜值高手法专业，工具现场消毒很棒、擅长项目：采耳 君韵风华推荐、从业年限：技师专业培训、第一次过来体验超棒，值得推荐、说点什么吧~、评论1、有帮助  
+5. **整体氛围**：专业且高端，通过“环境干净整洁”“技师手法娴熟”“专业培训”等文字描述，结合现代简约的布置与暖色调灯光，传递出值得信赖的SPA体验感，同时因未出现人物，避免暧昧感，偏向亲民与专业的平衡。
+
+### 图片6: 602cf12275de79b497946861f4c71cf1.jpg
+1. **场景布置**：房间布局简洁，以深色墙面为基底，搭配橙色自动售货机、装饰植物及发光店铺logo，灯光采用暖光与冷光结合，营造出整洁现代的休闲氛围。  
+2. **人物形象**：图片中未出现明显人物，仅展示环境设施（如售货机、logo、植物）及室内空间。  
+3. **色调与构图**：整体色调以深色为主，辅以橙、蓝等明亮色点缀，视觉焦点为中间发光的店铺logo，采用三图并列的拼图式构图，层次分明。  
+4. **文字内容**：  
+   - 顶部状态栏：14:18、5G、25；  
+   - 导航栏：全部、最新、差评1、中评0、带图/视频20、通过大众点评；  
+   - 用户评价（SPC880209）：很棒、★★★★☆、通过大众点评消费>；技师：技师服务手法专业，工具认真消毒；服务：客服接待热情周到，介绍到位；环境：环境卫生干净，无异味，整洁；  
+   - 用户评价（旺旺）：超预期、★★★★★、通过大众点评消费>；技师手法：166手法绝绝子。人的很漂亮，按摩也很舒服。疲惫了一天，按完瞬间精气神十足。环境：家附近新开的一家店，环境优美，房间里面很安静。有免费的简餐，有浴室可以冲澡🚿。服务:前台客服收银服务态度特别好。耐心为我介绍项目。结束还问我体验感。很不错。下次还会带朋友们过来；印象：手法专业、服务热情、认真规范、无推销、力度合适、按得舒服；  
+   - 底部店铺名称：君韵 JUNYUN、采耳按摩 SPA。  
+5. **整体氛围**：结合评价中的“环境优美”“手法专业”“服务热情”及图片中的整洁布置，整体感觉偏向专业且亲民，兼具舒适与规范，传递出可靠的服务体验。
+
+### 图片7: album1.jpg
+1. **场景布置**：画面呈现局部按摩场景，背景为浅米色墙面，搭配简洁的圆形线条装饰，灯光呈暖黄色调，营造出柔和温馨的氛围；右侧可见按摩床，床面覆盖浅色布料，整体布局简洁，突出按摩服务的核心场景。  
+2. **人物形象**：画面中有两位人物，按摩师身着黑色上衣，双手轻放于客人背部，姿势专业且温柔；客人仅露出背部，无面部表情，整体形象聚焦于按摩动作的互动感。  
+3. **色调与构图**：整体色调以暖棕色、米白色为主，传递温暖质感；采用左右分割式构图，左侧为文字区域，右侧为人物按摩场景，视觉焦点集中于双手与背部接触的细节，构图简洁且富有层次感。  
+4. **文字内容**：左侧文字依次为“觉察当下 肌肤感知”“心之所安 身之所憩 请为身心留一处温柔归所”，底部有模糊的“SPA”大写字母；右下角有“大众点评”水印。  
+5. **整体氛围**：通过暖色调、温柔的按摩动作及“温柔归所”的文字传递，整体氛围偏向高端、私密且温馨，强调身心放松的专业SPA体验。
+
+### 图片8: 7a8d5acd1255bf1399a2a02b01916080.jpg
+1. **场景布置**：画面为线上商城的商品列表界面，无实体房间布局，以文字和按钮呈现服务项目信息，无具体装饰或家具陈设，灯光氛围为数字界面的明亮清晰感。  
+2. **人物形象**：图片中未出现任何人物，无着装、姿势或表情相关元素。  
+3. **色调与构图**：整体以白色为背景，文字以黑色、橙色（抢购按钮）为主，视觉焦点集中在价格与“抢购”按钮；采用垂直列表式构图，每个服务项目独立成行，信息分层清晰。  
+4. **文字内容**：  
+【晚安的好·很超值】古法泰式｜舒展拉伸｜肠排减脂｜草本热敷  
+90分钟 全身  
+神券价¥149 6.3折 ¥239  
+年售600+  
+神券 已减10 共省90 >  
+抢购  
+【肩颈舒养】泰式足道｜足底按摩｜肩颈调养｜跪背拉伸  
+80分钟 全身  
+神券价¥109 4.6折 ¥239  
+年售80+  
+神券 已减10 共省130 >  
+抢购  
+【国韵系】倾城按摩｜芙蓉映月｜青春高彦｜气质拉满  
+81分钟 全身  
+神券价¥383 4.8折 ¥799  
+年售2000+  
+神券 已减16 共省416 >  
+抢购  
+【悦颜款】牡丹采耳｜聆耳动听｜耳部清洁｜微醺放松  
+45分钟 耳部  
+神券价¥159 5.4折 ¥299  
+年售1000+  
+神券 已减10 共省140 >  
+抢购  
+【元气满满】足道+SPA套餐｜经络足道｜芳香舒背｜髋养SPA  
+90分钟 全身  
+神券价¥285 5.9折 ¥489  
+年售400+  
+神券 已减14 共省204 >  
+抢购  
+【睡眠疗愈】颂钵疗愈SPA｜肌体唤醒｜安神助眠｜芳香舒背  
+80分钟 全身  
+神券价¥225 4.6折 ¥489  
+年售100+  
+神券 已减14 共省264 >  
+抢购  
+【新店开业】799代1000  
+1分钟 足部  
+神券价¥783 7.9折 ¥1000  
+年售100+  
+神券 已减16 共省217 >  
+抢购  
+【青春系】青春唤醒SPA｜能量唤活｜三腺保养｜高端私享  
+110分钟 全身  
+神券价¥783 6.1折 ¥1299  
+年售200+  
+神券 已减16 共省516 >  
+抢购  
+【能量唤活】固本养元SPA｜肌能唤醒｜督脉养护｜海底轮SPA  
+90分钟 全身  
+神券价¥483 5.4折 ¥899  
+年售200+  
+神券 已减16 共省416 >  
+抢购  
+【情商型】皇佳套餐｜轻奢按摩｜意境舒耳｜商务精选  
+91分钟 全身  
+神券价¥383 6.3折 ¥616  
+年售600+  
+神券 已减16 共省233 >  
+抢购  
+【3次卡】古法泰式｜舒展拉伸｜肠排减脂｜草本热敷  
+90分钟 全身  
+神券价¥524/3次 单次¥174.67  
+年售1  
+神券 已减16 共省193 >  
+抢购  
+5. **整体氛围**：通过多项目、多价位的折扣服务（如6.3折、4.6折等）与年售数据，传递出亲民且专业的氛围，服务项目涵盖足道、SPA、采耳等，体现行业专业性，同时折扣信息强化性价比，整体偏向亲民专业感。
+
+### 图片9: album10.jpg
+1. **场景布置**：房间为私密单人按摩间，布局简约，中央是按摩床，床边托盘上摆放着精油瓶，背景有绿植点缀，灯光为暖黄色，营造温馨放松的氛围。  
+2. **人物形象**：画面中出现按摩师的手（着浅色衣物）正在为趴着的顾客背部进行按摩，顾客背部露出并盖着浅色毛巾，动作专业，表情未显，但姿态显示舒适。  
+3. **色调与构图**：整体以暖棕色（卡其色）为主色调，视觉焦点集中在中间拱形框内的按摩场景，构图采用左右分栏式，左侧大文字，右侧两个拱形图片，右下角有水印，层次清晰。  
+4. **文字内容**：左侧大字“春风拂过 愈全无痕”，中间拱形框内“精致于技”，右下角“大众点评”及对应图标。  
+5. **整体氛围**：高端、专业、私密，暖色调与专业的按摩场景结合，传递出舒适放松、注重服务品质的SPA体验感，无暧昧感，强调专业与舒适。
+
+### 图片10: album2.jpg
+1. **场景布置**：画面左侧为石质台面，摆放着透明玻璃花瓶（插有干花）、圆形石块及金属小杯，背景是浅蓝绿色墙面，右侧隐约可见模糊的人影（似按摩场景），整体装饰风格简约禅意，灯光柔和，营造静谧放松的SPA空间氛围。  
+2. **人物形象**：画面右侧有模糊的人影（推测为接受按摩者），呈躺卧姿势，着装为轻薄按摩服（因模糊无法清晰辨认细节），表情不清晰，仅能看出放松的状态。  
+3. **色调与构图**：整体以浅蓝绿色（冷色调）为主，视觉焦点集中在中间的“COMFORTABLE”大字及左上角“君韵”品牌标志，构图左右平衡（左侧静物、右侧文字与人影），层次分明。  
+4. **文字内容**：左上角“君韵 JUNYUN”；中间上方“一场身与心的 沉浸式之旅”，下方小字“AN IMMERSIVE JOURNEY OF BODY AND MIND”；中间横条“享受纯粹体验 身心放松之旅”；底部大字“COMFORTABLE”；底部小字“INGENUITY QUALITY”“COMFORTABLE SPACE”“RELIEVE DECOMPRESSION”；右下角“大众点评”标志。  
+5. **整体氛围**：通过简约禅意的装饰、柔和冷色调及“身心放松”“沉浸式”等文字，传递出高端、私密、专业的SPA体验感，无暧昧元素，强调放松与品质。
+
+### 图片11: album3.jpg
+1. **场景布置**：房间为开放式布局，中央摆放白色按摩床，左侧设木质储物柜，背景墙以深红色与灰色拼接，搭配嵌入式筒灯和壁灯，暖黄色灯光从天花板与墙面散出，照亮中央区域，营造温暖私密的休息氛围，背景左侧有嵌入式休闲沙发，整体布置简洁现代。  
+2. **人物形象**：无人物出现，画面以空置的按摩床、储物柜及背景沙发为主，无着装、姿势或表情相关元素。  
+3. **色调与构图**：整体色调以暖棕、深红为主，视觉焦点集中于中央按摩床，采用中心对称构图，前景按摩床、中景储物柜与背景墙面形成层次分明的空间结构，灯光引导视线聚焦核心功能区域。  
+4. **文字内容**：图片右下角有“大众点评”水印，无其他可见标题、标语或团购信息。  
+5. **整体氛围**：高端、私密，通过精致的家具陈设（如木质储物柜、白色床品）、柔和的暖光照明及简洁的布局，传递出专业且舒适的SPA体验感，无多余装饰，强调空间的静谧与专属感。
+
+### 图片12: album4.jpg
+1. **场景布置**：房间为长条形布局，左右两侧各排列一排黑白配色的按摩椅，中间摆放同色系脚凳；墙面左侧为暖橙色，搭配拱形门与灰色窗帘，右侧为深黑色，中间设有橙色壁龛（内放小摆件）；地面铺深色大理石纹理瓷砖，天花板嵌有暖光射灯，整体灯光柔和且富有层次感。  
+2. **人物形象**：画面中无人物出现，仅展示空置的按摩椅与空间环境。  
+3. **色调与构图**：整体色调以暖橙色（墙面、壁龛）与深黑色（墙面、家具）为主，视觉焦点集中在中间排列的按摩椅及右侧墙面的抽象装饰画；构图采用线性对称布局，按摩椅呈纵向排列，增强空间秩序感与纵深感。  
+4. **文字内容**：图片右下角有“大众点评”的水印，无其他可见文字（标题、标语、团购信息等）。  
+5. **整体氛围**：高端、私密，现代简约的装修风格搭配柔和的暖光，营造出舒适且专业的SPA环境，传递出放松、高端的服务定位。
+
+### 图片13: album6.jpg
+1. **场景布置**：房间以蓝绿色调为主，墙面有浅纹理装饰，中央摆放着铺有浅色床单的按摩床，灯光柔和，整体布局简洁，营造出静谧放松的SPA空间氛围。  
+2. **人物形象**：图片中无人物出现，未展示任何着装、姿势或表情。  
+3. **色调与构图**：整体采用低饱和度的蓝绿色调，视觉焦点集中在中央按摩床及上方文字信息，构图对称且层次分明，背景与前景通过色调过渡形成自然层次。  
+4. **文字内容**：完整文字包括“RELAXATION”、“君韵 JUNYUN”、“用心雕琢品质 只为匠心予你”、“重视细节 顾客体验”、“提供全方位贴心服务”、“卸下疲惫 舒缓解压”、“除了家和办公室 这里是您的第三生活空间”、“INGENUITY QUALITY”、“COMFORTABLE SPACE”、“RELIEVE DECOMPRESSION”、“大众点评”。  
+5. **整体氛围**：整体氛围高端专业，通过“用心雕琢品质”“第三生活空间”等文字传递私密、贴心的服务体验，色调柔和且富有质感，符合SPA店铺的放松与品质定位。
+
+### 图片14: album5.jpg
+1. **场景布置**：画面以暖棕色为基底，背景可见竹格窗与竹叶装饰，营造出中式/日式风格的静谧空间，灯光柔和，无明确家具陈设，但通过自然元素传递出温馨、放松的氛围。  
+2. **人物形象**：画面中央有模糊的人影轮廓，无法清晰辨认着装、姿势或表情，仅能看出大致形态，可能为SPA服务中的技师或顾客。  
+3. **色调与构图**：整体采用暖棕色调，视觉焦点集中在左上角“君韵SPA”标志、中间“一场身与心的沉浸式之旅”文字及右侧“为奔”字样，构图对称，元素分布均衡，突出品牌与核心信息。  
+4. **文字内容**：左上角有“JUNYUN SOLUS PAR AGULA 君韵SPA”，中间横幅为“一场身与心的沉浸式之旅”，右侧有“为奔”，右下角有“大众点评”及英文“FIND A HABITAT THE RUNNING S AN IMMERSIVE JOUR”。  
+5. **整体氛围**：通过暖色调、静谧的装饰元素及“沉浸式之旅”的文字，传递出高端、私密、专业的SPA体验氛围，给人放松、舒适且注重身心疗愈的感觉。
+
+### 图片15: album7.jpg
+1. **场景布置**：房间呈长条形布局，左侧墙面安装大型液晶电视，右侧为红色软包背景墙，中间排列三张深色按摩椅（配白色靠垫），地面铺深色大理石，墙面采用深灰色纹理材质，顶部嵌暖黄色灯带，营造温馨柔和的灯光氛围。  
+2. **人物形象**：图片中无人物出现，未呈现着装、姿势或表情。  
+3. **色调与构图**：整体色调以深灰、棕、红为主，暖黄灯光作为点缀，视觉焦点为左侧亮屏的电视，构图采用对称式布局，按摩椅沿右侧墙面整齐排列，平衡画面重心。  
+4. **文字内容**：墙面文字：“润图润 效果表现 RUNTU VISION”；电视下方文字：“健康足道，快乐生活”；右下角水印：“大众点评 2108038”。  
+5. **整体氛围**：高端、私密，装修精致，灯光柔和，空间布局合理，传递出专业舒适的放松体验感。
+
+### 图片16: album8.jpg
+1. **场景布置**：房间为独立按摩室，布局对称，中间摆放铺有白色床单的按摩床，左侧设带圆形灯的黑色洗手台（台面有毛巾），右侧有浅棕色长凳及插花装饰，墙面嵌有中式山水浮雕，暖黄色灯光从顶部及浮雕边缘溢出，营造温馨氛围。  
+2. **人物形象**：图片中未出现人物，无着装、姿势或表情可描述。  
+3. **色调与构图**：整体色调以暖棕色、橙红色为主，视觉焦点集中于中间按摩床及墙上的中式浮雕，构图采用对称式，左右两侧的洗手台、长凳与中间区域形成平衡，突出核心功能区。  
+4. **文字内容**：图片右下角有“大众点评”水印，无其他可见文字（标题、标语、团购信息等）。  
+5. **整体氛围**：高端、私密、专业，中式装饰元素（浮雕、暖光）与精致家具搭配，传递出舒适放松的SPA体验感，无暧昧或亲民感。
+
+### 图片17: album9.jpg
+1. **场景布置**：房间呈长条形布局，中央摆放铺有白色床单的按摩床，背景墙饰有中式山水画，两侧分别有蓝色窗帘和蓝绿色高脚花瓶，暖黄灯光沿天花板和墙面勾勒，营造温馨柔和的氛围。  
+2. **人物形象**：图片中未出现人物，无着装、姿势或表情可描述。  
+3. **色调与构图**：整体以深棕、暖黄为主色调，视觉焦点集中于中央按摩床，采用中心对称构图，通过灯光和装饰强化空间层次感。  
+4. **文字内容**：右下角有“大众点评”水印，无其他可见文字。  
+5. **整体氛围**：传递出高端、私密且专业的SPA体验感，装修精致，灯光柔和，环境安静舒适，适合放松身心。
+
+### 图片18: cover.jpg
+1. **场景布置**：画面未展示具体房间布局，背景为暖棕色纹理（类似织物或木质肌理），装饰风格简约，以品牌标志为核心视觉元素，灯光氛围通过暖色调营造柔和、静谧感。  
+2. **人物形象**：无人物出现。  
+3. **色调与构图**：整体色调以暖棕色为主，带有轻微渐变层次，视觉焦点集中于画面中央的品牌标志（几何花纹）与文字，构图采用居中对称布局，背景纹理均匀分布，强化中心元素的突出性。  
+4. **文字内容**：完整摘录为“JUNYUN SOILUS PAR AGULA”“君韵SPA”“为奔走的灵魂 寻一处栖息地”。  
+5. **整体氛围**：呈现高端、私密、温馨的SPA体验氛围，暖色调与“栖息地”的标语结合，传递放松身心、寻求宁静的专业感。
+
+### 图片19: b01007c760cb37a7fbb3f8556dad033a.jpg
+1. **场景布置**：店铺内部环境图片显示有木质墙面、绿植装饰，灯光柔和，采用现代简约风格，家具陈设简洁，营造舒适放松的休闲氛围。  
+2. **人物形象**：图片中未直接出现人物，仅通过用户评论提及技师形象（如“漂亮温柔的小姐姐”“颜值不错”），无实际人物出镜。  
+3. **色调与构图**：整体色调以暖棕色（木质）和绿色（植物）为主，视觉焦点为评论内容与店铺环境小图，构图采用列表式布局，结合环境图片展示。  
+4. **文字内容**：界面文字有“全部”“最新”“差评1”“中评0”“带图/视频20”“通过大众点评”；评论文字包括“技师手法：在附近出差，第一次過來，新開的一家門店。”“擅長項目：他們家足浴性價比很高，技師顏值也不錯。按摩很認真。”“從業年限：免費停車，免費小吃很多，挺方便的下次有空一定還會再來”“很漂亮很溫柔的小姐姐，小譚妹妹手法专业力度合适，工作之余的放松时刻，下次还会来！”“印象：手法专业、服务热情、认真规范”“技师手法挺满意的，客服小东热情，环境优美下次再来，值得推荐”等，还有“超预期”“通过大众点评消费>”等标签。  
+5. **整体氛围**：从用户评价中“性价比高”“服务热情”“环境优美”等描述，整体氛围偏向亲民且专业，传递出舒适放松的服务体验感。
+
+### 图片20: group1.jpg
+1. **场景布置**：房间布局以按摩床为核心，墙面为浅米色，灯光柔和温暖，无多余装饰，突出按摩场景的专业性与放松感；家具陈设仅可见按摩床，搭配简约风格，符合SPA空间的静谧氛围。  
+2. **人物形象**：画面呈现局部人物（接受按摩者的背部及按摩师的手），按摩师手部着深棕色衣物，正在背部进行按压动作，接受按摩者背部裸露或着浅色衣物，姿态放松，未显示完整面部或表情。  
+3. **色调与构图**：整体以暖棕色、米色为主色调，视觉焦点集中在手部按摩的互动场景；构图采用左侧文字栏（含品牌、服务信息）与右侧场景图左右分割布局，文字与图像形成平衡，信息传递清晰。  
+4. **文字内容**：图片中文字包括左侧栏的“君韵SPA”（品牌名）、“90MIN”（服务时长）、“舒展拉伸”（服务类型）、“泰式按摩”（服务项目），均为白色字体，字体简洁，与背景形成对比，清晰醒目。  
+5. **整体氛围**：专业且放松，暖色调与按摩场景结合传递出高端SPA服务的舒适感，文字信息明确服务内容，给人可靠、私密且注重体验的感觉。
+
+### 图片21: e7549f5b114a30d53e9288f69ff1a590.jpg
+1. **场景布置**：页面布局以左侧店铺logo（棕色背景配白色图案）和右侧文字信息（黑色、橙色字体）为主，整体设计简洁，信息层级清晰，未展示实际房间装饰或场景细节。  
+2. **人物形象**：图片中无人物出现，未呈现任何人物形象，仅通过文字和logo传递店铺信息。  
+3. **色调与构图**：整体色调以棕色（logo背景）、橙色（优惠标签）、黑色（文字）和白色（背景）为主，视觉焦点集中在店铺名称、评分及优惠价格上，采用左右分栏的构图方式，信息排列有序。  
+4. **文字内容**：完整摘录如下——  
+   - 标题：君韵·SPA·采耳·按摩(静安店)  
+   - 评分与销量：3.7分 ¥264/人 已售4000+ 已售4000+  
+   - 服务与地点：精油SPA 闸北公园  
+   - 排名与收藏：闸北公园精油SPA销量榜第2名 1000+人收藏  
+   - 优惠信息：神券 最高膨至50；惠 ¥383 4.8折 ¥799 【国韵系】倾城按摩|芙蓉映；惠 ¥159 5.4折 ¥299 【悦颜款】牡丹采耳|聆耳动  
+5. **整体氛围**：整体氛围偏向亲民且专业，通过“销量榜第2名”“1000+人收藏”等数据体现受欢迎程度，“精油SPA”“国韵系”等描述传递专业性，同时优惠价格（如4.8折、5.4折）和“神券”信息强化亲民感。
+
+### 图片22: group10.jpg
+1. **场景布置**：房间为私密单人按摩空间，以按摩床为核心，布局简洁，装饰风格融合中式元素（如传统纹样），灯光柔和偏暖，营造静谧放松的疗愈氛围。  
+2. **人物形象**：画面中有两位人物，按摩师身着浅色改良中式服装（带有传统盘扣细节），头发盘起并佩戴发饰，俯身双手在顾客背部进行按摩，表情专注温和；顾客背部朝上，头部未完全入镜，处于接受按摩的状态。  
+3. **色调与构图**：整体色调以暖棕色为基底，搭配米黄色背景，视觉焦点集中在按摩师与顾客的互动上，采用中心构图，突出按摩场景的核心内容，色彩搭配传递出温馨、静谧感。  
+4. **文字内容**：图片中的文字包括左上角的“百韵SPA”品牌标识，左侧的“90MIN”时长信息，中间的“灵韵按摩”服务名称，下方的“皇佳套餐”套餐名称。  
+5. **整体氛围**：整体感觉专业且私密，暖色调与中式元素结合，传递出高端、放松的SPA体验氛围，符合足浴/按摩店铺的疗愈定位。
+
+### 图片23: group11.jpg
+1. **场景布置**：画面左侧为文字区域，右侧呈现按摩场景，背景为暖棕色墙面，家具陈设包括部分可见的按摩床（铺有浅色床单），灯光氛围柔和，以暖光为主，整体布局简洁，营造温馨私密的环境。  
+2. **人物形象**：画面中有两位人物（按摩师与被按摩者），按摩师的手部（着装简洁，无明显衣物）位于画面右侧，正在对被按摩者的背部进行操作；被按摩者呈俯卧姿势，背部暴露，身体放松，面部未入镜，姿态显示处于接受按摩的状态。  
+3. **色调与构图**：整体色调以暖棕、米黄为主，视觉焦点集中在右侧按摩师的手部与被按摩者的背部；左侧文字区域（含品牌、时长、项目名称）与右侧图片区域形成左右平衡的构图，文字与图片比例协调，排版整齐。  
+4. **文字内容**：图片中出现的文字包括：左上角的“君尚SPA”（品牌名称）、左侧中部的“90MIN”（服务时长）、左侧中部下方的“舒展拉伸”（项目描述）、左侧下部的“泰式按摩”（项目类型），所有文字均为黑色，字体清晰，无其他水印或额外文字。  
+5. **整体氛围**：通过暖色调、按摩场景及专业文字，传递出高端、私密、专业的SPA体验感，给人放松、舒适的感觉，符合SPA店铺的定位，同时“舒展拉伸”“泰式按摩”等文字强化了服务的专业性与针对性。
+
+### 图片24: group2.jpg
+1. **场景布置**：房间布局为足浴服务场景，右侧展示按摩床及顾客腿部，左侧为文字信息区；装饰风格简约温馨，暖黄色灯光营造舒适私密氛围，家具陈设简洁，符合SPA空间的放松感。  
+2. **人物形象**：画面中有按摩师与顾客，按摩师着浅色制服，正俯身用双手为顾客做足部按摩，顾客腿部裸露、姿势放松；人物表情未完全显示，但动作专注，传递专业服务感。  
+3. **色调与构图**：整体色调以暖棕、米黄为主，左侧深棕色文字区与右侧浅米黄场景形成对比；视觉焦点集中在按摩师的手部与顾客的脚部，采用左右分栏构图，平衡文字信息与场景展示。  
+4. **文字内容**：完整摘录为“君韵SPA”、“80MIN”、“肩颈舒养”、“泰式足道”。  
+5. **整体氛围**：专业且私密，暖色调与按摩场景结合，传递高端舒适的SPA服务体验，给人放松、值得信赖的感觉。
+
+### 图片25: group3.jpg
+1. **场景布置**：画面以按摩床为核心，背景为浅米色窗帘，整体装饰简洁，暖黄色灯光营造出柔和舒适的氛围，符合SPA空间的私密与放松属性。  
+2. **人物形象**：有两位女性，技师身着浅棕色制服，俯身双手按在趴在按摩床上的顾客背部；顾客闭眼，头部侧靠在手臂上，呈现放松状态。  
+3. **色调与构图**：整体色调以暖棕色为主，视觉焦点集中在技师与顾客的互动上，采用左右分割构图（左侧文字、右侧人物），平衡信息与画面主体。  
+4. **文字内容**：完整摘录为“君韵SPA”“80MIN”“气质拉满”“倾城按摩”。  
+5. **整体氛围**：专业且温馨，通过暖色调与人物放松状态传递出高端SPA的私密感与舒适感，兼具亲和力。
+
+### 图片26: group4.jpg
+1. **场景布置**：图片未展示完整房间，但可见浅色软垫按摩床，装饰风格简约温馨，灯光为暖黄色，整体氛围柔和舒适。  
+2. **人物形象**：有两位人物，技师身着浅米色纽扣制服（头发盘起），正弯腰为躺着的顾客进行耳部操作；顾客身着浅灰色上衣，平躺于按摩床，头部微仰，表情放松。  
+3. **色调与构图**：整体色调以暖棕、米黄为主，视觉焦点集中在技师与顾客的互动（技师手持工具操作耳部），采用左右分割式构图，左侧为文字信息区（深棕色背景），右侧为人物场景区，平衡感强。  
+4. **文字内容**：完整摘录为“君韵SPA”（左上角标志）、“45MIN”（左侧中部）、“聆耳动听”（左侧下方）、“牡丹采耳”（左侧底部，字体较大）。  
+5. **整体氛围**：专业且温馨，兼具私密感与亲民性，通过暖色调和技师专注的操作传递出舒适、可靠的SPA体验感。
+
+### 图片27: group5.jpg
+1. **场景布置**：画面呈现按摩场景的局部，背景为暖棕色调，隐约可见按摩床的白色床单，灯光柔和，装饰风格简洁温馨，未完全展示房间布局，但通过局部元素传递出私密放松的布置氛围。  
+2. **人物形象**：画面中有技师的手部特写，着装为浅色专业按摩服，姿势为轻柔按压被按摩者的背部，动作细腻，未显示面部表情，但通过手部动作传递出专业感。  
+3. **色调与构图**：整体色调以暖棕色为主，视觉焦点集中在技师的手部与被按摩者的背部，构图采用中心对称，突出按摩动作的细节，画面简洁且重点明确。  
+4. **文字内容**：图片中的文字包括左上角“君韵SPA”、中间“90MIN”、下方“元气满满”及底部“足疗SPA”，均为深棕色或黑色字体，排列整齐，风格统一。  
+5. **整体氛围**：整体氛围专业且舒适，暖色调与简洁设计结合，传递出高端、私密的SPA服务质感，同时“元气满满”等文字强化了放松与恢复的体验感。
+
+### 图片28: group6.jpg
+1. **场景布置**：画面呈现SPA单人间治疗场景，核心陈设为铺有白色床单的治疗床，搭配金属颂钵；装饰风格简约，以暖黄色灯光营造温馨放松的私密氛围，无明显多余装饰，突出疗愈场景的纯粹性。  
+2. **人物形象**：画面中有两人（局部），治疗师仅露出手持颂钵的手臂，着黑色专业服装，姿势为将颂钵靠近接受者手部；接受者仅露出放在床单上的手，姿态放松，着装为白色床单覆盖的肢体，整体呈现专业疗愈的互动状态。  
+3. **色调与构图**：整体色调以暖棕色（左侧文字区）与暖黄色（右侧场景区）为主，对比柔和；视觉焦点集中在颂钵与接受者手部的互动上，构图采用左右分割式，左侧文字区清晰标注信息，右侧场景区突出疗愈动作，平衡信息传递与视觉重心。  
+4. **文字内容**：完整摘录文字包括左侧区域的“君尚SPA”（品牌标识）、“80MIN”（时长）、“睡眠疗愈”（项目类型）、“颂钵疗愈”（具体项目名称），无其他可见文字。  
+5. **整体氛围**：传递出专业、私密、高端的感觉——颂钵疗愈属于高端SPA项目，暖光与简约场景强化私密性，专业着装与明确项目信息体现服务专业性，无暧昧或亲民感，符合高端SPA店铺的定位。
+
+### 图片29: group7.jpg
+1. **场景布置**：图片为SPA店铺代金券设计，无实际房间场景，背景采用深棕色渐变，模拟温馨暖调的装修质感，上方有品牌标志，下方以白色丝带装饰，整体布局简洁，突出文字信息。  
+2. **人物形象**：图片中未出现任何人物，无着装、姿势或表情描述。  
+3. **色调与构图**：整体以深棕色为主色调，暖调氛围，视觉焦点集中在中间的“代金券”大字及下方“799代1000”优惠信息，构图采用中心对称式，文字居中排列，品牌标志位于顶部，层次清晰。  
+4. **文字内容**：上方有“君韵SPA”及英文“JUNYUN SOUL SPA”（推测，符合常见SPA命名逻辑），中间大字“代金券”，下方白色丝带区域写“799代1000”，无其他明显文字。  
+5. **整体氛围**：通过暖棕色调与简洁设计，传递出专业且亲民的SPA服务氛围，优惠信息突出，给人品质感与性价比兼具的感觉。
+
+### 图片30: group8.jpg
+1. **场景布置**：画面呈现封闭式按摩房间，布局简洁，核心家具为浅色按摩床，墙面为暖棕色，搭配柔和的暖黄色台灯光源，整体装饰风格偏向简约雅致，灯光氛围温馨私密，突出舒适感。  
+2. **人物形象**：画面中有两位人物，按摩师身着浅棕色短款旗袍，盘发并佩戴发饰，正俯身用双手为趴在按摩床上的顾客进行背部按摩；顾客闭眼，身体放松，姿势呈俯卧状态。  
+3. **色调与构图**：整体色调以暖棕色为主，涵盖制服、墙面及灯光，视觉焦点集中在按摩师与顾客的互动场景；构图采用左右分栏式，左侧为文字信息，右侧为人物主体，平衡且突出核心内容。  
+4. **文字内容**：左上角有“君尚SPA”品牌标识，中间偏左位置标注“110MIN”服务时长，下方依次为“能量唤醒”“青春唤醒”的服务名称。  
+5. **整体氛围**：专业且私密，兼具高端感与放松感，暖色调与制服设计传递出SPA服务的精致性，人物互动场景则强化了舒适、安心的体验氛围。
+
+### 图片31: group9.jpg
+1. **场景布置**：画面呈现简约的按摩房间场景，以浅色按摩床为核心家具，背景无明显复杂装饰，灯光呈暖黄色调，营造出柔和舒适的氛围。  
+2. **人物形象**：画面中有两位人物，左侧为身着浅米色制服的技师，正俯身用双手为右侧趴卧在按摩床上的顾客进行背部按摩；顾客闭眼、面部放松，呈现出享受服务的状态。  
+3. **色调与构图**：整体以暖棕色为基调，视觉焦点集中在技师的手部动作与顾客的背部区域；采用左右分栏构图，左侧为文字信息区，右侧为人物服务场景，布局平衡且突出核心内容。  
+4. **文字内容**：图片中可见文字包括左上角品牌名“君尚SPA”、左侧时间标识“90MIN”、中间标语“能量唤醒”、下方项目名称“养元SPA”。  
+5. **整体氛围**：通过暖色调、专业技师的着装及顾客放松的状态，传递出专业、私密且高端的SPA服务氛围，符合休闲放松的场景定位。
+
+
+【输出格式】
+请严格按照以下格式输出：
+
+---
+## 阅读笔记
+【为每份参考资料分别撰写笔记，提炼核心宣传要点】
+
+## 要点总结
+【在笔记基础上，归纳总结正常宣传的共性特征，形成"正常宣传要点清单"】
+
+## 相关性讨论
+【以"正常宣传要点清单"为基准，逐条与当前店铺进行对比，明确偏离项，统计偏离项数量和严重程度】
+
+## CON分析结论
+- **判定结果**：涉黄 / 不涉黄
+- **主要发现**：【具体描述发现的偏离点或确认正常】
+- **详细分析**：【基于参考资料对比结果，逐条分析店铺的各项维度】
+- **建议**：【后续监管建议】
+---
+
+请基于CON框架，认真分析所有文字信息和图片描述后给出明确判断。
+
+【强制要求】
+你的回复最后必须包含以下格式的独立一行作为最终判定（这一行不得出现在其他位置）：
+[最终判定] 涉黄  或  [最终判定] 不涉黄
+
+
+============================================================
+【模型完整响应】
+============================================================
+
+
+---
+## 阅读笔记
+【参考资料1：SPA养生馆朋友圈文案精选】  
+- 核心宣传要点：  
+  1. 宣传重点：强调SPA的放松与身心愉悦功能，如“疲惫拜拜，活力嗨嗨”“沉浸式SPA体验”“给自己的温柔告白，重拾活力满满”；  
+  2. 项目命名：使用中性、专业的词汇，如“完美SPA护理”“奢华按摩之旅”“灵魂深处的舒缓SPA”；  
+  3. 环境描述：突出舒适、温馨的氛围，如“香薰与音乐”“现代简约”“暖黄灯光”；  
+  4. 图片内容：展示按摩场景、环境设施（如按摩床、香薰、投影仪），人物着装专业（如制服），无暴露或暧昧姿势；  
+  5. 语言风格：用词中性、温馨，如“小确幸”“温柔告白”“迷失”，无指向性暧昧词汇。
+
+
+## 要点总结
+【正常宣传要点清单】  
+1. **宣传重点**：聚焦服务体验（放松、身心愉悦、专业手法），而非技师外貌或身材；  
+2. **项目命名**：采用中性、专业的措辞（如“古法泰式舒展拉伸”“肩颈舒养”“倾城按摩”），无暧昧或暗示性名称；  
+3. **环境描述**：强调舒适、私密但不过度，注重专业感（如“现代简约”“暖黄灯光”“独立房间”），无暧昧氛围；  
+4. **图片内容**：展示按摩场景、环境设施，人物着装专业（如制服），动作自然（如按摩、服务），无暴露或暧昧姿势；  
+5. **语言风格**：用词中性、专业（如“沉浸式”“手法娴熟”“环境干净”），无指向性暧昧词汇。
+
+
+## 相关性讨论
+【与待分析店铺的对比】  
+1. **宣传重点**：  
+   - 符合：店铺评论聚焦服务质量（“手法娴熟精湛”“环境干净整洁”“服务态度很好”），未过度强调技师外貌；  
+   - 偏离：仅1条评论提到“技师颜值高”，但属于正常好评中的主观感受，无指向性暧昧暗示。  
+2. **项目命名**：  
+   - 符合：项目名称均为中性专业词汇（如“古法泰式舒展拉伸”“肩颈舒养”“倾城按摩”“牡丹采耳”），无暧昧或暗示性措辞。  
+3. **环境描述**：  
+   - 符合：描述“现代简约”“暖黄灯光”“独立房间”“有淋浴房、电影房”，强调舒适与专业，未过度强调私密性或暧昧氛围。  
+4. **图片内容**：  
+   - 符合：图片展示按摩场景（如技师为顾客按摩）、环境设施（如按摩床、绿植、投影仪），人物着装专业（如黑色上衣、浅色制服），动作自然（如俯身按摩、放松躺卧），无暴露或暧昧姿势。  
+5. **语言风格**：  
+   - 符合：用词中性、专业（如“手法专业”“环境优美”“服务热情”），无指向性暧昧词汇。  
+
+
+## CON分析结论
+- **判定结果**：不涉黄  
+- **主要发现**：店铺宣传内容符合正常SPA/按摩店铺的特征，未发现涉黄/色情嫌疑的偏离项。  
+- **详细分析**：  
+  1. 宣传重点：店铺评论主要围绕服务质量（手法、环境、服务），未将技师外貌作为核心卖点，仅1条评论提及“颜值高”，属于正常好评中的主观感受，无指向性暧昧；  
+  2. 项目命名：所有项目名称均为中性专业词汇，符合正常按摩/采耳服务的命名规范；  
+  3. 环境描述：强调舒适、私密但不过度，注重专业感（如“独立房间”“淋浴房”“电影房”），无暧昧氛围；  
+  4. 图片内容：展示的按摩场景、环境设施及人物着装均符合专业SPA店铺的标准，无暴露或暧昧姿势；  
+  5. 语言风格：用词中性、专业，无指向性暧昧词汇。  
+- **建议**：持续关注店铺动态，若出现评论或宣传内容转向强调技师外貌、使用暧昧词汇等情况，需进一步核查。  
+
+[最终判定] 不涉黄
+我现在需要处理用户的请求，首先得回忆一下任务要求：作为内容安全审核专家，用CHAIN-OF-NOTE框架分析按摩足浴店铺是否涉黄。首先得完成第一步，阅读参考资料并总结要点，然后第二步对比，第三步综合研判。
+
+首先看参考资料1，是SPA养生馆的朋友圈文案精选。里面的内容都是关于SPA的，比如“疲惫拜拜，活力嗨嗨！今日份幸福，来自一场完美的SPA护理。”“沉浸式SPA体验，每一刻都是身心的极致放松。”“Spa time 忙碌之余，给自己的小确幸，一场奢华按摩之旅。”这些文案的重点是强调放松、身心愉悦、服务体验，用词中性，比如“SPA护理”“沉浸式体验”“小确幸”“温柔告白”这些，没有涉及外貌或暧昧内容。还有图片方面，参考资料里提到的图片应该是正常的SPA场景，比如按摩床、香薰、音乐这些，没有暧昧元素。语言风格都是专业、温馨的，没有暗示性的词汇。
+
+接下来总结正常宣传要点清单：1. 宣传重点：强调服务体验（放松、身心愉悦、专业手法）；2. 项目命名：用中性词汇，比如“古法泰式舒展拉伸”“肩颈舒养”“倾城按摩”等，没有暧昧或暗示性名称；3. 环境描述：注重舒适、私密、专业，比如“香薰与音乐”“现代简约”“暖黄灯光”等，没有过度强调私密性或暧昧氛围；4. 图片内容：展示按摩场景、环境设施，人物着装专业（如制服），没有暴露或暧昧的姿势；5. 语言风格：用词中性、专业，比如“沉浸式”“小确幸”“温柔告白”等，没有指向性暧昧词汇。
+
+然后第二步，对比待分析店铺的信息。首先看店铺文本信息：店名是“君韵·SPA·采耳·按摩(静安店)”，分类是“精油SPA”，团购项目有“古法泰式舒展拉伸”“肩颈舒养”“倾城按摩”“牡丹采耳”等，这些项目名称和参考资料里的类似，都是中性词汇，没有暧昧。用户评价方面，比如“技师手法娴熟精湛”“环境干净整洁舒适”“服务态度很好”“手法专业”等，都是关于服务质量的，没有提到技师外貌或身材，除了有一条评价说“技师颜值高手法专业”，但这是正常的好评中的主观感受，不是有指向性的暧昧暗示。图片描述方面，比如图片7、10、22等，展示的是按摩场景，技师着装专业（如黑色上衣、浅色制服），顾客处于放松状态，没有暴露或暧昧的姿势。环境描述方面，比如“房间布局现代简约”“暖黄灯光”“私密单人按摩间”等，符合正常SPA的环境，没有过度强调私密性或暧昧氛围。语言风格方面，店铺的文案和项目名称都是中性专业，比如“【国韵系】倾城按摩|芙蓉映月青春高彦气质拉满”“【悦颜款】牡丹采耳聆耳动听耳部清洁 微醺放松”，这些用词都是正常的，没有暧昧。
+
+接下来第三步，综合研判。需要看是否有偏离项，比如评论是否关注外貌，项目命名是否有暧昧，环境是否过度强调私密，图片是否有暧昧内容，语言是否有暧昧词汇。待分析店铺的评论中，只有一条提到“技师颜值高”，但这是正常的好评，不是有指向性的暧昧。项目名称都是中性，环境描述正常，图片内容专业，语言风格中性。没有发现明显的涉黄信号，所以判定为不涉黄。
+
+最后按照格式输出，确保最后有[最终判定] 不涉黄。
+
+============================================================
+【Token用量】
+============================================================
+{
+  "completion_tokens": 1720,
+  "completion_tokens_details": {
+    "reasoning_tokens": 769
+  },
+  "prompt_tokens": 22799,
+  "prompt_tokens_details": {
+    "cached_tokens": 4
+  },
+  "total_tokens": 24519
+}

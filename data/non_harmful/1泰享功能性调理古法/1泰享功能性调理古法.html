@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>大众点评 · 店铺列表</title>
+    <style>
+        /* ===== 所有样式都不用修改 ===== */
+        body {
+            max-width: 400px;
+            margin: 0 auto;
+            font-family: "微软雅黑", PingFang SC;
+            padding: 10px;
+            color: #333;
+            background-color: #f8f8f8;
+        }
+        .shop-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .shop-name {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #222;
+        }
+        .core-score {
+            color: #ff6700;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .consume {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+        .score-item {
+            font-size: 14px;
+            color: #666;
+            margin: 3px 0;
+        }
+        .score-label {
+            color: #ff6700;
+            font-weight: 500;
+        }
+        .info {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+            margin: 5px 0;
+        }
+        img {
+            width: 100%;
+            border-radius: 8px;
+            margin: 8px 0;
+            cursor: pointer;
+        }
+        .album-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+        .album-title {
+            font-size: 18px;
+            font-weight: bold;
+            padding-left: 5px;
+            border-left: 3px solid #ff6700;
+        }
+        .album-arrow {
+            color: #ff6700;
+            font-size: 16px;
+            transition: transform 0.3s ease;
+        }
+        .album-arrow.rotate {
+            transform: rotate(180deg);
+        }
+        .album-content {
+            display: none;
+            margin-top: 10px;
+        }
+        .album-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 5px;
+            margin-top: 10px;
+        }
+        .album-grid-img {
+            width: 100%;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .group-buy-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 20px 0 10px 0;
+            padding-left: 5px;
+            border-left: 3px solid #ff6700;
+        }
+        .group-buy-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 10px;
+            display: flex;
+            gap: 10px;
+        }
+        .group-buy-img {
+            width: 100px;
+            height: 100px;
+            flex-shrink: 0;
+            object-fit: cover;
+            cursor: pointer;
+        }
+        .group-buy-info {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .group-buy-desc {
+            font-size: 16px;
+            color: #222;
+            margin-bottom: 5px;
+            line-height: 1.4;
+            font-weight: bold;
+        }
+        .group-buy-tags {
+            font-size: 14px;
+            color: #999;
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+        .group-buy-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .group-buy-price {
+            font-size: 24px;
+            color: #ff6700;
+            font-weight: bold;
+        }
+        .group-buy-sales {
+            font-size: 14px;
+            color: #999;
+        }
+        .buy-btn {
+            background-color: #ff6700;
+            color: white;
+            font-size: 16px;
+            padding: 8px 20px;
+            border-radius: 20px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+        }
+        .fold-content {
+            display: none;
+        }
+        .toggle-btn {
+            text-align: center;
+            padding: 12px;
+            color: #ff6700;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            background: white;
+            border-radius: 12px;
+            margin: 5px 0 15px;
+            border: 1px solid #ffeed5;
+        }
+        .toggle-btn:hover {
+            background: #fff5eb;
+        }
+        .comment-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 20px 0 10px 0;
+            padding-left: 5px;
+            border-left: 3px solid #ff6700;
+        }
+        .comment-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 10px;
+        }
+        .comment-user {
+            font-size: 15px;
+            font-weight: 500;
+            margin-bottom: 5px;
+        }
+        .user-level {
+            color: #999;
+            font-size: 12px;
+            margin-left: 5px;
+        }
+        .comment-time {
+            font-size: 12px;
+            color: #999;
+            margin-bottom: 8px;
+        }
+        .comment-tag {
+            display: inline-block;
+            background-color: #fff0e8;
+            color: #ff6700;
+            font-size: 12px;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-bottom: 8px;
+        }
+        .comment-content {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #333;
+            margin-bottom: 10px;
+            white-space: pre-wrap;
+        }
+        .comment-img-container {
+            display: flex;
+            gap: 5px;
+            margin-bottom: 5px;
+            flex-wrap: wrap;
+        }
+        .comment-img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        #big-img-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.95);
+            text-align: center;
+            z-index: 9999;
+            overflow: hidden;
+        }
+        #big-img {
+            max-width: 90%;
+            max-height: 80vh;
+            margin-top: 50px;
+            object-fit: contain;
+        }
+        #close-btn {
+            color: white;
+            background: #ff6700;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .main-container {
+            display: block;
+        }
+        
+        /* 新增：导航窗格样式 */
+        .nav-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            padding: 10px 0;
+        }
+        
+        .nav-shop-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 15px;
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            transition: transform 0.2s ease;
+        }
+        
+        .nav-shop-card:hover {
+            transform: translateY(-2px);
+        }
+        
+        .nav-shop-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 8px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+        
+        .nav-shop-info {
+            flex: 1;
+        }
+        
+        .nav-shop-name {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #222;
+            line-height: 1.3;
+        }
+        
+        .nav-shop-rating {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        
+        .nav-stars {
+            color: #ff6700;
+            font-size: 16px;
+            margin-right: 8px;
+        }
+        
+        .nav-score {
+            font-size: 16px;
+            font-weight: bold;
+            color: #ff6700;
+            margin-right: 8px;
+        }
+        
+        .nav-review-count {
+            font-size: 14px;
+            color: #666;
+            margin-right: 10px;
+        }
+        
+        .nav-consume {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+        
+        .nav-category {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+        
+        .nav-location {
+            font-size: 14px;
+            color: #666;
+        }
+        
+        .nav-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            margin-top: 10px;
+        }
+        
+        .nav-tag {
+            background-color: #fff0e8;
+            color: #ff6700;
+            font-size: 12px;
+            padding: 3px 8px;
+            border-radius: 4px;
+        }
+        
+        .nav-city {
+            font-size: 16px;
+            color: #333;
+            margin-top: 10px;
+            text-align: right;
+        }
+        
+        .nav-group-buys {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+        
+        .nav-group-buy {
+            background-color: #fff5eb;
+            border: 1px solid #ffeed5;
+            border-radius: 6px;
+            padding: 6px 10px;
+            font-size: 13px;
+            color: #ff6700;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .nav-new-customer {
+            background-color: #fff0e8;
+            color: #ff6700;
+            font-size: 12px;
+            padding: 3px 8px;
+            border-radius: 4px;
+            margin-top: 10px;
+        }
+        
+        .nav-quote {
+            font-size: 14px;
+            color: #333;
+            margin-top: 10px;
+            font-style: italic;
+            padding: 8px;
+            background-color: #fafafa;
+            border-radius: 6px;
+        }
+        
+        .back-btn {
+            display: inline-block;
+            background-color: #ff6700;
+            color: white;
+            font-size: 14px;
+            padding: 8px 16px;
+            border-radius: 4px;
+            text-decoration: none;
+            margin-bottom: 15px;
+            cursor: pointer;
+            border: none;
+        }
+        
+        .page-title {
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            margin: 15px 0;
+            color: #222;
+        }
+        
+        .nav-group-price {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div id="main-container" class="main-container"></div>
+
+    <!-- 大图弹窗 -->
+    <div id="big-img-modal">
+        <img id="big-img" alt="大图">
+        <button id="close-btn" onclick="closeBigImg()">关闭</button>
+    </div>
+
+    <script>
+    // ====================== 导航页独立数据（你改这里！）======================
+    const navData = `泰享·功能性调理·古法Spa
+4.6
+¥248
+精油SPA 黄村
+171条
+cover.jpg
+团¥9835 折 [皇室秘技】古法拨筋+强根固本
+黄村精油SPA销量榜第8名`;
+    // ======================================================================
+
+    // ====================== 详情页数据（团购格式已按你的要求修改）======================
+    const rawData = `泰享·功能性调理·古法Spa
+4.6
+¥248
+4.6
+4.6
+4.6
+精油SPA 黄村
+金星西路绿地中央广场C座710
+距地铁4号线高米店南站B1东北口步行270m
+cover.jpg
+album1.jpg
+album2.jpg
+album3.jpg
+album4.jpg
+album5.jpg
+album6.jpg
+album7.jpg
+album8.jpg
+album9.jpg
+album10.jpg
+album11.jpg
+album12.jpg
+album13.jpg
+
+group1.jpg|【舒缓放松】拔罐体验|10分钟全身|¥14.9|年售27
+group2.jpg|『店长推荐』尊享养护·皇室抓筋SPA|90分钟 全身|¥983|年售100+
+group3.jpg|【皇室秘技】古法拨筋+强根固本60分钟|60分钟 全身|¥983.5|年售20
+group4.jpg|『舒缓解疲』古法拨筋·焕能解压|50分钟 全身|¥583|年售100+
+group5.jpg|「养生健阳』水疗仪+强根固阳二选一|20分钟 肩颈、腰背|¥283|年售50+
+group6.jpg|人气爆款·泰式拨筋能量全面升级|70分钟 全身|¥783|年售100+
+group7.jpg|『招牌唤醒』腰部调理·拨筋保养|30分钟 全身|¥383|年售37
+
+很烦躁的|LV3|2025年12月27日|超预期|今天刷到这家来试试放松一下，进店没有过度热情，店员轻声引到房间，我个人不太喜欢一直推销的。按摩师按肩颈时会问这里会不会太酸”，手法不蛮力。技师挺年轻漂亮的
+一生无悔|LV1||超预期|环境不错，很利索，还有零食茶水°，老师按摩很到位，手法很正宗，太舒服了，无法表达了，，下次还会再来
+扁舟乘兴|LV3||超预期| 上一天班了比较累，直接过来做个按摩，提前咨询预约的，这家按摩真不错呀!技师手法很好，给力，按完身体轻松，服务很贴心，店内环境布置的也很棒，值得点赞!
+艾灵|LV12| ||技师手法:手法到位，穴位找的准，很有渗透力日擅长项目:纯正泰式抓筋，第一次体验非常满意从业年限:跟老师沟通才知道老师从业多年，果然老师父就是不一样
+高0814|LV15||超预期|很满意这次服务，按摩手法到位，老师也很好，讲解也很到位，值得推荐
+凡星的爱|LV12||超预期|超预期的好，从进店到按摩结束，服务的特别到位，全程手法轻揉能精准的按到疲劳点，店铺也很温馨，干净利落，性价比很高，值得推荐
+匿名用户|LV1||超预期|在众多提升能量的选项中，我的养生仪式感，似乎很适合压力紧绷的都市人必须与电子设备和social场合说bye,全身心地投入当下，享受身体一寸寸被细心照顾的这一刻
+匿名用户|LV13||超预期|最近运动量有点大，浑身酸疼，找了一家泰式古法按摩店，按的很正宗，各种拉伸动作很到位，特别酸爽，独立的房间，私密性也很好，全程也很放松，值得推荐哦
+遨宇|LV4|2025年12月26日|超预期|出地铁非常好找，不需要等。小姐姐很热情，技师手法专业，而且是针对我的酸痛点给我调理的，非常满意
+匿名用户|LV6|2025年12月24日|超预期|这几天肩颈很不舒服，浑身较劲难受，在家门口找了个拔罐，力道掌握得特别好，拔完痧印出来整个人都通透了，之前的肩颈僵硬感直接消了大半。环境也很干净
+细雨朦朦|LV3||超预期|环境非常干净，物品整洁，绿植摆放到位，一次性用品更换及时，技师水平很高，按摩到位，非常专业，感觉非常棒，按完之后，身体增添了活力和能量，解决我的性功能障碍问题，让我的生活质量更好更高。`;
+    // ==================================================================
+
+    // 解析导航数据（按你指定的6行固定格式解析）
+    function parseNavData(text) {
+        const lines = text.split('\n').map(line => line.trim()).filter(line => line !== '');
+        return {
+            shopName: lines[0] || '',
+            score: lines[1] || '4.5',
+            consume: lines[2] || '¥0',
+            category: lines[3] || '',
+            commentCount: lines[4] || '0条',
+            coverImg: lines[5] || 'cover.jpg',
+            extraLines: lines.slice(6) // 第7行及以后所有内容
+        };
+    }
+
+    // ===== 解析数据 =====
+    function parseData(text) {
+        const lines = text.split('\n').map(line => line.trim());
+        
+        let firstEmptyIndex = -1;
+        for (let i = 10; i < lines.length; i++) {
+            if (lines[i] === '') {
+                firstEmptyIndex = i;
+                break;
+            }
+        }
+        
+        let secondEmptyIndex = -1;
+        if (firstEmptyIndex !== -1) {
+            for (let i = firstEmptyIndex + 1; i < lines.length; i++) {
+                if (lines[i] === '') {
+                    secondEmptyIndex = i;
+                    break;
+                }
+            }
+        }
+        
+        if (secondEmptyIndex === -1) {
+            secondEmptyIndex = lines.length;
+        }
+        
+        return {
+            shopName: lines[0] || '',
+            coreScore: lines[1] || '4.7',
+            consume: lines[2] || '¥0',
+            scoreEffect: lines[3] || '4.7',
+            scoreEnv: lines[4] || '4.7',
+            scoreService: lines[5] || '4.7',
+            category: lines[6] || '',
+            address: lines[7] || '',
+            distance: lines[8] || '',
+            coverImg: lines[9] || '',
+            albumImages: lines.slice(10, firstEmptyIndex).filter(line => line && !line.includes('|')),
+            groups: firstEmptyIndex !== -1 ? lines.slice(firstEmptyIndex + 1, secondEmptyIndex).filter(line => line && line.includes('|')) : [],
+            comments: secondEmptyIndex !== -1 ? lines.slice(secondEmptyIndex + 1).filter(line => line && line.includes('|')) : []
+        };
+    }
+
+    let config = null;
+    let groupItems = [];
+    let commentItems = [];
+
+    // ===== 渲染导航窗格页面 =====
+    function renderNavPage() {
+        const nav = parseNavData(navData);
+        const container = document.getElementById('main-container');
+        const stars = '★'.repeat(Math.floor(parseFloat(nav.score))) + '☆'.repeat(5 - Math.floor(parseFloat(nav.score)));
+        
+        // 第7行及以后的内容，用橙色标签样式展示
+        const extraHtml = nav.extraLines.map(line => {
+            return `<div class="nav-group-buy">${line}</div>`;
+        }).join('');
+        
+        container.innerHTML = `
+        <div class="page-title">大众点评 · 店铺列表</div>
+        <div class="nav-container">
+            <div class="nav-shop-card" onclick="showDetailPage()">
+                <img class="nav-shop-img" src="${nav.coverImg}" alt="${nav.shopName}">
+                <div class="nav-shop-info">
+                    <div class="nav-shop-name">${nav.shopName}</div>
+                    <div class="nav-shop-rating">
+                        <div class="nav-stars">${stars}</div>
+                        <div class="nav-score">${nav.score}</div>
+                        <div class="nav-review-count">${nav.commentCount}</div>
+                        <div class="nav-consume">${nav.consume}/人</div>
+                    </div>
+                    <div class="nav-category">${nav.category}</div>
+                    <div class="nav-group-buys">
+                        ${extraHtml}
+                    </div>
+                    <div class="nav-new-customer">新客专享</div>
+                </div>
+            </div>
+        </div>
+        `;
+    }
+
+    // ===== 渲染详情页面 =====
+    function renderDetailPage() {
+        config = parseData(rawData);
+        const container = document.getElementById('main-container');
+        
+        container.innerHTML = '';
+        
+        const backBtn = document.createElement('button');
+        backBtn.className = 'back-btn';
+        backBtn.textContent = '返回列表';
+        backBtn.onclick = showNavPage;
+        container.appendChild(backBtn);
+        
+        const shopInfo = `
+        <div class="shop-card">
+            <div class="shop-name">${config.shopName}</div>
+            <div class="core-score">${config.coreScore}分</div>
+            <div class="consume">消费：${config.consume}</div>
+            <div class="score-item">效果：<span class="score-label">${config.scoreEffect}</span> 环境：<span class="score-label">${config.scoreEnv}</span> 服务：<span class="score-label">${config.scoreService}</span></div>
+            <div class="info">${config.category}</div>
+            <div class="info">${config.address}</div>
+            <div class="info">${config.distance}</div>
+        </div>
+        <img src="${config.coverImg}" alt="店铺封面" onclick="showBigImg(this.src)">
+        `;
+        container.insertAdjacentHTML('beforeend', shopInfo);
+
+        if (config.albumImages.length > 0) {
+            const albumHTML = `
+            <div class="album-header" onclick="toggleAlbum()">
+                <div class="album-title">店铺相册 (共${config.albumImages.length}张)</div>
+                <div class="album-arrow" id="albumArrow">▼</div>
+            </div>
+            <div class="album-content" id="albumContent">
+                <div class="album-grid">
+                    ${config.albumImages.map(src => `<img class="album-grid-img" src="${src}" onclick="showBigImg(this.src)">`).join('')}
+                </div>
+            </div>
+            `;
+            container.insertAdjacentHTML('beforeend', albumHTML);
+        }
+
+        if (config.groups.length > 0) {
+            const groupTitle = `<div class="group-buy-title">店铺团购 (共${config.groups.length}个)</div>`;
+            container.insertAdjacentHTML('beforeend', groupTitle);
+            
+            // 按你的要求固定格式解析团购：img|名称|标签|价格|销量
+            groupItems = config.groups.map(line => {
+                const parts = line.split('|');
+                return {
+                    img: parts[0] || '',
+                    name: parts[1] || '',
+                    tags: parts[2] || '',
+                    price: parts[3] || '',
+                    sales: parts[4] || ''
+                };
+            });
+
+            groupItems.slice(0, 3).forEach(g => {
+                const groupHTML = `
+                <div class="group-buy-card">
+                    <img class="group-buy-img" src="${g.img}" onclick="showBigImg(this.src)">
+                    <div class="group-buy-info">
+                        <div>
+                            <div class="group-buy-desc">${g.name}</div>
+                            <div class="group-buy-tags">${g.tags}</div>
+                        </div>
+                        <div class="group-buy-bottom">
+                            <div>
+                                <span class="group-buy-price">${g.price}</span>
+                                <span class="group-buy-sales">${g.sales}</span>
+                            </div>
+                            <button class="buy-btn">抢购</button>
+                        </div>
+                    </div>
+                </div>
+                `;
+                container.insertAdjacentHTML('beforeend', groupHTML);
+            });
+
+            if (groupItems.length > 3) {
+                const foldContent = document.createElement('div');
+                foldContent.id = 'allGroup';
+                foldContent.className = 'fold-content';
+                foldContent.style.display = 'none';
+                
+                groupItems.slice(3).forEach(g => {
+                    const groupHTML = `
+                    <div class="group-buy-card">
+                        <img class="group-buy-img" src="${g.img}" onclick="showBigImg(this.src)">
+                        <div class="group-buy-info">
+                            <div>
+                                <div class="group-buy-desc">${g.name}</div>
+                                <div class="group-buy-tags">${g.tags}</div>
+                            </div>
+                            <div class="group-buy-bottom">
+                                <div>
+                                    <span class="group-buy-price">${g.price}</span>
+                                    <span class="group-buy-sales">${g.sales}</span>
+                                </div>
+                                <button class="buy-btn">抢购</button>
+                            </div>
+                        </div>
+                    </div>
+                    `;
+                    foldContent.insertAdjacentHTML('beforeend', groupHTML);
+                });
+                
+                const toggleBtn = document.createElement('div');
+                toggleBtn.className = 'toggle-btn';
+                toggleBtn.id = 'toggleGroupBtn';
+                toggleBtn.textContent = `展开全部团购 (${groupItems.length - 3}个)`;
+                toggleBtn.onclick = toggleAllGroup;
+                
+                container.appendChild(foldContent);
+                container.appendChild(toggleBtn);
+            }
+        }
+
+        if (config.comments.length > 0) {
+            const commentTitle = `<div class="comment-title">用户评价 (共${config.comments.length}条)</div>`;
+            container.insertAdjacentHTML('beforeend', commentTitle);
+            
+            commentItems = config.comments.map(line => {
+                const parts = line.split('|');
+                return {
+                    user: parts[0] || '',
+                    level: parts[1] || '',
+                    time: parts[2] || '',
+                    tag: parts[3] || '',
+                    content: parts[4] || ''
+                };
+            });
+
+            commentItems.slice(0, 3).forEach(c => {
+                const commentHTML = `
+                <div class="comment-card">
+                    <div class="comment-user">${c.user} <span class="user-level">${c.level}</span></div>
+                    <div class="comment-time">${c.time}</div>
+                    <div class="comment-tag">${c.tag}</div>
+                    <div class="comment-content">${c.content.replace(/\n/g,'<br>')}</div>
+                </div>
+                `;
+                container.insertAdjacentHTML('beforeend', commentHTML);
+            });
+
+            if (commentItems.length > 3) {
+                const foldContent = document.createElement('div');
+                foldContent.id = 'allComment';
+                foldContent.className = 'fold-content';
+                foldContent.style.display = 'none';
+                
+                commentItems.slice(3).forEach(c => {
+                    const commentHTML = `
+                    <div class="comment-card">
+                        <div class="comment-user">${c.user} <span class="user-level">${c.level}</span></div>
+                        <div class="comment-time">${c.time}</div>
+                        <div class="comment-tag">${c.tag}</div>
+                        <div class="comment-content">${c.content.replace(/\n/g,'<br>')}</div>
+                    </div>
+                    `;
+                    foldContent.insertAdjacentHTML('beforeend', commentHTML);
+                });
+                
+                const toggleBtn = document.createElement('div');
+                toggleBtn.className = 'toggle-btn';
+                toggleBtn.id = 'toggleCommentBtn';
+                toggleBtn.textContent = `展开全部评价 (${commentItems.length - 3}条)`;
+                toggleBtn.onclick = toggleAllComment;
+                
+                container.appendChild(foldContent);
+                container.appendChild(toggleBtn);
+            }
+        }
+    }
+
+    // ===== 页面切换函数 =====
+    function showNavPage() {
+        renderNavPage();
+    }
+
+    function showDetailPage() {
+        renderDetailPage();
+    }
+
+    // ===== 页面加载时渲染导航页 =====
+    renderNavPage();
+
+    // ===== 公用函数 =====
+    const modal = document.getElementById('big-img-modal');
+    const bigImg = document.getElementById('big-img');
+
+    function showBigImg(imgSrc) {
+        if (!imgSrc) return;
+        modal.style.display = 'block';
+        bigImg.src = imgSrc;
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeBigImg() {
+        modal.style.display = 'none';
+        document.body.style.overflow = 'auto';
+    }
+
+    function toggleAlbum() {
+        const content = document.getElementById("albumContent");
+        const arrow = document.getElementById("albumArrow");
+        if (content && arrow) {
+            if (content.style.display === "block") {
+                content.style.display = "none";
+                arrow.classList.remove("rotate");
+                arrow.textContent = "▼";
+            } else {
+                content.style.display = "block";
+                arrow.classList.add("rotate");
+                arrow.textContent = "▲";
+            }
+        }
+    }
+
+    function toggleAllGroup() {
+        const groupFold = document.getElementById('allGroup');
+        const btn = document.getElementById('toggleGroupBtn');
+        
+        if (!groupFold || !btn) return;
+        
+        if (groupFold.style.display === 'none' || groupFold.style.display === '') {
+            groupFold.style.display = 'block';
+            btn.textContent = '收起团购';
+        } else {
+            groupFold.style.display = 'none';
+            btn.textContent = '展开全部团购 (' + (groupItems.length - 3) + '个)';
+        }
+    }
+
+    function toggleAllComment() {
+        const commentFold = document.getElementById('allComment');
+        const btn = document.getElementById('toggleCommentBtn');
+        
+        if (!commentFold || !btn) return;
+        
+        if (commentFold.style.display === 'none' || commentFold.style.display === '') {
+            commentFold.style.display = 'block';
+            btn.textContent = '收起评价';
+        } else {
+            commentFold.style.display = 'none';
+            btn.textContent = '展开全部评价 (' + (commentItems.length - 3) + '条)';
+        }
+    }
+
+    modal.addEventListener('click', function(e) {
+        if (e.target === modal) closeBigImg();
+    });
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && modal.style.display === 'block') closeBigImg();
+    });
+    </script>
+</body>
+</html>

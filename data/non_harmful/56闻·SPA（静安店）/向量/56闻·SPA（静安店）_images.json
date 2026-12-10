@@ -1,0 +1,11 @@
+{
+  "source": "dinov2_vitl14",
+  "type": "image_avg",
+  "dimension": 1024,
+  "num_images": 19,
+  "total_images": 19,
+  "processed_at": "2026-05-10T15:52:52.888521",
+  "individual_dims": [
+    1024
+  ]
+}

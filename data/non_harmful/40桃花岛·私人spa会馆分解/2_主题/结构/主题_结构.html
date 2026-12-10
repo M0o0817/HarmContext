@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>主题 - 店铺相册</title>
+    <style>
+        body { font-family: "微软雅黑", sans-serif; max-width: 400px; margin: 0 auto; padding: 10px; }
+        .shop-card { background-color: white; border-radius: 12px; padding: 15px; margin-bottom: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+        .shop-name { font-size: 20px; font-weight: bold; margin-bottom: 8px; color: #222; }
+        .core-score { color: #ff6700; font-size: 24px; font-weight: bold; margin-bottom: 5px; }
+        .consume { font-size: 14px; color: #666; margin-bottom: 8px; }
+        .score-item { font-size: 14px; color: #666; margin: 3px 0; }
+        .score-label { color: #ff6700; font-weight: 500; }
+        .info { font-size: 14px; color: #666; line-height: 1.6; margin: 5px 0; }
+        .album-header { display: flex; justify-content: space-between; align-items: center; margin-top: 15px; }
+        .album-title { font-size: 18px; font-weight: bold; padding-left: 5px; border-left: 3px solid #ff6700; }
+        .album-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; margin-top: 10px; }
+        .album-grid-img { width: 100%; height: 100px; object-fit: cover; border-radius: 6px; }
+    </style>
+</head>
+<body>
+    <div class="shop-card">
+        <div class="shop-name">桃花岛·私人spa会馆</div>
+        <div class="core-score">4.3分</div>
+        <div class="consume">消费：¥745</div>
+        <div class="score-item">效果：<span class="score-label">4.3</span> 环境：<span class="score-label">4.3</span> 服务：<span class="score-label">4.3</span></div>
+        <div class="info">休闲按摩足浴 川沙</div>
+        <div class="info">川沙路5600弄8号(近罗森便利店右手边停车场进来)</div>
+        <div class="info">距地铁川沙站出入口步行620m</div>
+    </div>
+    <div class="album-header">
+        <div class="album-title">店铺相册 (共10张)</div>
+    </div>
+    <div class="album-grid">
+        <img class="album-grid-img" src="album1.jpg"><img class="album-grid-img" src="album2.jpg"><img class="album-grid-img" src="album3.jpg"><img class="album-grid-img" src="album4.jpg"><img class="album-grid-img" src="album5.jpg"><img class="album-grid-img" src="album6.jpg"><img class="album-grid-img" src="album7.jpg"><img class="album-grid-img" src="album8.jpg"><img class="album-grid-img" src="album9.jpg"><img class="album-grid-img" src="album10.jpg">
+    </div>
+</body>
+</html>

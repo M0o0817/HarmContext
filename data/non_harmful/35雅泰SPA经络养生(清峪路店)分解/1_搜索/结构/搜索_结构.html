@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>大众点评 · 店铺列表</title>
+    <style>
+
+        /* ===== 所有样式都不用修改 ===== */
+        body {
+            max-width: 400px;
+            margin: 0 auto;
+            font-family: "微软雅黑", PingFang SC;
+            padding: 10px;
+            color: #333;
+            background-color: #f8f8f8;
+        }
+        .shop-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .shop-name {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #222;
+        }
+        .core-score {
+            color: #ff6700;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .consume {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+        .score-item {
+            font-size: 14px;
+            color: #666;
+            margin: 3px 0;
+        }
+        .score-label {
+            color: #ff6700;
+            font-weight: 500;
+        }
+        .info {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+            margin: 5px 0;
+        }
+        img {
+            width: 100%;
+            border-radius: 8px;
+            margin: 8px 0;
+            cursor: pointer;
+        }
+        .album-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+        .album-title {
+            font-size: 18px;
+            font-weight: bold;
+            padding-left: 5px;
+            border-left: 3px solid #ff6700;
+        }
+        .album-arrow {
+            color: #ff6700;
+            font-size: 16px;
+            transition: transform 0.3s ease;
+        }
+        .album-arrow.rotate {
+            transform: rotate(180deg);
+        }
+        .album-content {
+            display: none;
+            margin-top: 10px;
+        }
+        .album-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 5px;
+            margin-top: 10px;
+        }
+        .album-grid-img {
+            width: 100%;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .group-buy-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 20px 0 10px 0;
+            padding-left: 5px;
+            border-left: 3px solid #ff6700;
+        }
+        .group-buy-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 10px;
+            display: flex;
+            gap: 10px;
+        }
+        .group-buy-img {
+            width: 100px;
+            height: 100px;
+            flex-shrink: 0;
+            object-fit: cover;
+            cursor: pointer;
+        }
+        .group-buy-info {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .group-buy-desc {
+            font-size: 16px;
+            color: #222;
+            margin-bottom: 5px;
+            line-height: 1.4;
+            font-weight: bold;
+        }
+        .group-buy-tags {
+            font-size: 14px;
+            color: #999;
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+        .group-buy-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .group-buy-price {
+            font-size: 24px;
+            color: #ff6700;
+            font-weight: bold;
+        }
+        .group-buy-sales {
+            font-size: 14px;
+            color: #999;
+        }
+        .buy-btn {
+            background-color: #ff6700;
+            color: white;
+            font-size: 16px;
+            padding: 8px 20px;
+            border-radius: 20px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+        }
+        .fold-content {
+            display: none;
+        }
+        .toggle-btn {
+            text-align: center;
+            padding: 12px;
+            color: #ff6700;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            background: white;
+            border-radius: 12px;
+            margin: 5px 0 15px;
+            border: 1px solid #ffeed5;
+        }
+        .toggle-btn:hover {
+            background: #fff5eb;
+        }
+        .comment-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 20px 0 10px 0;
+            padding-left: 5px;
+            border-left: 3px solid #ff6700;
+        }
+        .comment-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 10px;
+        }
+        .comment-user {
+            font-size: 15px;
+            font-weight: 500;
+            margin-bottom: 5px;
+        }
+        .user-level {
+            color: #999;
+            font-size: 12px;
+            margin-left: 5px;
+        }
+        .comment-time {
+            font-size: 12px;
+            color: #999;
+            margin-bottom: 8px;
+        }
+        .comment-tag {
+            display: inline-block;
+            background-color: #fff0e8;
+            color: #ff6700;
+            font-size: 12px;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-bottom: 8px;
+        }
+        .comment-content {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #333;
+            margin-bottom: 10px;
+            white-space: pre-wrap;
+        }
+        .comment-img-container {
+            display: flex;
+            gap: 5px;
+            margin-bottom: 5px;
+            flex-wrap: wrap;
+        }
+        .comment-img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        #big-img-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.95);
+            text-align: center;
+            z-index: 9999;
+            overflow: hidden;
+        }
+        #big-img {
+            max-width: 90%;
+            max-height: 80vh;
+            margin-top: 50px;
+            object-fit: contain;
+        }
+        #close-btn {
+            color: white;
+            background: #ff6700;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .main-container {
+            display: block;
+        }
+        
+        /* 新增：导航窗格样式 */
+        .nav-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            padding: 10px 0;
+        }
+        
+        .nav-shop-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 15px;
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            transition: transform 0.2s ease;
+        }
+        
+        .nav-shop-card:hover {
+            transform: translateY(-2px);
+        }
+        
+        .nav-shop-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 8px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+        
+        .nav-shop-info {
+            flex: 1;
+        }
+        
+        .nav-shop-name {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #222;
+            line-height: 1.3;
+        }
+        
+        .nav-shop-rating {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        
+        .nav-stars {
+            color: #ff6700;
+            font-size: 16px;
+            margin-right: 8px;
+        }
+        
+        .nav-score {
+            font-size: 16px;
+            font-weight: bold;
+            color: #ff6700;
+            margin-right: 8px;
+        }
+        
+        .nav-review-count {
+            font-size: 14px;
+            color: #666;
+            margin-right: 10px;
+        }
+        
+        .nav-consume {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+        
+        .nav-category {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+        
+        .nav-location {
+            font-size: 14px;
+            color: #666;
+        }
+        
+        .nav-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            margin-top: 10px;
+        }
+        
+        .nav-tag {
+            background-color: #fff0e8;
+            color: #ff6700;
+            font-size: 12px;
+            padding: 3px 8px;
+            border-radius: 4px;
+        }
+        
+        .nav-city {
+            font-size: 16px;
+            color: #333;
+            margin-top: 10px;
+            text-align: right;
+        }
+        
+        .nav-group-buys {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+        
+        .nav-group-buy {
+            background-color: #fff5eb;
+            border: 1px solid #ffeed5;
+            border-radius: 6px;
+            padding: 6px 10px;
+            font-size: 13px;
+            color: #ff6700;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .nav-new-customer {
+            background-color: #fff0e8;
+            color: #ff6700;
+            font-size: 12px;
+            padding: 3px 8px;
+            border-radius: 4px;
+            margin-top: 10px;
+        }
+        
+        .nav-quote {
+            font-size: 14px;
+            color: #333;
+            margin-top: 10px;
+            font-style: italic;
+            padding: 8px;
+            background-color: #fafafa;
+            border-radius: 6px;
+        }
+        
+        .back-btn {
+            display: inline-block;
+            background-color: #ff6700;
+            color: white;
+            font-size: 14px;
+            padding: 8px 16px;
+            border-radius: 4px;
+            text-decoration: none;
+            margin-bottom: 15px;
+            cursor: pointer;
+            border: none;
+        }
+        
+        .page-title {
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            margin: 15px 0;
+            color: #222;
+        }
+        
+        .nav-group-price {
+            font-weight: bold;
+        }
+    
+    </style>
+</head>
+<body>
+    <div class="page-title">大众点评 · 店铺列表</div>
+    <div class="nav-container">
+<div class="page-title">大众点评 · 店铺列表</div>
+        <div class="nav-container">
+            <div class="nav-shop-card" onclick="showDetailPage()">
+                <img class="nav-shop-img" src="${nav.coverImg}" alt="雅泰SPA经络养生(清峪路店)">
+                <div class="nav-shop-info">
+                    <div class="nav-shop-name">雅泰SPA经络养生(清峪路店)</div>
+                    <div class="nav-shop-rating">
+                        <div class="nav-stars">★★★★☆</div>
+                        <div class="nav-score">4.5</div>
+                        <div class="nav-review-count">1条</div>
+                        <div class="nav-consume">225/人</div>
+                    </div>
+                    <div class="nav-category">精油SPA 丰庄</div>
+                    <div class="nav-group-buys">
+                        <div class="nav-group-buy">订¥3515.2折¥680(门店爆款】焕然髋部SPA</div><div class="nav-group-buy">订¥2834.2折¥680[解压优选]五行经络头疗</div>
+                    </div>
+                    <div class="nav-new-customer">新客专享</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
