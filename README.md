@@ -17,8 +17,6 @@ Each store is a **complete research record**, not just a screenshot:
 - LLM-assisted anomaly analysis reports (Chain-of-Note, GLM-4.6V),
 - embedding vectors and pipeline logs from the original study pipeline.
 
-Every store folder is released **verbatim**, including its per-store analysis artifacts. Only separately generated top-level aggregates (the 向量知识库 similarity corpus) are excluded from this release.
-
 **Why it matters**: covert harm is the hard part of UGC moderation. Merchants in the `harmful` category rarely violate rules on any single modality; the violation emerges from the *combination* of visual, textual, and structural signals. This dataset is built to support research on exactly that — multimodal, context-level risk detection.
 
 - **Data source**: public merchant pages on Dianping (大众点评), manually collected
@@ -36,8 +34,6 @@ Every store folder is released **verbatim**, including its per-store analysis ar
 
 **Public portion**: 200 folders · 4,009 images · 589 HTML archives · 500 text dumps · 64 analysis reports · 5,582 vector/log artifacts · ≈351 MB
 **Gated portion**: 52 folders · 1,035 images · ≈90 MB
-
-Every source folder is released **verbatim** — no deduplication, no renaming. Folders ending in `分解` (page-flip decomposition archives) are intentional parts of the dataset (`variant=decomposed` in the manifest).
 
 ## Repository Structure
 
