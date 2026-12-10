@@ -12,11 +12,12 @@
 
 Each store is a **complete research record**, not just a screenshot:
 
-- the original page archive (HTML full page + skeleton DOM + text dump),
+- the original page archive (HTML + text dump + skeleton DOM),
 - all merchant images (cover / album / group-buy visuals),
-- the study's category label (`harmful` / `non-harmful` / `borderline`) via the manifest.
+- LLM-assisted anomaly analysis reports (Chain-of-Note, GLM-4.6V),
+- embedding vectors and pipeline logs from the original study pipeline.
 
-This public release contains **raw captures only**. The complete archive — which additionally carries per-store LLM-assisted risk analysis reports (Chain-of-Note, GLM-4.6V), embedding vectors, and pipeline logs — is delivered with the gated portion upon request.
+Every store folder is released **verbatim**, including its per-store analysis artifacts. Only separately generated top-level aggregates (the 向量知识库 similarity corpus) are excluded from this release.
 
 **Why it matters**: covert harm is the hard part of UGC moderation. Merchants in the `harmful` category rarely violate rules on any single modality; the violation emerges from the *combination* of visual, textual, and structural signals. This dataset is built to support research on exactly that — multimodal, context-level risk detection.
 
@@ -33,8 +34,8 @@ This public release contains **raw captures only**. The complete archive — whi
 | Publicly released | 6 (samples) | 194 | 0 | **200** |
 | Email-request only | 46 | 0 | 6 | **52** |
 
-**Public portion (raw captures)**: 200 folders · 4,009 images · 589 HTML archives · 500 text dumps · ≈323 MB
-**Gated portion (full archive)**: 52 folders · 1,035 images · ≈90 MB
+**Public portion**: 200 folders · 4,009 images · 589 HTML archives · 500 text dumps · 64 analysis reports · 5,582 vector/log artifacts · ≈351 MB
+**Gated portion**: 52 folders · 1,035 images · ≈90 MB
 
 Every source folder is released **verbatim** — no deduplication, no renaming. Folders ending in `分解` (page-flip decomposition archives) are intentional parts of the dataset (`variant=decomposed` in the manifest).
 
@@ -46,7 +47,7 @@ Every source folder is released **verbatim** — no deduplication, no renaming. 
 ├── LICENSE                          # dataset license & terms (CC BY-NC 4.0 + gated-data terms)
 ├── manifest.csv / manifest.jsonl    # one row per source folder (252 rows)
 ├── data/
-│   ├── non_harmful/                 # N-001 … N-194 (full public release, raw captures)
+│   ├── non_harmful/                 # N-001 … N-194 (full public release)
 │   └── harmful_samples/             # H-013/014, H-041/042, H-043/044 (public samples)
 ├── docs/
 │   ├── data_schema.md               # field & file-format documentation
@@ -58,15 +59,16 @@ Every source folder is released **verbatim** — no deduplication, no renaming. 
 
 ## Anatomy of a Store Folder
 
-| File / Directory | Description | Released |
-|---|---|---|
-| `cover.jpg`, `album*.jpg`, `group*.jpg`, `<hash>.jpg` | Merchant images: storefront cover, album photos, group-buy item visuals | ✅ public |
-| `<store>.html` / `<n>.html`, `<store>_skeleton.html` | Saved merchant page (full & skeleton DOM) | ✅ public |
-| `<store>.txt` / `<n>.txt` | Text dump of the page: ratings, price tier, category, address, promo lines, group-buy items | ✅ public |
-| `anomaly_detection_result.md` | LLM-assisted risk analysis report (Chain-of-Note, GLM-4.6V) | full archive |
-| `search_results/promotion_info_*.md` | LLM search-phase intermediate analysis | full archive |
-| `向量/` | Embedding vectors (`.npy`) and metadata (`.json`) for text / images / page structure | full archive |
-| `logs/` | Pipeline logs: classification → collection → detection | full archive |
+| File / Directory | Description |
+|---|---|
+| `cover.jpg`, `album*.jpg`, `group*.jpg`, `<hash>.jpg` | Merchant images: storefront cover, album photos, group-buy item visuals |
+| `<store>.html` / `<n>.html`, `<store>_skeleton.html` | Saved merchant page (full & skeleton DOM) |
+| `<store>.txt` / `<n>.txt` | Text dump of the page: ratings, price tier, category, address, promo lines, group-buy items |
+| `anomaly_detection_result.md` | LLM-assisted risk analysis report (Chain-of-Note method, GLM-4.6V) |
+| `search_results/promotion_info_*.md` | LLM search-phase intermediate analysis |
+| `向量/`, `图片向量/` | Embedding vectors (`.npy`) and metadata (`.json`) for text / images / page structure |
+| `image_descriptions/` | LLM image-to-text preprocessing output |
+| `logs/` | Pipeline logs: classification → collection → detection |
 
 See [docs/data_schema.md](docs/data_schema.md) for full field-level documentation.
 
@@ -101,7 +103,7 @@ The full `harmful` set (46 folders) and `borderline` set (6 folders) are availab
 
 📧 **caixinyi0817@163.com**
 
-Please include: your name, institution, advisor/supervisor (if applicable), a short research statement, and confirmation that you accept the terms in [docs/ethics.md](docs/ethics.md) and the [LICENSE](LICENSE). Approved recipients receive the full archive — the gated store folders **together with the per-store analysis artifacts (LLM reports, embeddings, pipeline logs) for all stores** — and **may not redistribute it**.
+Please include: your name, institution, advisor/supervisor (if applicable), a short research statement, and confirmation that you accept the terms in [docs/ethics.md](docs/ethics.md) and the [LICENSE](LICENSE). Approved recipients receive the full archive and **may not redistribute it**.
 
 ## Ethics & Intended Use
 

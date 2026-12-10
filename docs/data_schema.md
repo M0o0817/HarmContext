@@ -20,11 +20,11 @@ One row per source folder — 252 rows in v1.0.
 
 For `harmful` stores, both the base folder and its `分解` variant share the same fate: both public (e.g. H-043 + H-044) or both gated.
 
-**Count semantics**: public rows are scanned from the released tree and describe exactly what you get here (**raw captures only** — images, HTML, TXT); `request` rows describe the **full archive** delivered upon request, which additionally contains the per-store analysis artifacts (§4–§5).
+**Count semantics**: all counts describe the store folder **verbatim as captured**, including its per-store analysis artifacts (§4–§5).
 
 ## 2. Store Folder Anatomy
 
-The public release contains only the **raw-capture files** (images, HTML, TXT). Artifacts marked *(full archive)* below are excluded from the public tree.
+Everything inside a store folder is published verbatim. The only exclusions from this release are the separately generated top-level aggregates (§6).
 
 ```
 <store-folder>/
@@ -63,7 +63,7 @@ Best-effort description of an observed format (not guaranteed stable across fold
 
 The dump may concatenate several page states (list page, detail page, group-buy page) in one file. `scripts/parse_merchant.py` extracts these fields heuristically.
 
-## 4. LLM-Assisted Analysis (`anomaly_detection_result.md`) — full archive
+## 4. LLM-Assisted Analysis (`anomaly_detection_result.md`)
 
 Generated during the original study with the **Chain-of-Note** method using **GLM-4.6V** (a vision-language model). Typical structure:
 
@@ -74,7 +74,7 @@ Generated during the original study with the **Chain-of-Note** method using **GL
 
 > ⚠️ These reports are **model-generated annotations**, provided as research artifacts. They are not verified findings and require human review before any use as ground truth.
 
-## 5. Embeddings (`向量/`) — full archive
+## 5. Embeddings (`向量/`, `图片向量/`)
 
 Per-store embedding artifacts (dimension 4096) for three modalities:
 
@@ -88,11 +88,11 @@ The `.json` sidecar carries metadata: `source_file`, `type`, `dimension`, `proce
 
 ## 6. Similarity Analysis — not in this release
 
-The cross-store similarity comparison (`comprehensive_similarity_results.json`, `店铺综合相似度排名报告.xlsx`) and the aggregated 向量知识库 are internal study artifacts (reference shop: 33魅浴·颜系SPA; weights: image 0.4 / text 0.3 / structure 0.3). They are **not part of this release**; the per-store embedding inputs are available in the full archive (§5).
+The cross-store similarity comparison (`comprehensive_similarity_results.json`, `店铺综合相似度排名报告.xlsx`) and the aggregated 向量知识库 are separately generated top-level study artifacts (reference shop: 33魅浴·颜系SPA; weights: image 0.4 / text 0.3 / structure 0.3). They are **not part of this release**; the per-store embedding inputs are included inside each store folder (§5).
 
 ## 7. Known Data Characteristics
 
 - **Re-scrape variants**: the same store may appear under several folder names (punctuation variants, added branch tags, `分解` page-flip archives). These are **intentionally preserved** as captured; `record_id` treats each folder as its own record. Researchers may group them by normalized name if needed.
 - **URL tokens**: URLs appearing in logs/archives use `token=*` (masked at capture time by the collection tool). No credentials or API keys are present in the release (verified by scan).
 - **Encoding**: folder names and content are UTF-8 Chinese text.
-- **Artifact exclusion**: the public tree excludes `anomaly_detection_result.md`, `search_results/`, `向量/`, and `logs/` from every store folder; they ship with the full archive (gated portion / upon request).
+- **Aggregate exclusion**: only the separately generated top-level corpus (向量知识库 similarity reports) is excluded; everything inside each store folder — including analysis artifacts — is released verbatim.

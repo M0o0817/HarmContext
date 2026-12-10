@@ -29,7 +29,7 @@ The most sensitive portions — the full `harmful` set and the `borderline` set 
 
 ## 6. Model-Generated Artifacts
 
-LLM-generated analysis reports, search-phase notes, and embedding vectors are included in the **full archive** (delivered with the gated portion) as **research artifacts of the original study**. They may contain model errors or hallucinations and must not be treated as verified ground truth without human review.
+LLM-generated analysis reports, search-phase notes, and embedding vectors are included as **research artifacts of the original study**. They may contain model errors or hallucinations and must not be treated as verified ground truth without human review.
 
 ## 7. Takedown & Contact
 

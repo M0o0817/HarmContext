@@ -1,0 +1,8 @@
+{
+  "source_file": "评论_文字内容.txt",
+  "file_type": "文字",
+  "dimension": 4096,
+  "processed_at": "2026-05-05T14:58:28.921656",
+  "content_length": 941,
+  "model": "Qwen3-Embedding-8B"
+}
