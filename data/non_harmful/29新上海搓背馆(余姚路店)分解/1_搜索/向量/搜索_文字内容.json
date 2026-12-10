@@ -1,8 +1,0 @@
-{
-  "source_file": "搜索_文字内容.txt",
-  "file_type": "文字",
-  "dimension": 4096,
-  "processed_at": "2026-05-05T15:10:50.643166",
-  "content_length": 189,
-  "model": "Qwen3-Embedding-8B"
-}

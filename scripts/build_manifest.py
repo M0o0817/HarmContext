@@ -10,7 +10,16 @@ Access levels:
   - non_harmful(N-xxx): fully public
   - borderline (B-xxx): gated behind email request
 
-Usage: python3 build_manifest.py --src <dataset_root> --out <repo_root>
+Release policy: the PUBLIC portion contains raw captures only (images,
+HTML, TXT). Analysis artifacts (anomaly_detection_result.md,
+search_results/, 向量/, logs/) are excluded from the public tree and are
+delivered as part of the full archive with the gated portion.
+
+Manifest counts therefore describe what the recipient gets for each row:
+  - public rows  -> scanned from the released tree (--repo; raw captures)
+  - request rows -> scanned from the source tree (--src; full archive)
+
+Usage: python3 build_manifest.py --src <dataset_root> --repo <repo_root> --out <repo_root>
 """
 
 import argparse
@@ -37,6 +46,7 @@ SAMPLE_FOLDERS = {
 }
 
 NUM_RE = re.compile(r"^(\d+)")
+REPO_SUBDIR = {"non_harmful": "data/non_harmful", "harmful": "data/harmful_samples"}
 
 
 def sort_key(name: str):
@@ -61,7 +71,8 @@ def scan_store(folder: Path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--src", required=True, type=Path)
+    ap.add_argument("--src", required=True, type=Path, help="source dataset root (full archive)")
+    ap.add_argument("--repo", required=True, type=Path, help="released repository root (raw captures only)")
     ap.add_argument("--out", required=True, type=Path)
     args = ap.parse_args()
 
@@ -84,7 +95,15 @@ def main():
                 access = "public"
             else:
                 access = "request"
-            files, size, has_report = scan_store(folder)
+
+            if access == "public":
+                released = args.repo / REPO_SUBDIR[cat_en] / folder.name
+                if not released.is_dir():
+                    sys.exit(f"released folder missing for public row {sid}: {released}")
+                files, size, has_report = scan_store(released)
+            else:
+                files, size, has_report = scan_store(folder)
+
             rows.append({
                 "record_id": sid,
                 "folder_name": folder.name if access == "public" else "",
@@ -115,13 +134,10 @@ def main():
     print(f"total folders: {len(rows)}  (H={counters['harmful']}, N={counters['non_harmful']}, B={counters['borderline']})")
     print(f"public folders: {len(pub)}  images={total(pub,'n_images')} html={total(pub,'n_html')} "
           f"txt={total(pub,'n_txt')} md={total(pub,'n_md')} size_mb={total(pub,'size_kb') // 1024}")
-    print(f"request folders: {len(req)}  images={total(req,'n_images')} size_mb={total(req,'size_kb') // 1024}")
-    print(f"stores with anomaly report: {sum(r['has_anomaly_report'] for r in rows)}")
-    print("public sample rows:")
-    for r in pub:
-        if r["category"] == "harmful":
-            print(f"  {r['record_id']} {r['folder_name']} img={r['n_images']} md={r['n_md']} "
-                  f"{r['size_kb']}KB report={r['has_anomaly_report']}")
+    print(f"request folders (full archive): {len(req)}  images={total(req,'n_images')} "
+          f"md={total(req,'n_md')} size_mb={total(req,'size_kb') // 1024}")
+    print(f"full-archive anomaly reports: {sum(r['has_anomaly_report'] for r in req)} gated stores "
+          f"+ public samples released raw-only")
 
 
 if __name__ == "__main__":

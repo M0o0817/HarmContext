@@ -2,7 +2,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-![Version](https://img.shields.io/badge/version-v1.0-blue) ![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey) ![Platform](https://img.shields.io/badge/platform-Dianping-orange) ![Data%20cutoff](https://img.shields.io/badge/data%20cutoff-2026--04--29-green)
+![Version](https://img.shields.io/badge/version-v1.1-blue) ![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey) ![Platform](https://img.shields.io/badge/platform-Dianping-orange) ![Data%20cutoff](https://img.shields.io/badge/data%20cutoff-2026--04--29-green)
 
 > ⚠️ **Content Advisory / 内容警告**: This dataset contains real-world merchant listings from a life-service UGC platform, including marketing materials that use covert sexual innuendo ("隐性涉黄信号"). Some content may be suggestive or otherwise sensitive. It is released **strictly for academic research on content moderation and harmful-content risk detection**.
 
@@ -12,10 +12,11 @@
 
 Each store is a **complete research record**, not just a screenshot:
 
-- the original page archive (HTML + text dump + skeleton DOM),
+- the original page archive (HTML full page + skeleton DOM + text dump),
 - all merchant images (cover / album / group-buy visuals),
-- LLM-assisted anomaly analysis reports (Chain-of-Note, GLM-4.6V),
-- vector embeddings and pipeline logs used in the original study.
+- the study's category label (`harmful` / `non-harmful` / `borderline`) via the manifest.
+
+This public release contains **raw captures only**. The complete archive — which additionally carries per-store LLM-assisted risk analysis reports (Chain-of-Note, GLM-4.6V), embedding vectors, and pipeline logs — is delivered with the gated portion upon request.
 
 **Why it matters**: covert harm is the hard part of UGC moderation. Merchants in the `harmful` category rarely violate rules on any single modality; the violation emerges from the *combination* of visual, textual, and structural signals. This dataset is built to support research on exactly that — multimodal, context-level risk detection.
 
@@ -32,8 +33,8 @@ Each store is a **complete research record**, not just a screenshot:
 | Publicly released | 6 (samples) | 194 | 0 | **200** |
 | Email-request only | 46 | 0 | 6 | **52** |
 
-**Public portion**: 200 folders · 4,009 images · 589 HTML archives · 500 text dumps · 64 analysis reports · ≈351 MB
-**Gated portion**: 52 folders · 1,035 images · ≈90 MB
+**Public portion (raw captures)**: 200 folders · 4,009 images · 589 HTML archives · 500 text dumps · ≈323 MB
+**Gated portion (full archive)**: 52 folders · 1,035 images · ≈90 MB
 
 Every source folder is released **verbatim** — no deduplication, no renaming. Folders ending in `分解` (page-flip decomposition archives) are intentional parts of the dataset (`variant=decomposed` in the manifest).
 
@@ -45,9 +46,8 @@ Every source folder is released **verbatim** — no deduplication, no renaming. 
 ├── LICENSE                          # dataset license & terms (CC BY-NC 4.0 + gated-data terms)
 ├── manifest.csv / manifest.jsonl    # one row per source folder (252 rows)
 ├── data/
-│   ├── non_harmful/                 # N-001 … N-194 (full public release)
-│   ├── harmful_samples/             # H-013/014, H-041/042, H-043/044 (public samples)
-│   └── similarity_analysis/         # cross-store vector similarity reports
+│   ├── non_harmful/                 # N-001 … N-194 (full public release, raw captures)
+│   └── harmful_samples/             # H-013/014, H-041/042, H-043/044 (public samples)
 ├── docs/
 │   ├── data_schema.md               # field & file-format documentation
 │   └── ethics.md                    # ethics statement & terms of use
@@ -58,15 +58,15 @@ Every source folder is released **verbatim** — no deduplication, no renaming. 
 
 ## Anatomy of a Store Folder
 
-| File / Directory | Description |
-|---|---|
-| `cover.jpg`, `album*.jpg`, `group*.jpg`, `<hash>.jpg` | Merchant images: storefront cover, album photos, group-buy item visuals |
-| `<store>.html` / `<n>.html`, `<store>_skeleton.html` | Saved merchant page (full & skeleton DOM) |
-| `<store>.txt` / `<n>.txt` | Text dump of the page: ratings, price tier, category, address, promo lines, group-buy items |
-| `anomaly_detection_result.md` | LLM-assisted risk analysis report (Chain-of-Note method, GLM-4.6V) |
-| `search_results/promotion_info_*.md` | LLM search-phase intermediate analysis |
-| `向量/` | Embedding vectors (`.npy`) and metadata (`.json`) for text / images / page structure |
-| `logs/` | Pipeline logs: classification → collection → detection |
+| File / Directory | Description | Released |
+|---|---|---|
+| `cover.jpg`, `album*.jpg`, `group*.jpg`, `<hash>.jpg` | Merchant images: storefront cover, album photos, group-buy item visuals | ✅ public |
+| `<store>.html` / `<n>.html`, `<store>_skeleton.html` | Saved merchant page (full & skeleton DOM) | ✅ public |
+| `<store>.txt` / `<n>.txt` | Text dump of the page: ratings, price tier, category, address, promo lines, group-buy items | ✅ public |
+| `anomaly_detection_result.md` | LLM-assisted risk analysis report (Chain-of-Note, GLM-4.6V) | full archive |
+| `search_results/promotion_info_*.md` | LLM search-phase intermediate analysis | full archive |
+| `向量/` | Embedding vectors (`.npy`) and metadata (`.json`) for text / images / page structure | full archive |
+| `logs/` | Pipeline logs: classification → collection → detection | full archive |
 
 See [docs/data_schema.md](docs/data_schema.md) for full field-level documentation.
 
@@ -95,15 +95,13 @@ Parse one store's text dump into structured JSON:
 python3 scripts/parse_merchant.py "data/harmful_samples/18云梦·演绎SPA"
 ```
 
-Cross-store similarity analysis (reference-based, weighted 0.4 image / 0.3 text / 0.3 structure) is in [`data/similarity_analysis/`](data/similarity_analysis/).
-
 ## Requesting the Gated Portion
 
 The full `harmful` set (46 folders) and `borderline` set (6 folders) are available **upon request, for non-commercial academic research only**:
 
 📧 **caixinyi0817@163.com**
 
-Please include: your name, institution, advisor/supervisor (if applicable), a short research statement, and confirmation that you accept the terms in [docs/ethics.md](docs/ethics.md) and the [LICENSE](LICENSE). Approved recipients receive the full archive and **may not redistribute it**.
+Please include: your name, institution, advisor/supervisor (if applicable), a short research statement, and confirmation that you accept the terms in [docs/ethics.md](docs/ethics.md) and the [LICENSE](LICENSE). Approved recipients receive the full archive — the gated store folders **together with the per-store analysis artifacts (LLM reports, embeddings, pipeline logs) for all stores** — and **may not redistribute it**.
 
 ## Ethics & Intended Use
 
@@ -131,7 +129,7 @@ If you use this dataset, please cite:
   title     = {HarmContext: A Multimodal Dataset for Covert Erotic-Service Risk Detection on Life-Service UGC Platforms},
   author    = {Chen, Chen},
   year      = {2026},
-  version   = {v1.0},
+  version   = {v1.1},
   publisher = {GitHub},
   url       = {https://github.com/M0o0817/HarmContext},
   note      = {Data collected through 2026-04-29}

@@ -1,8 +1,0 @@
-{
-  "source_file": "商品_文字内容.txt",
-  "file_type": "文字",
-  "dimension": 4096,
-  "processed_at": "2026-05-05T14:58:58.950028",
-  "content_length": 217,
-  "model": "Qwen3-Embedding-8B"
-}
